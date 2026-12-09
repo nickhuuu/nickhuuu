@@ -21,15 +21,36 @@
 <table>
 <tr>
 <td width="45%" valign="middle">
+  <a href="https://nickhuuu.github.io/OfferBuddy/">
+    <img src="https://raw.githubusercontent.com/nickhuuu/OfferBuddy/main/assets/readme/screenshots/homepage.jpg" width="100%" alt="OfferBuddy 官网首页截图" />
+  </a>
+</td>
+<td width="55%" valign="top">
+  <h3><strong>OfferBuddy</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/OfferBuddy/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/OfferBuddy?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OfferBuddy Stars" /></a></h3>
+  <p><strong>AI 技术面试与实战复盘平台</strong></p>
+  <ul>
+    <li>基于知识图谱双路召回与多角色 Agent 协作，构建真实面试推演链路</li>
+    <li>支持上下文动态追问、在线判题与结构化薄弱点复盘报告</li>
+  </ul>
+  <p>
+    <img src="assets/portfolio/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
+    <img src="assets/portfolio/graphrag.svg" height="24" alt="GraphRAG" />&nbsp;
+    <img src="assets/portfolio/mcp.svg" height="24" alt="MCP" />
+  </p>
+  <p>
+    <a href="https://nickhuuu.github.io/OfferBuddy/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
+    <a href="https://github.com/nickhuuu/OfferBuddy"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
+  </p>
+</td>
+</tr>
+<tr>
+<td width="45%" valign="middle">
   <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/">
     <img src="https://raw.githubusercontent.com/nickhuuu/PyHarness-Code-Studio/main/docs/screenshots/workbench-approval-diff.png" width="100%" alt="ORION Coder 实际工作台截图" />
   </a>
 </td>
 <td width="55%" valign="top">
-  <p>
-    <strong><a href="https://github.com/nickhuuu/PyHarness-Code-Studio">ORION Coder</a></strong>&nbsp;&nbsp;
-    <a href="https://github.com/nickhuuu/PyHarness-Code-Studio/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/PyHarness-Code-Studio?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ORION Coder Stars" /></a>
-  </p>
+  <h3><strong>ORION Coder</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/PyHarness-Code-Studio/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/PyHarness-Code-Studio?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ORION Coder Stars" /></a></h3>
   <p><strong>面向代码任务的 Agent Harness 与本地执行工作台</strong></p>
   <ul>
     <li>支持流式事件驱动、工作区级 Skills 加载与 Subagent 任务委派</li>
@@ -47,38 +68,11 @@
   </p>
 </td>
 </tr>
-<tr>
-<td width="45%" valign="middle">
-  <a href="https://nickhuuu.github.io/OfferBuddy/">
-    <img src="https://raw.githubusercontent.com/nickhuuu/OfferBuddy/main/assets/readme/screenshots/homepage.jpg" width="100%" alt="OfferBuddy 官网首页截图" />
-  </a>
-</td>
-<td width="55%" valign="top">
-  <p>
-    <strong><a href="https://github.com/nickhuuu/OfferBuddy">OfferBuddy</a></strong>&nbsp;&nbsp;
-    <a href="https://github.com/nickhuuu/OfferBuddy/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/OfferBuddy?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OfferBuddy Stars" /></a>
-  </p>
-  <p><strong>AI 技术面试与实战复盘平台</strong></p>
-  <ul>
-    <li>基于知识图谱双路召回与多角色 Agent 协作，构建真实面试推演链路</li>
-    <li>支持上下文动态追问、在线判题与结构化薄弱点复盘报告</li>
-  </ul>
-  <p>
-    <img src="assets/portfolio/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
-    <img src="assets/portfolio/graphrag.svg" height="24" alt="GraphRAG" />&nbsp;
-    <img src="assets/portfolio/mcp.svg" height="24" alt="MCP" />
-  </p>
-  <p>
-    <a href="https://nickhuuu.github.io/OfferBuddy/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
-    <a href="https://github.com/nickhuuu/OfferBuddy"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
-  </p>
-</td>
-</tr>
 </table>
 
 ## 02 / Open Source Contributions · 开源社区贡献
 
-> **深度参与大厂及前沿 AI 开源项目建设，以实际 Merged PR 贡献核心代码修复、边界回归测试与后训练数据管线**——聚焦 **Agent Infra** 与 **Agentic RL**，持续提升生产级智能体系统的可靠性与训练质量。
+> **深度参与大厂及前沿 AI 开源项目建设，以实际 Merged PR 贡献核心代码修复。**
 
 <!-- contributions:start -->
 <table>
@@ -91,8 +85,9 @@
 <tbody>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-aaif.svg" height="22" align="absmiddle" alt="阿里巴巴发起 · AAIF" /><br/><code>Agent Infra · 安全沙箱运行时</code></p>
+<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
+<p><code>Agent Infra · 安全沙箱运行时</code></p>
 <p>由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
 </td>
 <td width="58%" valign="top">
@@ -104,8 +99,9 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-community.svg" height="22" align="absmiddle" alt="Agentic RL 开源项目" /><br/><code>Agentic RL · 大模型后训练</code></p>
+<p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-community.svg" height="24" align="absmiddle" alt="Agentic RL 开源项目" /></p>
+<p><code>Agentic RL · 大模型后训练</code></p>
 <p>面向学术论文检索与多步 ReAct 工具调用智能体的强化学习后训练开源项目。完整覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建，聚焦 Agent 工具调用与后训练核心场景。</p>
 </td>
 <td width="58%" valign="top">
@@ -121,8 +117,6 @@
 </tbody>
 </table>
 <!-- contributions:end -->
-
-<sub>仅展示已合并至上游主分支的代表性 PR，由 GitHub Actions 每日自动同步；点击 <code>PR</code> 按钮可直接查看对应代码改动与审查记录。</sub>
 
 ## 03 / Engineering Focus · 核心技术能力
 
@@ -222,15 +216,29 @@
 <tr>
 <td width="24%" valign="middle"><strong>Training &amp; RL Exploration</strong></td>
 <td width="76%" valign="middle">
-  <code>Agentic RL</code> <code>Rollout</code> <code>Reward Design</code> <code>RLVR</code> <code>GRPO</code> <code>DPO</code> <code>Agent Environment</code>
+  <img src="assets/portfolio/agentic-rl.svg" height="26" alt="Agentic RL" />
+  <img src="assets/portfolio/rollout.svg" height="26" alt="Rollout" />
+  <img src="assets/portfolio/reward-design.svg" height="26" alt="Reward Design" />
+  <img src="assets/portfolio/rlvr.svg" height="26" alt="RLVR" />
+  <img src="assets/portfolio/grpo.svg" height="26" alt="GRPO" />
+  <img src="assets/portfolio/dpo.svg" height="26" alt="DPO" />
+  <img src="assets/portfolio/agent-environment.svg" height="26" alt="Agent Environment" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><strong>Additional Engineering</strong></td>
 <td width="76%" valign="middle">
-  <code>ReAct</code> <code>HITL</code> <code>Token Budget</code> <code>RRF</code> <code>BM25</code> <code>Ontology</code> <code>MinerU</code> <code>OCR</code> <code>VLM</code> <code>SSE</code> <code>Git</code>
+  <img src="assets/portfolio/react.svg" height="26" alt="ReAct" />
+  <img src="assets/portfolio/hitl.svg" height="26" alt="HITL" />
+  <img src="assets/portfolio/token-budget.svg" height="26" alt="Token Budget" />
+  <img src="assets/portfolio/rrf.svg" height="26" alt="RRF" />
+  <img src="assets/portfolio/bm25.svg" height="26" alt="BM25" />
+  <img src="assets/portfolio/ontology.svg" height="26" alt="Ontology" />
+  <img src="assets/portfolio/mineru.svg" height="26" alt="MinerU" />
+  <img src="assets/portfolio/ocr.svg" height="26" alt="OCR" />
+  <img src="assets/portfolio/vlm.svg" height="26" alt="VLM" />
+  <img src="assets/portfolio/sse.svg" height="26" alt="SSE" />
+  <img src="assets/portfolio/git.svg" height="26" alt="Git" />
 </td>
 </tr>
 </table>
-
-<sub><code>Training &amp; RL Exploration</code> 为持续研究方向；不将上游代码贡献等同于完整 RL 训练系统落地。</sub>

@@ -84,9 +84,12 @@ def render(items, config):
         domain = safe_html(info.get('domain', ''))
         project_desc = safe_html(info.get('description', ''))
 
+        star_logo = (
+            'data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B'
+        )
         stars_url = (
             f'https://img.shields.io/github/stars/{repo}'
-            '?style=flat-square&amp;logo=github&amp;logoColor=d6fc68'
+            f'?style=flat-square&amp;logo={star_logo}'
             '&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c'
         )
         left_blocks = [
@@ -94,17 +97,14 @@ def render(items, config):
             f'<a href="{repo_url}/stargazers"><img src="{stars_url}" height="20" align="absmiddle" alt="{repo_name} Stars" /></a></p>'
         ]
 
-        badge_line = []
         if org_badge:
-            badge_line.append(
-                f'<img src="{safe_html(org_badge)}" height="22" align="absmiddle" alt="{org}" />'
+            left_blocks.append(
+                f'<p><img src="{safe_html(org_badge)}" height="24" align="absmiddle" alt="{org}" /></p>'
             )
         elif org:
-            badge_line.append(f'<strong>{org}</strong>')
+            left_blocks.append(f'<p><strong>{org}</strong></p>')
         if domain:
-            badge_line.append(f'<code>{domain}</code>')
-        if badge_line:
-            left_blocks.append('<p>' + '<br/>'.join(badge_line) + '</p>')
+            left_blocks.append(f'<p><code>{domain}</code></p>')
 
         if project_desc:
             left_blocks.append(f'<p>{project_desc}</p>')
