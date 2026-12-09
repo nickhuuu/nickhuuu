@@ -140,12 +140,45 @@ def safe_html(value):
     return html.escape(' '.join(value.split()), quote=True)
 
 
-def format_pr_description(raw_text):
-    cleaned = ' '.join(raw_text.split())
-    if '：' in cleaned:
-        title, detail = cleaned.split('：', 1)
-        return f'<strong>{html.escape(title, quote=True)}</strong>：{html.escape(detail, quote=True)}'
-    return html.escape(cleaned, quote=True)
+def render_pr_block(item, repo, descriptions, rel_diff, stats):
+    """Render one PR as a clean compact block: Meta row -> Bold Title + Summary -> Optional Verification."""
+    number = item['number']
+    url = html.escape(item['html_url'], quote=True)
+    pr_badge_url = (
+        f'https://img.shields.io/badge/PR-%23{number}-243b2c'
+        '?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c'
+    )
+    diff_alt = f'+{stats["additions"]:,} -{stats["deletions"]:,}'
+    meta_line = (
+        f'<a href="{url}"><img src="{pr_badge_url}" height="20" align="absmiddle" alt="PR #{number}" /></a>&nbsp;'
+        f'<a href="{url}/files"><img src="{rel_diff}" height="20" align="absmiddle" alt="{diff_alt}" /></a>'
+    )
+
+    entry = descriptions.get(f'{repo}#{number}')
+    lines = [meta_line]
+
+    if isinstance(entry, dict):
+        title = safe_html(entry.get('title', item['title']))
+        summary = safe_html(entry.get('summary', ''))
+        verification = entry.get('verification') or []
+        if summary:
+            lines.append(f'<strong>{title}</strong><br/>{summary}')
+        else:
+            lines.append(f'<strong>{title}</strong>')
+        if verification:
+            chips = ' · '.join(f'<code>{safe_html(v)}</code>' for v in verification)
+            lines.append(f'<sub>验证：{chips}</sub>')
+    elif isinstance(entry, str) and entry.strip():
+        cleaned = ' '.join(entry.split())
+        if '：' in cleaned:
+            title, summary = cleaned.split('：', 1)
+            lines.append(f'<strong>{html.escape(title, quote=True)}</strong><br/>{html.escape(summary, quote=True)}')
+        else:
+            lines.append(f'<strong>{html.escape(cleaned, quote=True)}</strong>')
+    else:
+        lines.append(f'<strong>{safe_html(item["title"])}</strong>')
+
+    return '<p>\n  ' + '<br/>\n  '.join(lines) + '\n</p>'
 
 
 def render(items, config, headers):
@@ -216,37 +249,17 @@ def render(items, config, headers):
         if project_desc:
             left_blocks.append(f'<p>{project_desc}</p>')
 
-        pr_count_label = f'{len(prs)} Merged PR' + ('s' if len(prs) != 1 else '')
-        right_header = (
-            '<p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />'
-            f'&nbsp;&nbsp;<strong>{pr_count_label}</strong></p>'
-        )
-
-        pr_items = []
+        pr_blocks = []
         for item in prs:
             number = item['number']
-            url = html.escape(item['html_url'], quote=True)
             stats = fetch_pr_stats(repo, number, headers)
             rel_diff = diff_svg_relpath(repo, number)
             diff_path = ROOT / rel_diff
             diff_path.write_text(build_diffstat_svg(stats['additions'], stats['deletions']), encoding='utf-8')
             active_diff_files.add(diff_path.name)
+            pr_blocks.append(render_pr_block(item, repo, descriptions, rel_diff, stats))
 
-            pr_badge_url = (
-                f'https://img.shields.io/badge/PR-%23{number}-243b2c'
-                '?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c'
-            )
-            diff_alt = f'+{stats["additions"]:,} -{stats["deletions"]:,}'
-            desc_html = format_pr_description(descriptions.get(f'{repo}#{number}', item['title']))
-            pr_items.append(
-                '  <li>'
-                f'<a href="{url}"><img src="{pr_badge_url}" height="20" align="absmiddle" alt="PR #{number}" /></a>&nbsp;'
-                f'<a href="{url}/files"><img src="{rel_diff}" height="20" align="absmiddle" alt="{diff_alt}" /></a> '
-                f'{desc_html}'
-                '</li>'
-            )
-
-        right_html = right_header + '\n<ul>\n' + '\n'.join(pr_items) + '\n</ul>'
+        right_html = '\n<hr/>\n'.join(pr_blocks)
         row_html = (
             '<tr>\n'
             f'<td width="42%" valign="top">\n' + '\n'.join(left_blocks) + '\n</td>\n'
@@ -255,7 +268,6 @@ def render(items, config, headers):
         )
         rows.append((prs[0]['pull_request']['merged_at'], row_html))
 
-    # Remove stale diff SVGs if any PR was excluded
     for stale in DIFF_DIR.glob('*.svg'):
         if stale.name not in active_diff_files:
             stale.unlink()

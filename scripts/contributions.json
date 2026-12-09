@@ -23,56 +23,56 @@
       "organization": "阿里巴巴 · AAIF",
       "org_badge": "assets/portfolio/ui/org-alibaba-aaif-logo.svg",
       "domain": "Agent Infra · 安全沙箱运行时",
-      "description": "由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。"
+      "description": "面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。"
     },
     "Algorineko/AgenticArXiv-RL": {
       "organization": "Agentic RL 开源项目",
       "org_badge": "assets/portfolio/ui/org-community.svg",
       "domain": "Agentic RL · 大模型后训练",
-      "description": "面向学术论文检索与多步 ReAct 工具调用智能体的强化学习后训练开源项目。完整覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建，聚焦 Agent 工具调用与后训练核心场景。"
+      "description": "面向论文检索与多步 ReAct 工具调用智能体，覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建。"
     },
     "bytedance/deer-flow": {
       "organization": "字节跳动开源",
       "org_badge": "assets/portfolio/ui/org-bytedance.svg",
       "domain": "Long-horizon Agent · Harness",
-      "description": "由字节跳动开源的长程深度研究与多智能体任务执行框架，集成沙箱执行、持久化记忆、MCP 工具编排与子智能体协作，面向复杂研究与自动化工程任务。"
+      "description": "长程深度研究与多智能体任务执行框架，集成沙箱执行、持久化记忆、MCP 工具编排与子智能体协作，面向复杂研究与自动化工程任务。"
     },
     "Tencent/WeKnora": {
       "organization": "腾讯开源",
       "org_badge": "assets/portfolio/ui/org-tencent.svg",
       "domain": "RAG · 企业级知识智能体",
-      "description": "由腾讯开源的文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
+      "description": "文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
     },
     "alibaba/open-code-review": {
       "display_name": "OpenCodeReview",
       "organization": "阿里巴巴开源",
       "org_badge": "assets/portfolio/ui/org-alibaba-logo.svg",
       "domain": "Coding Agent · AI 代码审查",
-      "description": "由阿里巴巴集团内部孵化并开源的官方 AI 代码审查工具，历经数万开发者与数百万缺陷检测验证。支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。"
+      "description": "支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。"
     },
     "agentscope-ai/agentscope": {
       "organization": "阿里通义 · AgentScope",
       "org_badge": "assets/portfolio/ui/org-agentscope.svg",
       "domain": "Multi-Agent · 运行时与可观测性",
-      "description": "由阿里通义实验室发起的多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。"
+      "description": "多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。"
     },
     "modelscope/ms-swift": {
       "organization": "阿里 ModelScope 魔搭",
       "org_badge": "assets/portfolio/ui/org-modelscope.svg",
       "domain": "LLM Post-training · 微调与对齐",
-      "description": "阿里巴巴 ModelScope 魔搭社区官方大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。"
+      "description": "大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。"
     },
     "modelscope/FunASR": {
       "organization": "阿里 ModelScope 魔搭",
       "org_badge": "assets/portfolio/ui/org-modelscope.svg",
       "domain": "Speech AI · 语音识别基础设施",
-      "description": "阿里巴巴通义实验室与 ModelScope 开源的工业级语音识别工具链，涵盖端到端 ASR、流式推理、语音端点检测与部署方案。"
+      "description": "工业级语音识别工具链，涵盖端到端 ASR、流式推理、语音端点检测与部署方案。"
     },
     "verl-project/verl": {
       "organization": "字节 Seed · verl 社区",
       "org_badge": "assets/portfolio/ui/org-verl.svg",
       "domain": "LLM Post-training · 大规模 RL",
-      "description": "由字节跳动 Seed 团队发起的高性能大模型强化学习训练框架（HybridFlow），支持大规模分布式 PPO、GRPO 等 RLHF / Agentic RL 后训练。"
+      "description": "高性能大模型强化学习训练框架（HybridFlow），支持大规模分布式 PPO、GRPO 等 RLHF / Agentic RL 后训练。"
     },
     "gepa-ai/gepa": {
       "organization": "UC Berkeley · GEPA",
@@ -94,11 +94,36 @@
     }
   },
   "descriptions": {
-    "alibaba/open-code-review#2243": "VS Code 扩展 CLI 输出解析与协议校验修复：重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IDEA / Go CLI 输出契约并补全边界回归测试（全量 Jest 11 套件 179 项测试通过，解析器行覆盖率 100%）。",
-    "opensandbox-group/OpenSandbox#3487": "跨语言 SDK 健壮性修复：统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入；补充边界回归测试与兼容性文档（本地 201 项相关测试通过）。",
-    "Algorineko/AgenticArXiv-RL#86": "多步轨迹奖励判定修复：修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。",
-    "Algorineko/AgenticArXiv-RL#85": "图表分析评测修复：修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。",
-    "Algorineko/AgenticArXiv-RL#84": "SFT 训练数据管线扩展：为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。",
-    "Algorineko/AgenticArXiv-RL#83": "离线数据补录：基于 T4 快照离线补录抽取式 T5 图表分析训练数据。"
+    "alibaba/open-code-review#2243": {
+      "title": "VS Code 扩展 CLI 输出解析与协议校验修复",
+      "summary": "重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。",
+      "verification": [
+        "Jest 11 套件 179 项测试通过",
+        "解析器行覆盖率 100%"
+      ]
+    },
+    "opensandbox-group/OpenSandbox#3487": {
+      "title": "跨语言 SDK 健壮性修复",
+      "summary": "统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。",
+      "verification": [
+        "本地 201 项相关测试通过"
+      ]
+    },
+    "Algorineko/AgenticArXiv-RL#86": {
+      "title": "多步轨迹奖励判定修复",
+      "summary": "修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。"
+    },
+    "Algorineko/AgenticArXiv-RL#85": {
+      "title": "图表分析评测修复",
+      "summary": "修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。"
+    },
+    "Algorineko/AgenticArXiv-RL#84": {
+      "title": "SFT 训练数据管线扩展",
+      "summary": "为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。"
+    },
+    "Algorineko/AgenticArXiv-RL#83": {
+      "title": "离线数据补录",
+      "summary": "基于 T4 快照离线补录抽取式 T5 图表分析训练数据。"
+    }
   }
 }
