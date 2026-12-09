@@ -41,6 +41,7 @@
     <a href="https://nickhuuu.github.io/OfferBuddy/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
     <a href="https://github.com/nickhuuu/OfferBuddy"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
   </p>
+  <br/>
 </td>
 </tr>
 <tr>
@@ -66,6 +67,7 @@
     <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
     <a href="https://github.com/nickhuuu/PyHarness-Code-Studio"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
   </p>
+  <br/>
 </td>
 </tr>
 </table>
@@ -78,66 +80,70 @@
 <table>
 <thead>
 <tr>
-<th width="30%" align="left">开源项目 / Project</th>
-<th width="70%" align="left">已合并贡献 / Contributions</th>
+<th width="42%" align="left">开源项目与背景 / Upstream Project</th>
+<th width="58%" align="left">已合并核心贡献 / Merged Contributions</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td width="30%" valign="top">
-<a href="https://github.com/alibaba/open-code-review"><b>OpenCodeReview</b></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="18" align="absmiddle" alt="OpenCodeReview Stars" /></a><br/>
-基于工具调用的代码库级 AI 自动代码审查工具，支持 CLI 与 IDE 插件。<br/>
-<sub>Alibaba · Coding Agent · Code Review</sub>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
+<p><code>Coding Agent · AI 代码审查</code></p>
+<p>支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。</p>
 </td>
-<td width="70%" valign="top">
-<b>VS Code 扩展 CLI 输出解析与协议校验修复</b>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="18" align="absmiddle" alt="+663 -30" /></a><br/>
-重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。<br/>
-<sub>✓ Jest 11 套件 179 项测试通过 · 解析器行覆盖率 100%</sub>
-</td>
-</tr>
-<tr>
-<td width="30%" valign="top">
-<a href="https://github.com/opensandbox-group/OpenSandbox"><b>OpenSandbox</b></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="18" align="absmiddle" alt="OpenSandbox Stars" /></a><br/>
-面向 AI Agent 的 Docker / K8s / MicroVM 多级安全隔离沙箱运行时。<br/>
-<sub>Alibaba · AAIF · Agent Infra · Sandbox</sub>
-</td>
-<td width="70%" valign="top">
-<b>跨语言 SDK 健壮性修复</b>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="18" align="absmiddle" alt="+42 -3" /></a><br/>
-统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
-<sub>✓ 本地 201 项相关测试通过</sub>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="20" align="absmiddle" alt="+663 -30" /></a><br/>
+  <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong><br/>重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。<br/>
+  <sub>验证：<code>Jest 11 套件 179 项测试通过</code> · <code>解析器行覆盖率 100%</code></sub>
+</p>
 </td>
 </tr>
 <tr>
-<td width="30%" valign="top">
-<a href="https://github.com/Algorineko/AgenticArXiv-RL"><b>AgenticArXiv-RL</b></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="18" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a><br/>
-面向论文检索与 ReAct 工具智能体的 SFT / DPO / GRPO 后训练框架。<br/>
-<sub>Open Source · Agentic RL · Post-training</sub>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif-logo.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
+<p><code>Agent Infra · 安全沙箱运行时</code></p>
+<p>面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
 </td>
-<td width="70%" valign="top">
-<b>多步轨迹奖励判定修复</b>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86"><img src="https://img.shields.io/badge/PR-%2386-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #86" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__86.svg" height="18" align="absmiddle" alt="+225 -15" /></a><br/>
-修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。<br/><br/>
-<b>图表分析评测修复</b>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85"><img src="https://img.shields.io/badge/PR-%2385-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #85" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__85.svg" height="18" align="absmiddle" alt="+131 -1" /></a><br/>
-修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。<br/><br/>
-<b>SFT 训练数据管线扩展</b>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84"><img src="https://img.shields.io/badge/PR-%2384-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #84" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__84.svg" height="18" align="absmiddle" alt="+222 -18" /></a><br/>
-为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。<br/><br/>
-<b>离线数据补录</b>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #83" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__83.svg" height="18" align="absmiddle" alt="+302 -1" /></a><br/>
-基于 T4 快照离线补录抽取式 T5 图表分析训练数据。
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a><br/>
+  <strong>跨语言 SDK 健壮性修复</strong><br/>统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
+  <sub>验证：<code>本地 201 项相关测试通过</code></sub>
+</p>
 </td>
 </tr>
-<!-- 新增开源项目标准模板（复制后取消注释并替换字段）：
 <tr>
-<td width="30%" valign="top">
-<a href="https://github.com/OWNER/REPO"><b>ProjectName</b></a>&nbsp;<a href="https://github.com/OWNER/REPO/stargazers"><img src="https://img.shields.io/github/stars/OWNER/REPO?style=flat-square&amp;logo=github&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="18" align="absmiddle" alt="ProjectName Stars" /></a><br/>
-极简一句话项目定位（1～2 行内）。<br/>
-<sub>Organization · Domain Tag</sub>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-community.svg" height="24" align="absmiddle" alt="Agentic RL 开源项目" /></p>
+<p><code>Agentic RL · 大模型后训练</code></p>
+<p>面向论文检索与多步 ReAct 工具调用智能体，覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建。</p>
 </td>
-<td width="70%" valign="top">
-<b>PR 核心标题</b>&nbsp;<a href="https://github.com/OWNER/REPO/pull/123"><img src="https://img.shields.io/badge/PR-%23123-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #123" /></a>&nbsp;<a href="https://github.com/OWNER/REPO/pull/123/files"><img src="assets/portfolio/diff/owner__repo__123.svg" height="18" align="absmiddle" alt="+100 -10" /></a><br/>
-1～2 句精炼的核心改动说明与解决的问题。<br/>
-<sub>✓ 测试覆盖率或回归验证结果（可选）</sub>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86"><img src="https://img.shields.io/badge/PR-%2386-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #86" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__86.svg" height="20" align="absmiddle" alt="+225 -15" /></a><br/>
+  <strong>多步轨迹奖励判定修复</strong><br/>修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。
+</p>
+<hr/>
+<p>
+  <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85"><img src="https://img.shields.io/badge/PR-%2385-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #85" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__85.svg" height="20" align="absmiddle" alt="+131 -1" /></a><br/>
+  <strong>图表分析评测修复</strong><br/>修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。
+</p>
+<hr/>
+<p>
+  <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84"><img src="https://img.shields.io/badge/PR-%2384-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #84" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__84.svg" height="20" align="absmiddle" alt="+222 -18" /></a><br/>
+  <strong>SFT 训练数据管线扩展</strong><br/>为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。
+</p>
+<hr/>
+<p>
+  <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #83" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__83.svg" height="20" align="absmiddle" alt="+302 -1" /></a><br/>
+  <strong>离线数据补录</strong><br/>基于 T4 快照离线补录抽取式 T5 图表分析训练数据。
+</p>
 </td>
 </tr>
--->
 </tbody>
 </table>
 <!-- contributions:end -->
