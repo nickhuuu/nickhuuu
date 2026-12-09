@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/portfolio/ui/pillar-harness.svg" height="26" alt="Agent Harness" />&nbsp;
-  <img src="assets/portfolio/ui/pillar-eval.svg" height="26" alt="Evaluation &amp; Evals" />&nbsp;
-  <img src="assets/portfolio/ui/pillar-rl.svg" height="26" alt="Agentic RL" />&nbsp;
-  <img src="assets/portfolio/ui/pillar-context.svg" height="26" alt="Context Engineering" />
+  <img src="assets/portfolio/ui/pillar-harness-v2.svg" height="26" alt="Agent Harness" />&nbsp;
+  <img src="assets/portfolio/ui/pillar-eval-v2.svg" height="26" alt="Evaluation &amp; Evals" />&nbsp;
+  <img src="assets/portfolio/ui/pillar-rl-v2.svg" height="26" alt="Agentic RL" />&nbsp;
+  <img src="assets/portfolio/ui/pillar-context-v2.svg" height="26" alt="Context Engineering" />
 </p>
 
 ---
@@ -33,9 +33,9 @@
     <li>支持上下文动态追问、在线判题与结构化薄弱点复盘报告</li>
   </ul>
   <p>
-    <img src="assets/portfolio/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
-    <img src="assets/portfolio/graphrag.svg" height="24" alt="GraphRAG" />&nbsp;
-    <img src="assets/portfolio/mcp.svg" height="24" alt="MCP" />
+    <img src="assets/portfolio/badges/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
+    <img src="assets/portfolio/badges/graphrag.svg" height="24" alt="GraphRAG" />&nbsp;
+    <img src="assets/portfolio/badges/mcp.svg" height="24" alt="MCP" />
   </p>
   <p>
     <a href="https://nickhuuu.github.io/OfferBuddy/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
@@ -57,10 +57,10 @@
     <li>内置 HITL 工具审批门禁、Git Diff 变更审查与一键安全回滚</li>
   </ul>
   <p>
-    <img src="assets/portfolio/agent-harness.svg" height="24" alt="Agent Harness" />&nbsp;
-    <img src="assets/portfolio/pydantic-ai.svg" height="24" alt="Pydantic AI" />&nbsp;
-    <img src="assets/portfolio/hitl.svg" height="24" alt="HITL" />&nbsp;
-    <img src="assets/portfolio/skills.svg" height="24" alt="Skills" />
+    <img src="assets/portfolio/badges/agent-harness.svg" height="24" alt="Agent Harness" />&nbsp;
+    <img src="assets/portfolio/badges/pydantic-ai.svg" height="24" alt="Pydantic AI" />&nbsp;
+    <img src="assets/portfolio/badges/hitl.svg" height="24" alt="HITL" />&nbsp;
+    <img src="assets/portfolio/badges/skills.svg" height="24" alt="Skills" />
   </p>
   <p>
     <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
@@ -169,65 +169,65 @@
 <tr>
 <td width="24%" valign="middle"><strong>Agent Runtime &amp; Tooling</strong></td>
 <td width="76%" valign="middle">
-  <img src="assets/portfolio/python.svg" height="26" alt="Python" />
-  <img src="assets/portfolio/pydantic-ai.svg" height="26" alt="Pydantic AI" />
-  <img src="assets/portfolio/langgraph.svg" height="26" alt="LangGraph" />
-  <img src="assets/portfolio/piagent.svg" height="26" alt="PiAgent" />
-  <img src="assets/portfolio/mcp.svg" height="26" alt="MCP" />
-  <img src="assets/portfolio/skills.svg" height="26" alt="Skills" />
-  <img src="assets/portfolio/multi-agent.svg" height="26" alt="Multi-Agent" />
-  <img src="assets/portfolio/sandbox.svg" height="26" alt="Sandbox" />
+  <img src="assets/portfolio/badges/python.svg" height="26" alt="Python" />
+  <img src="assets/portfolio/badges/pydantic-ai.svg" height="26" alt="Pydantic AI" />
+  <img src="assets/portfolio/badges/langgraph.svg" height="26" alt="LangGraph" />
+  <img src="assets/portfolio/badges/piagent.svg" height="26" alt="PiAgent" />
+  <img src="assets/portfolio/badges/mcp.svg" height="26" alt="MCP" />
+  <img src="assets/portfolio/badges/skills.svg" height="26" alt="Skills" />
+  <img src="assets/portfolio/badges/multi-agent.svg" height="26" alt="Multi-Agent" />
+  <img src="assets/portfolio/badges/sandbox.svg" height="26" alt="Sandbox" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><strong>Evaluation &amp; Optimization</strong></td>
 <td width="76%" valign="middle">
-  <img src="assets/portfolio/langfuse.svg" height="26" alt="Langfuse" />
-  <img src="assets/portfolio/gepa.svg" height="26" alt="GEPA" />
-  <img src="assets/portfolio/pytest.svg" height="26" alt="pytest" />
-  <img src="assets/portfolio/regression-testing.svg" height="26" alt="Regression Testing" />
+  <img src="assets/portfolio/badges/langfuse.svg" height="26" alt="Langfuse" />
+  <img src="assets/portfolio/badges/gepa.svg" height="26" alt="GEPA" />
+  <img src="assets/portfolio/badges/pytest.svg" height="26" alt="pytest" />
+  <img src="assets/portfolio/badges/regression-testing.svg" height="26" alt="Regression Testing" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><strong>Context &amp; Retrieval</strong></td>
 <td width="76%" valign="middle">
-  <img src="assets/portfolio/ontology.svg" height="26" alt="Ontology" />
-  <img src="assets/portfolio/llm-wiki.svg" height="26" alt="LLM Wiki" />
-  <img src="assets/portfolio/graphrag.svg" height="26" alt="GraphRAG" />
-  <img src="assets/portfolio/rag.svg" height="26" alt="RAG" />
-  <img src="assets/portfolio/agentic-search.svg" height="26" alt="Agentic Search" />
-  <img src="assets/portfolio/milvus.svg" height="26" alt="Milvus" />
+  <img src="assets/portfolio/badges/ontology.svg" height="26" alt="Ontology" />
+  <img src="assets/portfolio/badges/llm-wiki.svg" height="26" alt="LLM Wiki" />
+  <img src="assets/portfolio/badges/graphrag.svg" height="26" alt="GraphRAG" />
+  <img src="assets/portfolio/badges/rag.svg" height="26" alt="RAG" />
+  <img src="assets/portfolio/badges/agentic-search.svg" height="26" alt="Agentic Search" />
+  <img src="assets/portfolio/badges/milvus.svg" height="26" alt="Milvus" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><strong>Model Fine-tuning</strong></td>
 <td width="76%" valign="middle">
-  <img src="assets/portfolio/qwen.svg" height="26" alt="Qwen" />
-  <img src="assets/portfolio/lora.svg" height="26" alt="LoRA" />
-  <img src="assets/portfolio/sft.svg" height="26" alt="SFT" />
+  <img src="assets/portfolio/badges/qwen.svg" height="26" alt="Qwen" />
+  <img src="assets/portfolio/badges/lora.svg" height="26" alt="LoRA" />
+  <img src="assets/portfolio/badges/sft.svg" height="26" alt="SFT" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><strong>Engineering Infrastructure</strong></td>
 <td width="76%" valign="middle">
-  <img src="assets/portfolio/fastapi.svg" height="26" alt="FastAPI" />
-  <img src="assets/portfolio/typescript.svg" height="26" alt="TypeScript" />
-  <img src="assets/portfolio/docker.svg" height="26" alt="Docker" />
-  <img src="assets/portfolio/postgresql.svg" height="26" alt="PostgreSQL" />
-  <img src="assets/portfolio/redis.svg" height="26" alt="Redis" />
-  <img src="assets/portfolio/github-actions.svg" height="26" alt="GitHub Actions" />
+  <img src="assets/portfolio/badges/fastapi.svg" height="26" alt="FastAPI" />
+  <img src="assets/portfolio/badges/typescript.svg" height="26" alt="TypeScript" />
+  <img src="assets/portfolio/badges/docker.svg" height="26" alt="Docker" />
+  <img src="assets/portfolio/badges/postgresql.svg" height="26" alt="PostgreSQL" />
+  <img src="assets/portfolio/badges/redis.svg" height="26" alt="Redis" />
+  <img src="assets/portfolio/badges/github-actions.svg" height="26" alt="GitHub Actions" />
 </td>
 </tr>
 <tr>
 <td width="24%" valign="middle"><strong>Training &amp; RL Exploration</strong></td>
 <td width="76%" valign="middle">
-  <img src="assets/portfolio/agentic-rl.svg" height="26" alt="Agentic RL" />
-  <img src="assets/portfolio/rollout.svg" height="26" alt="Rollout" />
-  <img src="assets/portfolio/reward-design.svg" height="26" alt="Reward Design" />
-  <img src="assets/portfolio/rlvr.svg" height="26" alt="RLVR" />
-  <img src="assets/portfolio/grpo.svg" height="26" alt="GRPO" />
-  <img src="assets/portfolio/dpo.svg" height="26" alt="DPO" />
-  <img src="assets/portfolio/agent-environment.svg" height="26" alt="Agent Environment" />
+  <img src="assets/portfolio/badges/agentic-rl.svg" height="26" alt="Agentic RL" />
+  <img src="assets/portfolio/badges/rollout.svg" height="26" alt="Rollout" />
+  <img src="assets/portfolio/badges/reward-design.svg" height="26" alt="Reward Design" />
+  <img src="assets/portfolio/badges/rlvr.svg" height="26" alt="RLVR" />
+  <img src="assets/portfolio/badges/grpo.svg" height="26" alt="GRPO" />
+  <img src="assets/portfolio/badges/dpo.svg" height="26" alt="DPO" />
+  <img src="assets/portfolio/badges/agent-environment.svg" height="26" alt="Agent Environment" />
 </td>
 </tr>
 </table>
