@@ -95,38 +95,35 @@
   },
   "descriptions": {
     "alibaba/open-code-review#2243": {
-      "title": "VS Code 扩展 CLI 输出解析器重构与跨端协议对齐",
-      "summary": "针对旧版解析器从首个 { 截取导致 stdout 杂散日志吞掉有效审查结果或误收残缺 JSON 的缺陷，重构顶层 JSON 候选扫描与运行时类型守卫（AgentWarning / CliStatus）；对齐 IntelliJ IDEA CliParse.kt 与 Go CLI 输出契约，拦截截断结果、多结果歧义及异常字段并补齐边界回归测试。",
+      "title": "VS Code 扩展 CLI 输出解析与协议校验修复",
+      "summary": "重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。",
       "verification": [
         "Jest 11 套件 179 项测试通过",
-        "解析器行覆盖率 100%",
-        "make check / tsc / lint 通过"
+        "解析器行覆盖率 100%"
       ]
     },
     "opensandbox-group/OpenSandbox#3487": {
-      "title": "跨语言 SDK 重试策略健壮性与一致性修复（Python / Kotlin）",
-      "summary": "解决 Python 与 Kotlin SDK 允许 NaN / +Infinity 非法退避倍率流向请求期重试计算的隐患，在构造阶段统一收紧有限值 >= 1.0 校验并抛出规范异常（ValueError / IllegalArgumentException）；补充双端边界回归测试，并更新 Python / Kotlin SDK 兼容性与迁移文档。",
+      "title": "跨语言 SDK 健壮性修复",
+      "summary": "统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。",
       "verification": [
-        "Python pytest 146 项通过",
-        "Kotlin Gradle 55 项及 Spotless 通过",
-        "docs:build 通过"
+        "本地 201 项相关测试通过"
       ]
     },
     "Algorineko/AgenticArXiv-RL#86": {
-      "title": "多步 T5 轨迹奖励安全闸门与基准策略修复",
-      "summary": "修复四步 T5 轨迹中前三步高分拉高平均 result_quality 从而掩盖 analyze_figure 空答案的奖励漏洞——改为逐 step 校验，任一步缺有效非空答案即触发总奖励上限 -0.75；同步修正基准参考轨迹、补齐 Pillow 依赖，并新增回归测试与多语种文档说明。"
+      "title": "多步轨迹奖励判定修复",
+      "summary": "修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。"
     },
     "Algorineko/AgenticArXiv-RL#85": {
-      "title": "图表分析工具奖励判定严格解析与防伪装修复",
-      "summary": "针对 analyze_figure 仅凭字段名存在即给空答案打满分的问题，改为完整解析 JSON / Python repr 并校验顶层 paper_id 与 answer 非空白字符串；将缺字段、嵌套伪装及截断结果记为 -1 并联动安全闸门，新增内存回归测试覆盖异常边界与三语文档。"
+      "title": "图表分析评测修复",
+      "summary": "修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。"
     },
     "Algorineko/AgenticArXiv-RL#84": {
-      "title": "v3 训练集 T5 参数化 SFT 派生数据生成管线",
-      "summary": "在 v3 训练切分中为 3 个 T5 父任务扩展 6 个参数化图表问答变体，通过 --include-t5 显式开关保持原有 v2 80 条派生任务向后兼容；新增覆盖切分边界、任务血缘、工具拓扑与样本唯一性的离线测试夹具及多语种使用文档。"
+      "title": "SFT 训练数据管线扩展",
+      "summary": "为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。"
     },
     "Algorineko/AgenticArXiv-RL#83": {
-      "title": "基于 T4 快照的抽取式 T5 图表分析离线补录工具",
-      "summary": "新增 backfill_figure_analysis 离线命令，直接复用 T4 图表元数据与 caption 补录抽取式 analyze_figure 记录，无需读取 PDF / 图片或调用 VLM；与在线工具共享结果构造逻辑保证 observation 结构一致，支持幂等执行、保留已有记录并附完整夹具回放测试。"
+      "title": "离线数据补录",
+      "summary": "基于 T4 快照离线补录抽取式 T5 图表分析训练数据。"
     }
   }
 }

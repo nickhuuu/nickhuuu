@@ -95,8 +95,8 @@
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="20" align="absmiddle" alt="+663 -30" /></a><br/>
-  <strong>VS Code 扩展 CLI 输出解析器重构与跨端协议对齐</strong><br/>针对旧版解析器从首个 { 截取导致 stdout 杂散日志吞掉有效审查结果或误收残缺 JSON 的缺陷，重构顶层 JSON 候选扫描与运行时类型守卫（AgentWarning / CliStatus）；对齐 IntelliJ IDEA CliParse.kt 与 Go CLI 输出契约，拦截截断结果、多结果歧义及异常字段并补齐边界回归测试。<br/>
-  <sub>验证：<code>Jest 11 套件 179 项测试通过</code> · <code>解析器行覆盖率 100%</code> · <code>make check / tsc / lint 通过</code></sub>
+  <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong><br/>重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。<br/>
+  <sub>验证：<code>Jest 11 套件 179 项测试通过</code> · <code>解析器行覆盖率 100%</code></sub>
 </p>
 </td>
 </tr>
@@ -110,8 +110,8 @@
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a><br/>
-  <strong>跨语言 SDK 重试策略健壮性与一致性修复（Python / Kotlin）</strong><br/>解决 Python 与 Kotlin SDK 允许 NaN / +Infinity 非法退避倍率流向请求期重试计算的隐患，在构造阶段统一收紧有限值 &gt;= 1.0 校验并抛出规范异常（ValueError / IllegalArgumentException）；补充双端边界回归测试，并更新 Python / Kotlin SDK 兼容性与迁移文档。<br/>
-  <sub>验证：<code>Python pytest 146 项通过</code> · <code>Kotlin Gradle 55 项及 Spotless 通过</code> · <code>docs:build 通过</code></sub>
+  <strong>跨语言 SDK 健壮性修复</strong><br/>统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
+  <sub>验证：<code>本地 201 项相关测试通过</code></sub>
 </p>
 </td>
 </tr>
@@ -125,22 +125,22 @@
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86"><img src="https://img.shields.io/badge/PR-%2386-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #86" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__86.svg" height="20" align="absmiddle" alt="+225 -15" /></a><br/>
-  <strong>多步 T5 轨迹奖励安全闸门与基准策略修复</strong><br/>修复四步 T5 轨迹中前三步高分拉高平均 result_quality 从而掩盖 analyze_figure 空答案的奖励漏洞——改为逐 step 校验，任一步缺有效非空答案即触发总奖励上限 -0.75；同步修正基准参考轨迹、补齐 Pillow 依赖，并新增回归测试与多语种文档说明。
+  <strong>多步轨迹奖励判定修复</strong><br/>修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。
 </p>
 <hr/>
 <p>
   <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85"><img src="https://img.shields.io/badge/PR-%2385-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #85" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__85.svg" height="20" align="absmiddle" alt="+131 -1" /></a><br/>
-  <strong>图表分析工具奖励判定严格解析与防伪装修复</strong><br/>针对 analyze_figure 仅凭字段名存在即给空答案打满分的问题，改为完整解析 JSON / Python repr 并校验顶层 paper_id 与 answer 非空白字符串；将缺字段、嵌套伪装及截断结果记为 -1 并联动安全闸门，新增内存回归测试覆盖异常边界与三语文档。
+  <strong>图表分析评测修复</strong><br/>修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。
 </p>
 <hr/>
 <p>
   <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84"><img src="https://img.shields.io/badge/PR-%2384-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #84" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__84.svg" height="20" align="absmiddle" alt="+222 -18" /></a><br/>
-  <strong>v3 训练集 T5 参数化 SFT 派生数据生成管线</strong><br/>在 v3 训练切分中为 3 个 T5 父任务扩展 6 个参数化图表问答变体，通过 --include-t5 显式开关保持原有 v2 80 条派生任务向后兼容；新增覆盖切分边界、任务血缘、工具拓扑与样本唯一性的离线测试夹具及多语种使用文档。
+  <strong>SFT 训练数据管线扩展</strong><br/>为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。
 </p>
 <hr/>
 <p>
   <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #83" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__83.svg" height="20" align="absmiddle" alt="+302 -1" /></a><br/>
-  <strong>基于 T4 快照的抽取式 T5 图表分析离线补录工具</strong><br/>新增 backfill_figure_analysis 离线命令，直接复用 T4 图表元数据与 caption 补录抽取式 analyze_figure 记录，无需读取 PDF / 图片或调用 VLM；与在线工具共享结果构造逻辑保证 observation 结构一致，支持幂等执行、保留已有记录并附完整夹具回放测试。
+  <strong>离线数据补录</strong><br/>基于 T4 快照离线补录抽取式 T5 图表分析训练数据。
 </p>
 </td>
 </tr>
