@@ -1,10 +1,86 @@
 {
   "username": "nickhuuu",
   "repositories": [
-    "opensandbox-group/OpenSandbox", "gepa-ai/gepa", "alibaba/open-code-review",
-    "modelscope/FunASR", "verl-project/verl", "bytedance/deer-flow", "Tencent/WeKnora",
-    "agentscope-ai/agentscope", "modelscope/ms-swift", "vaexio/vaex", "YaoApp/yao"
+    "opensandbox-group/OpenSandbox",
+    "Algorineko/AgenticArXiv-RL",
+    "gepa-ai/gepa",
+    "alibaba/open-code-review",
+    "modelscope/FunASR",
+    "verl-project/verl",
+    "bytedance/deer-flow",
+    "Tencent/WeKnora",
+    "agentscope-ai/agentscope",
+    "modelscope/ms-swift",
+    "vaexio/vaex",
+    "YaoApp/yao"
   ],
-  "labels": {"opensandbox-group/OpenSandbox": "Python · Kotlin SDK"},
-  "descriptions": {"opensandbox-group/OpenSandbox#3487": "修复 SDK 重试退避倍率的非有限值校验，提升执行可靠性。"}
+  "project_metadata": {
+    "opensandbox-group/OpenSandbox": {
+      "organization": "阿里巴巴发起 · AAIF",
+      "domain": "Agent Infra / Sandbox",
+      "description": "面向 AI Agent 的安全隔离执行环境，支持代码执行、工具运行及 Docker/Kubernetes 沙箱。"
+    },
+    "Algorineko/AgenticArXiv-RL": {
+      "organization": "开源社区项目",
+      "domain": "Agentic RL / Post-training",
+      "description": "面向 arXiv 检索工具智能体的训练项目，涵盖 SFT、DPO、GRPO/OPD 与可复现环境。"
+    },
+    "gepa-ai/gepa": {
+      "organization": "GEPA 开源社区",
+      "domain": "Reflective Optimization",
+      "description": "基于反思反馈的提示词、代码与 Agent 优化框架。"
+    },
+    "alibaba/open-code-review": {
+      "organization": "阿里巴巴",
+      "domain": "Coding Agent / Code Review",
+      "description": "结合确定性规则与 LLM Agent 的自动化代码审查工具。"
+    },
+    "modelscope/FunASR": {
+      "organization": "ModelScope 生态",
+      "domain": "Speech AI / ASR",
+      "description": "语音识别、流式推理与语音工具链。"
+    },
+    "verl-project/verl": {
+      "organization": "verl 开源社区",
+      "domain": "LLM Post-training / RL",
+      "description": "面向大模型的高效强化学习后训练框架。"
+    },
+    "bytedance/deer-flow": {
+      "organization": "字节跳动",
+      "domain": "Long-horizon Agent / Harness",
+      "description": "结合沙箱、记忆、工具和子智能体的长程任务执行框架。"
+    },
+    "Tencent/WeKnora": {
+      "organization": "腾讯",
+      "domain": "RAG / Knowledge Agent",
+      "description": "面向文档知识库、检索增强和自主推理的开源平台。"
+    },
+    "agentscope-ai/agentscope": {
+      "organization": "AgentScope 开源社区",
+      "domain": "Multi-Agent / Runtime",
+      "description": "面向智能体开发、运行与可观测性的开源框架。"
+    },
+    "modelscope/ms-swift": {
+      "organization": "ModelScope 生态",
+      "domain": "LLM Training / Post-training",
+      "description": "支持大模型微调、偏好对齐和强化学习的训练框架。"
+    },
+    "vaexio/vaex": {
+      "organization": "Vaex 开源社区",
+      "domain": "Data Engineering",
+      "description": "面向大型表格数据的高效分析与处理框架。"
+    },
+    "YaoApp/yao": {
+      "organization": "Yao 开源社区",
+      "domain": "Agent Platform",
+      "description": "面向 Agent 与工作区管理的自托管平台。"
+    }
+  },
+  "descriptions": {
+    "opensandbox-group/OpenSandbox#3487": "跨语言 SDK 可靠性修复：统一 Python / Kotlin 重试退避倍率校验，拒绝 NaN/Infinity；补充边界回归测试与兼容性文档（PR 报告：本地 201 项相关测试通过）。",
+    "Algorineko/AgenticArXiv-RL#86": "修复多步 T5 轨迹平均奖励掩盖空答案的问题。",
+    "Algorineko/AgenticArXiv-RL#85": "修复图表分析空答案仍获得结果奖励的问题。",
+    "Algorineko/AgenticArXiv-RL#84": "为 v3 训练集增加可选的 T5 SFT 派生数据生成。",
+    "Algorineko/AgenticArXiv-RL#83": "基于 T4 快照离线补录抽取式 T5 图表分析数据。"
+  }
 }

@@ -1,8 +1,7 @@
-"""Update the profile's selected upstream, merged PR table. No external dependencies."""
+"""Refresh selected, merged upstream contributions; preserve README on API failure."""
 import html
 import json
 import os
-import re
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -34,28 +33,40 @@ def fetch_merged(username):
 
 
 def safe_text(value):
-    return html.escape(' '.join(value.split())).replace('|', '&#124;').replace('[', '&#91;').replace(']', '&#93;').replace('`', '&#96;')
+    return html.escape(' '.join(value.split())).replace('|', '&#124;').replace('[', '&#91;').replace(']', '&#93;').replace('`', '&#96;').replace('*', '&#42;')
 
 
 def render(items, config):
     repos = {name.lower(): name for name in config['repositories']}
     descriptions = config.get('descriptions', {})
-    labels = config.get('labels', {})
-    rows = []
+    metadata = config.get('project_metadata', {})
+    grouped = {}
     for item in items:
         repo = item['repository_url'].split('/repos/', 1)[-1]
-        if repo.lower() not in repos or not item.get('pull_request', {}).get('merged_at'):
+        merged_at = item.get('pull_request', {}).get('merged_at')
+        if repo.lower() not in repos or not merged_at:
             continue
         repo = repos[repo.lower()]
-        url = item['html_url']
-        number = item['number']
-        label = labels.get(repo, '')
-        project = f'**[{safe_text(repo.split("/")[-1])}](https://github.com/{repo})**' + (f'<br>{safe_text(label)}' if label else '')
-        desc = safe_text(descriptions.get(f'{repo}#{number}', item['title']))
-        rows.append((item['pull_request']['merged_at'], f'| {project} | [![Merged](assets/merged.svg)]({url}) [#{number}]({url})<br>{desc} |'))
-    if not rows:
+        grouped.setdefault(repo, {})[item['number']] = item
+    if not grouped:
         raise RuntimeError('No matching merged contributions returned; existing table preserved.')
-    return '\n'.join(['| Upstream project | Merged contribution |', '| :--- | :--- |'] + [row for _, row in sorted(rows, reverse=True)])
+    rows = []
+    for repo, by_number in grouped.items():
+        prs = sorted(by_number.values(), key=lambda item: (item['pull_request']['merged_at'], item['number']), reverse=True)
+        project = f'**[{safe_text(repo.split("/")[-1])}](https://github.com/{repo})**'
+        info = metadata.get(repo, {})
+        for key in ('organization', 'domain', 'description'):
+            if info.get(key):
+                value = safe_text(info[key])
+                project += '<br>' + (f'**{value}**' if key == 'organization' else value)
+        lines = [f'![Merged](assets/merged.svg) **{len(prs)} merged PR' + ('s**' if len(prs) != 1 else '**')]
+        for item in prs:
+            number = item['number']
+            url = item['html_url']
+            desc = safe_text(descriptions.get(f'{repo}#{number}', item['title']))
+            lines.append(f'**[#{number}]({url})** — {desc}')
+        rows.append((prs[0]['pull_request']['merged_at'], '| ' + project + ' | ' + '<br><br>'.join(lines) + ' |'))
+    return '\n'.join(['| 开源项目 / Project | 我的贡献 / Contributions |', '| :--- | :--- |'] + [row for _, row in sorted(rows, reverse=True)])
 
 
 def main():
