@@ -17,7 +17,7 @@
   "project_metadata": {
     "opensandbox-group/OpenSandbox": {
       "organization": "阿里巴巴 · AAIF",
-      "org_badge": "assets/portfolio/ui/org-alibaba-aaif.svg",
+      "org_badge": "assets/portfolio/ui/org-alibaba-aaif-logo.svg",
       "domain": "Agent Infra · 安全沙箱运行时",
       "description": "由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。"
     },

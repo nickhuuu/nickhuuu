@@ -86,7 +86,7 @@
 <tr>
 <td width="42%" valign="top">
 <p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-aaif.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif-logo.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
 <p><code>Agent Infra · 安全沙箱运行时</code></p>
 <p>由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
 </td>
@@ -187,6 +187,8 @@
 <tr>
 <td width="24%" valign="middle"><strong>Context &amp; Retrieval</strong></td>
 <td width="76%" valign="middle">
+  <img src="assets/portfolio/ontology.svg" height="26" alt="Ontology" />
+  <img src="assets/portfolio/llm-wiki.svg" height="26" alt="LLM Wiki" />
   <img src="assets/portfolio/graphrag.svg" height="26" alt="GraphRAG" />
   <img src="assets/portfolio/rag.svg" height="26" alt="RAG" />
   <img src="assets/portfolio/agentic-search.svg" height="26" alt="Agentic Search" />
@@ -223,22 +225,6 @@
   <img src="assets/portfolio/grpo.svg" height="26" alt="GRPO" />
   <img src="assets/portfolio/dpo.svg" height="26" alt="DPO" />
   <img src="assets/portfolio/agent-environment.svg" height="26" alt="Agent Environment" />
-</td>
-</tr>
-<tr>
-<td width="24%" valign="middle"><strong>Additional Engineering</strong></td>
-<td width="76%" valign="middle">
-  <img src="assets/portfolio/react.svg" height="26" alt="ReAct" />
-  <img src="assets/portfolio/hitl.svg" height="26" alt="HITL" />
-  <img src="assets/portfolio/token-budget.svg" height="26" alt="Token Budget" />
-  <img src="assets/portfolio/rrf.svg" height="26" alt="RRF" />
-  <img src="assets/portfolio/bm25.svg" height="26" alt="BM25" />
-  <img src="assets/portfolio/ontology.svg" height="26" alt="Ontology" />
-  <img src="assets/portfolio/mineru.svg" height="26" alt="MinerU" />
-  <img src="assets/portfolio/ocr.svg" height="26" alt="OCR" />
-  <img src="assets/portfolio/vlm.svg" height="26" alt="VLM" />
-  <img src="assets/portfolio/sse.svg" height="26" alt="SSE" />
-  <img src="assets/portfolio/git.svg" height="26" alt="Git" />
 </td>
 </tr>
 </table>
