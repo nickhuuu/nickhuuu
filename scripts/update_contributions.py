@@ -104,7 +104,7 @@ def render(items, config):
         if domain:
             badge_line.append(f'<code>{domain}</code>')
         if badge_line:
-            left_blocks.append('<p>' + '&nbsp; '.join(badge_line) + '</p>')
+            left_blocks.append('<p>' + '<br/>'.join(badge_line) + '</p>')
 
         if project_desc:
             left_blocks.append(f'<p>{project_desc}</p>')

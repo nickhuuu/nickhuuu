@@ -92,7 +92,7 @@
 <tr>
 <td width="42%" valign="top">
 <p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-aaif.svg" height="22" align="absmiddle" alt="阿里巴巴发起 · AAIF" />&nbsp; <code>Agent Infra · 安全沙箱运行时</code></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif.svg" height="22" align="absmiddle" alt="阿里巴巴发起 · AAIF" /><br/><code>Agent Infra · 安全沙箱运行时</code></p>
 <p>由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
 </td>
 <td width="58%" valign="top">
@@ -105,7 +105,7 @@
 <tr>
 <td width="42%" valign="top">
 <p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-community.svg" height="22" align="absmiddle" alt="Agentic RL 开源项目" />&nbsp; <code>Agentic RL · 大模型后训练</code></p>
+<p><img src="assets/portfolio/ui/org-community.svg" height="22" align="absmiddle" alt="Agentic RL 开源项目" /><br/><code>Agentic RL · 大模型后训练</code></p>
 <p>面向学术论文检索与多步 ReAct 工具调用智能体的强化学习后训练开源项目。完整覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建，聚焦 Agent 工具调用与后训练核心场景。</p>
 </td>
 <td width="58%" valign="top">
@@ -151,7 +151,7 @@
   <ul>
     <li>具备 Qwen / LoRA SFT 微调实践及上游后训练数据与奖励逻辑贡献</li>
     <li>持续探索 Agent 交互轨迹（Rollout）、Reward Design 与可验证奖励（RLVR）</li>
-    <li>关注 GRPO / DPO 后训练管线与确定性可复现训练环境构建</li>
+    <li>关注 GRPO / DPO 后训练管线与可复现训练环境构建</li>
   </ul>
 </td>
 <td width="50%" valign="top">
