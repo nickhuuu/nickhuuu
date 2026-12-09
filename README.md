@@ -130,6 +130,7 @@
     <li>工作区 Skills、Subagent 委派与流式事件驱动执行</li>
     <li>沙箱安全隔离、HITL 工具审批门禁与异常状态恢复</li>
   </ul>
+  <br/>
 </td>
 <td width="50%" valign="top">
   <h3><strong>02 · Evaluation &amp; Agent Evolution</strong></h3>
@@ -139,6 +140,7 @@
     <li>节点级全链路 Tracing、确定性回归评测与轨迹回放</li>
     <li>基于 GEPA 的反思式 Skill 优化与 Pareto 多目标筛选</li>
   </ul>
+  <br/>
 </td>
 </tr>
 <tr>
@@ -150,6 +152,7 @@
     <li>持续探索 Agent 交互轨迹（Rollout）、Reward Design 与可验证奖励（RLVR）</li>
     <li>关注 GRPO / DPO 后训练管线与可复现训练环境构建</li>
   </ul>
+  <br/>
 </td>
 <td width="50%" valign="top">
   <h3><strong>04 · Context Engineering &amp; Memory</strong></h3>
@@ -159,6 +162,7 @@
     <li>渐进式信息披露（Progressive Disclosure）与结构化记忆体系</li>
     <li>Agentic Search、GraphRAG、混合召回与可验证证据溯源</li>
   </ul>
+  <br/>
 </td>
 </tr>
 </table>
