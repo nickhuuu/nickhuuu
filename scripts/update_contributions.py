@@ -15,12 +15,22 @@ END = '<!-- contributions:end -->'
 
 def fetch_merged(username):
     token = os.environ.get('GITHUB_TOKEN') or os.environ.get('GH_TOKEN')
-    headers = {'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', 'User-Agent': 'profile-contributions'}
+    headers = {
+        'Accept': 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'User-Agent': 'profile-contributions',
+    }
     if token:
         headers['Authorization'] = f'Bearer {token}'
     all_items = []
     for page in range(1, 11):
-        query = urllib.parse.urlencode({'q': f'is:pr is:merged author:{username}', 'sort': 'updated', 'order': 'desc', 'per_page': 100, 'page': page})
+        query = urllib.parse.urlencode({
+            'q': f'is:pr is:merged author:{username}',
+            'sort': 'updated',
+            'order': 'desc',
+            'per_page': 100,
+            'page': page,
+        })
         req = urllib.request.Request('https://api.github.com/search/issues?' + query, headers=headers)
         with urllib.request.urlopen(req, timeout=45) as response:
             data = json.load(response)
@@ -32,8 +42,16 @@ def fetch_merged(username):
     raise RuntimeError('Search did not finish; existing contribution list preserved.')
 
 
-def safe_text(value):
-    return html.escape(' '.join(value.split())).replace('|', '&#124;').replace('[', '&#91;').replace(']', '&#93;').replace('`', '&#96;').replace('*', '&#42;')
+def safe_html(value):
+    return html.escape(' '.join(value.split()), quote=True)
+
+
+def format_pr_description(raw_text):
+    cleaned = ' '.join(raw_text.split())
+    if '：' in cleaned:
+        title, detail = cleaned.split('：', 1)
+        return f'<strong>{html.escape(title, quote=True)}</strong>：{html.escape(detail, quote=True)}'
+    return html.escape(cleaned, quote=True)
 
 
 def render(items, config):
@@ -50,23 +68,92 @@ def render(items, config):
         grouped.setdefault(repo, {})[item['number']] = item
     if not grouped:
         raise RuntimeError('No matching merged contributions returned; existing table preserved.')
+
     rows = []
     for repo, by_number in grouped.items():
-        prs = sorted(by_number.values(), key=lambda item: (item['pull_request']['merged_at'], item['number']), reverse=True)
-        project = f'**[{safe_text(repo.split("/")[-1])}](https://github.com/{repo})**'
+        prs = sorted(
+            by_number.values(),
+            key=lambda item: (item['pull_request']['merged_at'], item['number']),
+            reverse=True,
+        )
+        repo_name = safe_html(repo.split('/')[-1])
+        repo_url = f'https://github.com/{repo}'
         info = metadata.get(repo, {})
-        for key in ('organization', 'domain', 'description'):
-            if info.get(key):
-                value = safe_text(info[key])
-                project += '<br>' + (f'**{value}**' if key == 'organization' else value)
-        lines = [f'![Merged](assets/merged.svg) **{len(prs)} merged PR' + ('s**' if len(prs) != 1 else '**')]
+        org = safe_html(info.get('organization', ''))
+        org_badge = info.get('org_badge', '')
+        domain = safe_html(info.get('domain', ''))
+        project_desc = safe_html(info.get('description', ''))
+
+        stars_url = (
+            f'https://img.shields.io/github/stars/{repo}'
+            '?style=flat-square&amp;logo=github&amp;logoColor=d6fc68'
+            '&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c'
+        )
+        left_blocks = [
+            f'<p><strong><a href="{repo_url}">{repo_name}</a></strong>&nbsp;&nbsp;'
+            f'<a href="{repo_url}/stargazers"><img src="{stars_url}" height="20" align="absmiddle" alt="{repo_name} Stars" /></a></p>'
+        ]
+
+        badge_line = []
+        if org_badge:
+            badge_line.append(
+                f'<img src="{safe_html(org_badge)}" height="22" align="absmiddle" alt="{org}" />'
+            )
+        elif org:
+            badge_line.append(f'<strong>{org}</strong>')
+        if domain:
+            badge_line.append(f'<code>{domain}</code>')
+        if badge_line:
+            left_blocks.append('<p>' + '&nbsp; '.join(badge_line) + '</p>')
+
+        if project_desc:
+            left_blocks.append(f'<p>{project_desc}</p>')
+
+        pr_count_label = f'{len(prs)} Merged PR' + ('s' if len(prs) != 1 else '')
+        right_header = (
+            '<p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />'
+            f'&nbsp;&nbsp;<strong>{pr_count_label}</strong></p>'
+        )
+
+        pr_items = []
         for item in prs:
             number = item['number']
-            url = item['html_url']
-            desc = safe_text(descriptions.get(f'{repo}#{number}', item['title']))
-            lines.append(f'**[#{number}]({url})** — {desc}')
-        rows.append((prs[0]['pull_request']['merged_at'], '| ' + project + ' | ' + '<br><br>'.join(lines) + ' |'))
-    return '\n'.join(['| 开源项目 / Project | 我的贡献 / Contributions |', '| :--- | :--- |'] + [row for _, row in sorted(rows, reverse=True)])
+            url = html.escape(item['html_url'], quote=True)
+            pr_badge_url = (
+                f'https://img.shields.io/badge/PR-%23{number}-243b2c'
+                '?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c'
+            )
+            desc_html = format_pr_description(descriptions.get(f'{repo}#{number}', item['title']))
+            pr_items.append(
+                '  <li>'
+                f'<a href="{url}"><img src="{pr_badge_url}" height="20" align="absmiddle" alt="PR #{number}" /></a> '
+                f'{desc_html}'
+                '</li>'
+            )
+
+        right_html = right_header + '\n<ul>\n' + '\n'.join(pr_items) + '\n</ul>'
+        row_html = (
+            '<tr>\n'
+            f'<td width="42%" valign="top">\n' + '\n'.join(left_blocks) + '\n</td>\n'
+            f'<td width="58%" valign="top">\n{right_html}\n</td>\n'
+            '</tr>'
+        )
+        rows.append((prs[0]['pull_request']['merged_at'], row_html))
+
+    body = '\n'.join(row for _, row in sorted(rows, reverse=True))
+    return (
+        '<table>\n'
+        '<thead>\n'
+        '<tr>\n'
+        '<th width="42%" align="left">开源项目与背景 / Upstream Project</th>\n'
+        '<th width="58%" align="left">已合并核心贡献 / Merged Contributions</th>\n'
+        '</tr>\n'
+        '</thead>\n'
+        '<tbody>\n'
+        f'{body}\n'
+        '</tbody>\n'
+        '</table>'
+    )
 
 
 def main():

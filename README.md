@@ -1,82 +1,236 @@
-<img src="assets/portfolio/hero.png" width="100%" alt="NICKHUUU · Coding SPACE · Agent &amp; LLM Engineering" />
+<p align="center">
+  <img src="assets/portfolio/hero.png" width="100%" alt="NICKHUUU · Coding SPACE · Agent &amp; LLM Engineering" />
+</p>
 
-# Agent & LLM Engineering
+<p align="center">
+  <strong>构建可执行、可验证、可演进的 Agent 系统</strong><br/>
+  围绕智能体运行时、评测反馈、模型后训练与长上下文管理，探索复杂任务的可靠执行与持续演进。
+</p>
 
-**构建可执行、可验证、可演进的 Agent 系统。** 围绕智能体运行时、评测反馈、模型后训练与长上下文管理，探索复杂任务的可靠执行和持续演进。
+<p align="center">
+  <img src="assets/portfolio/ui/pillar-harness.svg" height="26" alt="Agent Harness" />&nbsp;
+  <img src="assets/portfolio/ui/pillar-eval.svg" height="26" alt="Evaluation &amp; Evals" />&nbsp;
+  <img src="assets/portfolio/ui/pillar-rl.svg" height="26" alt="Agentic RL" />&nbsp;
+  <img src="assets/portfolio/ui/pillar-context.svg" height="26" alt="Context Engineering" />
+</p>
 
-**Agent Harness** · **Evaluation** · **Agentic RL** · **Context Engineering**
+---
 
 ## 01 / Featured Projects · 代表作品
 
 <table>
 <tr>
-<td width="43%" valign="middle"><a href="https://nickhuuu.github.io/PyHarness-Code-Studio/"><img src="https://raw.githubusercontent.com/nickhuuu/PyHarness-Code-Studio/main/docs/screenshots/workbench-approval-diff.png" width="100%" alt="ORION Coder 实际工作台截图" /></a></td>
-<td width="57%" valign="top">
-<h3>ORION Coder</h3>
-<strong>面向代码任务的 Agent Harness 与执行工作台</strong><br/><br/>
-流式事件、工作区级 Skills、Subagent 委派、工具审批、Git Diff 审查与回滚。<br/><br/>
-<code>Agent Harness</code> <code>Pydantic AI</code> <code>HITL</code><br/><br/>
-<strong><a href="https://nickhuuu.github.io/PyHarness-Code-Studio/">体验项目</a></strong> · <a href="https://github.com/nickhuuu/PyHarness-Code-Studio">查看源码</a>
+<td width="45%" valign="middle">
+  <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/">
+    <img src="https://raw.githubusercontent.com/nickhuuu/PyHarness-Code-Studio/main/docs/screenshots/workbench-approval-diff.png" width="100%" alt="ORION Coder 实际工作台截图" />
+  </a>
+</td>
+<td width="55%" valign="top">
+  <p>
+    <strong><a href="https://github.com/nickhuuu/PyHarness-Code-Studio">ORION Coder</a></strong>&nbsp;&nbsp;
+    <a href="https://github.com/nickhuuu/PyHarness-Code-Studio/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/PyHarness-Code-Studio?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ORION Coder Stars" /></a>
+  </p>
+  <p><strong>面向代码任务的 Agent Harness 与本地执行工作台</strong></p>
+  <ul>
+    <li>支持流式事件驱动、工作区级 Skills 加载与 Subagent 任务委派</li>
+    <li>内置 HITL 工具审批门禁、Git Diff 变更审查与一键安全回滚</li>
+  </ul>
+  <p>
+    <img src="assets/portfolio/agent-harness.svg" height="24" alt="Agent Harness" />&nbsp;
+    <img src="assets/portfolio/pydantic-ai.svg" height="24" alt="Pydantic AI" />&nbsp;
+    <img src="assets/portfolio/hitl.svg" height="24" alt="HITL" />&nbsp;
+    <img src="assets/portfolio/skills.svg" height="24" alt="Skills" />
+  </p>
+  <p>
+    <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
+    <a href="https://github.com/nickhuuu/PyHarness-Code-Studio"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
+  </p>
 </td>
 </tr>
 <tr>
-<td width="43%" valign="middle"><a href="https://nickhuuu.github.io/OfferBuddy/"><img src="https://raw.githubusercontent.com/nickhuuu/OfferBuddy/main/assets/readme/screenshots/homepage.jpg" width="100%" alt="OfferBuddy 官网首页截图" /></a></td>
-<td width="57%" valign="top">
-<h3>OfferBuddy</h3>
-<strong>AI 技术面试与实战复盘平台</strong><br/><br/>
-知识图谱双路召回、多角色 Agent 协作，支持动态追问、在线判题及面试复盘。<br/><br/>
-<code>Multi-Agent</code> <code>GraphRAG</code> <code>MCP</code><br/><br/>
-<strong><a href="https://nickhuuu.github.io/OfferBuddy/">体验项目</a></strong> · <a href="https://github.com/nickhuuu/OfferBuddy">查看源码</a>
+<td width="45%" valign="middle">
+  <a href="https://nickhuuu.github.io/OfferBuddy/">
+    <img src="https://raw.githubusercontent.com/nickhuuu/OfferBuddy/main/assets/readme/screenshots/homepage.jpg" width="100%" alt="OfferBuddy 官网首页截图" />
+  </a>
+</td>
+<td width="55%" valign="top">
+  <p>
+    <strong><a href="https://github.com/nickhuuu/OfferBuddy">OfferBuddy</a></strong>&nbsp;&nbsp;
+    <a href="https://github.com/nickhuuu/OfferBuddy/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/OfferBuddy?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OfferBuddy Stars" /></a>
+  </p>
+  <p><strong>AI 技术面试与实战复盘平台</strong></p>
+  <ul>
+    <li>基于知识图谱双路召回与多角色 Agent 协作，构建真实面试推演链路</li>
+    <li>支持上下文动态追问、在线判题与结构化薄弱点复盘报告</li>
+  </ul>
+  <p>
+    <img src="assets/portfolio/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
+    <img src="assets/portfolio/graphrag.svg" height="24" alt="GraphRAG" />&nbsp;
+    <img src="assets/portfolio/mcp.svg" height="24" alt="MCP" />
+  </p>
+  <p>
+    <a href="https://nickhuuu.github.io/OfferBuddy/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
+    <a href="https://github.com/nickhuuu/OfferBuddy"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
+  </p>
 </td>
 </tr>
 </table>
 
-## 02 / Open Source Contributions · 开源贡献
+## 02 / Open Source Contributions · 开源社区贡献
 
-**向上游开源项目贡献代码、测试与训练数据，聚焦 Agent Infra、LLM Post-training 和智能体可靠性。**
+> **深度参与大厂及前沿 AI 开源项目建设，以实际 Merged PR 贡献核心代码修复、边界回归测试与后训练数据管线**——聚焦 **Agent Infra** 与 **Agentic RL**，持续提升生产级智能体系统的可靠性与训练质量。
 
 <!-- contributions:start -->
-| 开源项目 / Project | 我的贡献 / Contributions |
-| :--- | :--- |
-| **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)**<br>**阿里巴巴发起 · AAIF**<br>Agent Infra / Sandbox<br>面向 AI Agent 的安全隔离执行环境，支持代码执行、工具运行及 Docker/Kubernetes 沙箱。 | ![Merged](assets/merged.svg) **1 merged PR**<br><br>**[#3487](https://github.com/opensandbox-group/OpenSandbox/pull/3487)** — 跨语言 SDK 可靠性修复：统一 Python / Kotlin 重试退避倍率校验，拒绝 NaN/Infinity；补充边界回归测试与兼容性文档（PR 报告：本地 201 项相关测试通过）。 |
-| **[AgenticArXiv-RL](https://github.com/Algorineko/AgenticArXiv-RL)**<br>**开源社区项目**<br>Agentic RL / Post-training<br>面向 arXiv 检索工具智能体的训练项目，涵盖 SFT、DPO、GRPO/OPD 与可复现环境。 | ![Merged](assets/merged.svg) **4 merged PRs**<br><br>**[#86](https://github.com/Algorineko/AgenticArXiv-RL/pull/86)** — 修复多步 T5 轨迹平均奖励掩盖空答案的问题。<br><br>**[#85](https://github.com/Algorineko/AgenticArXiv-RL/pull/85)** — 修复图表分析空答案仍获得结果奖励的问题。<br><br>**[#84](https://github.com/Algorineko/AgenticArXiv-RL/pull/84)** — 为 v3 训练集增加可选的 T5 SFT 派生数据生成。<br><br>**[#83](https://github.com/Algorineko/AgenticArXiv-RL/pull/83)** — 基于 T4 快照离线补录抽取式 T5 图表分析数据。 |
+<table>
+<thead>
+<tr>
+<th width="42%" align="left">开源项目与背景 / Upstream Project</th>
+<th width="58%" align="left">已合并核心贡献 / Merged Contributions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif.svg" height="22" align="absmiddle" alt="阿里巴巴发起 · AAIF" />&nbsp; <code>Agent Infra · 安全沙箱运行时</code></p>
+<p>由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
+</td>
+<td width="58%" valign="top">
+<p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />&nbsp;&nbsp;<strong>1 Merged PR</strong></p>
+<ul>
+  <li><a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a> <strong>跨语言 SDK 健壮性修复</strong>：统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入；补充边界回归测试与兼容性文档（本地 201 项相关测试通过）。</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=github&amp;logoColor=d6fc68&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-community.svg" height="22" align="absmiddle" alt="Agentic RL 开源项目" />&nbsp; <code>Agentic RL · 大模型后训练</code></p>
+<p>面向学术论文检索与多步 ReAct 工具调用智能体的强化学习后训练开源项目。完整覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建，聚焦 Agent 工具调用与后训练核心场景。</p>
+</td>
+<td width="58%" valign="top">
+<p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />&nbsp;&nbsp;<strong>4 Merged PRs</strong></p>
+<ul>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86"><img src="https://img.shields.io/badge/PR-%2386-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #86" /></a> <strong>多步轨迹奖励判定修复</strong>：修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85"><img src="https://img.shields.io/badge/PR-%2385-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #85" /></a> <strong>图表分析评测修复</strong>：修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84"><img src="https://img.shields.io/badge/PR-%2384-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #84" /></a> <strong>SFT 训练数据管线扩展</strong>：为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #83" /></a> <strong>离线数据补录</strong>：基于 T4 快照离线补录抽取式 T5 图表分析训练数据。</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
 <!-- contributions:end -->
 
-<sub>仅展示选定上游项目的已合并 PR，点击编号查看具体贡献。</sub>
+<sub>仅展示已合并至上游主分支的代表性 PR，由 GitHub Actions 每日自动同步；点击 <code>PR</code> 按钮可直接查看对应代码改动与审查记录。</sub>
 
-## 03 / Engineering Focus · 技术能力
+## 03 / Engineering Focus · 核心技术能力
 
-### Agent Harness & Runtime
-**长程任务执行与智能体系统架构。** 任务规划（Planning）、Tool Calling / MCP、多 Agent 协作、Skills / Subagent、流式事件、沙箱隔离、HITL 审批与异常恢复。
-
-### Evaluation & Agent Evolution
-**评测驱动的质量优化与 LLMOps。** 金标数据集、自动化 Evals、Badcase 归因、全链路 Tracing、回归评测与回放；基于 GEPA 的反思式 Skill 优化和 Pareto 多目标筛选。
-
-### Agentic RL & LLM Post-training
-**面向工具调用、长程决策与任务成功率的模型优化。** 已有 Qwen / LoRA SFT 实践及上游训练数据、奖励判定代码贡献；持续探索 Agent 交互轨迹（Rollout）、Reward Design、可验证奖励（RLVR）、GRPO 与训练环境构建。
-
-### Context Engineering & Memory
-**面向复杂任务的上下文管理与知识增强。** Token Budget、Context Compaction、上下文隔离、渐进式加载、结构化 Memory、Agentic Search、GraphRAG、混合召回与证据溯源。
+<table>
+<tr>
+<td width="50%" valign="top">
+  <p><strong>01 · Agent Harness &amp; Runtime</strong><br/><sub>长程任务执行与智能体系统架构</sub></p>
+  <ul>
+    <li>任务规划（Planning）、Tool Calling / MCP 与多 Agent 协作编排</li>
+    <li>工作区 Skills、Subagent 委派与流式事件驱动执行</li>
+    <li>沙箱安全隔离、HITL 工具审批门禁与异常状态恢复</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <p><strong>02 · Evaluation &amp; Agent Evolution</strong><br/><sub>评测驱动的质量优化与 LLMOps</sub></p>
+  <ul>
+    <li>金标数据集建设、自动化 Evals 与 Badcase 精细归因</li>
+    <li>节点级全链路 Tracing、确定性回归评测与轨迹回放</li>
+    <li>基于 GEPA 的反思式 Skill 优化与 Pareto 多目标筛选</li>
+  </ul>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+  <p><strong>03 · Agentic RL &amp; LLM Post-training</strong><br/><sub>面向工具调用与任务成功率的模型优化</sub></p>
+  <ul>
+    <li>具备 Qwen / LoRA SFT 微调实践及上游后训练数据与奖励逻辑贡献</li>
+    <li>持续探索 Agent 交互轨迹（Rollout）、Reward Design 与可验证奖励（RLVR）</li>
+    <li>关注 GRPO / DPO 后训练管线与确定性可复现训练环境构建</li>
+  </ul>
+</td>
+<td width="50%" valign="top">
+  <p><strong>04 · Context Engineering &amp; Memory</strong><br/><sub>面向复杂任务的上下文管理与知识增强</sub></p>
+  <ul>
+    <li>Token Budget 调度、Context Compaction 与子任务上下文隔离</li>
+    <li>渐进式信息披露（Progressive Disclosure）与结构化记忆体系</li>
+    <li>Agentic Search、GraphRAG、混合召回与可验证证据溯源</li>
+  </ul>
+</td>
+</tr>
+</table>
 
 ## 04 / Engineering Stack · 技术栈
 
-**Agent Runtime & Tooling**  
-![Python](assets/portfolio/python.svg) ![Pydantic AI](assets/portfolio/pydantic-ai.svg) ![LangGraph](assets/portfolio/langgraph.svg) ![PiAgent](assets/portfolio/piagent.svg) ![MCP](assets/portfolio/mcp.svg) ![Skills](assets/portfolio/skills.svg) ![Multi-Agent](assets/portfolio/multi-agent.svg) ![Sandbox](assets/portfolio/sandbox.svg)
+<table>
+<tr>
+<td width="24%" valign="middle"><strong>Agent Runtime &amp; Tooling</strong></td>
+<td width="76%" valign="middle">
+  <img src="assets/portfolio/python.svg" height="26" alt="Python" />
+  <img src="assets/portfolio/pydantic-ai.svg" height="26" alt="Pydantic AI" />
+  <img src="assets/portfolio/langgraph.svg" height="26" alt="LangGraph" />
+  <img src="assets/portfolio/piagent.svg" height="26" alt="PiAgent" />
+  <img src="assets/portfolio/mcp.svg" height="26" alt="MCP" />
+  <img src="assets/portfolio/skills.svg" height="26" alt="Skills" />
+  <img src="assets/portfolio/multi-agent.svg" height="26" alt="Multi-Agent" />
+  <img src="assets/portfolio/sandbox.svg" height="26" alt="Sandbox" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><strong>Evaluation &amp; Optimization</strong></td>
+<td width="76%" valign="middle">
+  <img src="assets/portfolio/langfuse.svg" height="26" alt="Langfuse" />
+  <img src="assets/portfolio/gepa.svg" height="26" alt="GEPA" />
+  <img src="assets/portfolio/pytest.svg" height="26" alt="pytest" />
+  <img src="assets/portfolio/regression-testing.svg" height="26" alt="Regression Testing" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><strong>Context &amp; Retrieval</strong></td>
+<td width="76%" valign="middle">
+  <img src="assets/portfolio/graphrag.svg" height="26" alt="GraphRAG" />
+  <img src="assets/portfolio/rag.svg" height="26" alt="RAG" />
+  <img src="assets/portfolio/agentic-search.svg" height="26" alt="Agentic Search" />
+  <img src="assets/portfolio/milvus.svg" height="26" alt="Milvus" />
+  <img src="assets/portfolio/reranking.svg" height="26" alt="Reranking" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><strong>Model Fine-tuning</strong></td>
+<td width="76%" valign="middle">
+  <img src="assets/portfolio/qwen.svg" height="26" alt="Qwen" />
+  <img src="assets/portfolio/lora.svg" height="26" alt="LoRA" />
+  <img src="assets/portfolio/sft.svg" height="26" alt="SFT" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><strong>Engineering Infrastructure</strong></td>
+<td width="76%" valign="middle">
+  <img src="assets/portfolio/fastapi.svg" height="26" alt="FastAPI" />
+  <img src="assets/portfolio/typescript.svg" height="26" alt="TypeScript" />
+  <img src="assets/portfolio/docker.svg" height="26" alt="Docker" />
+  <img src="assets/portfolio/postgresql.svg" height="26" alt="PostgreSQL" />
+  <img src="assets/portfolio/redis.svg" height="26" alt="Redis" />
+  <img src="assets/portfolio/github-actions.svg" height="26" alt="GitHub Actions" />
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><strong>Training &amp; RL Exploration</strong></td>
+<td width="76%" valign="middle">
+  <code>Agentic RL</code> <code>Rollout</code> <code>Reward Design</code> <code>RLVR</code> <code>GRPO</code> <code>DPO</code> <code>Agent Environment</code>
+</td>
+</tr>
+<tr>
+<td width="24%" valign="middle"><strong>Additional Engineering</strong></td>
+<td width="76%" valign="middle">
+  <code>ReAct</code> <code>HITL</code> <code>Token Budget</code> <code>RRF</code> <code>BM25</code> <code>Ontology</code> <code>MinerU</code> <code>OCR</code> <code>VLM</code> <code>SSE</code> <code>Git</code>
+</td>
+</tr>
+</table>
 
-**Evaluation & Optimization**  
-![Langfuse](assets/portfolio/langfuse.svg) ![GEPA](assets/portfolio/gepa.svg) ![pytest](assets/portfolio/pytest.svg) ![Regression Testing](assets/portfolio/regression-testing.svg)
-
-**Context & Retrieval**  
-![GraphRAG](assets/portfolio/graphrag.svg) ![RAG](assets/portfolio/rag.svg) ![Agentic Search](assets/portfolio/agentic-search.svg) ![Milvus](assets/portfolio/milvus.svg) ![Reranking](assets/portfolio/reranking.svg)
-
-**Model Fine-tuning**  
-![Qwen](assets/portfolio/qwen.svg) ![LoRA](assets/portfolio/lora.svg) ![SFT](assets/portfolio/sft.svg)
-
-**Engineering Infrastructure**  
-![FastAPI](assets/portfolio/fastapi.svg) ![TypeScript](assets/portfolio/typescript.svg) ![Docker](assets/portfolio/docker.svg) ![PostgreSQL](assets/portfolio/postgresql.svg) ![Redis](assets/portfolio/redis.svg) ![GitHub Actions](assets/portfolio/github-actions.svg)
-
-**Training & RL Exploration** — Agentic RL · Rollout · Reward Design · RLVR · GRPO · DPO · Agent Environment
-
-**Additional Engineering** — ReAct · HITL · Token Budget · RRF · BM25 · Ontology · MinerU · OCR · VLM · SSE · Git
-
-<sub>Training & RL Exploration 为持续研究方向；不将上游代码贡献等同于完整 RL 训练系统落地。</sub>
+<sub><code>Training &amp; RL Exploration</code> 为持续研究方向；不将上游代码贡献等同于完整 RL 训练系统落地。</sub>

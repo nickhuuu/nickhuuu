@@ -17,70 +17,82 @@
   "project_metadata": {
     "opensandbox-group/OpenSandbox": {
       "organization": "阿里巴巴发起 · AAIF",
-      "domain": "Agent Infra / Sandbox",
-      "description": "面向 AI Agent 的安全隔离执行环境，支持代码执行、工具运行及 Docker/Kubernetes 沙箱。"
+      "org_badge": "assets/portfolio/ui/org-alibaba-aaif.svg",
+      "domain": "Agent Infra · 安全沙箱运行时",
+      "description": "由阿里巴巴开源并捐赠至 Linux 基金会旗下 Agentic AI Foundation (AAIF) 的企业级 AI Agent 通用沙箱基础设施。面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。"
     },
     "Algorineko/AgenticArXiv-RL": {
-      "organization": "开源社区项目",
-      "domain": "Agentic RL / Post-training",
-      "description": "面向 arXiv 检索工具智能体的训练项目，涵盖 SFT、DPO、GRPO/OPD 与可复现环境。"
-    },
-    "gepa-ai/gepa": {
-      "organization": "GEPA 开源社区",
-      "domain": "Reflective Optimization",
-      "description": "基于反思反馈的提示词、代码与 Agent 优化框架。"
-    },
-    "alibaba/open-code-review": {
-      "organization": "阿里巴巴",
-      "domain": "Coding Agent / Code Review",
-      "description": "结合确定性规则与 LLM Agent 的自动化代码审查工具。"
-    },
-    "modelscope/FunASR": {
-      "organization": "ModelScope 生态",
-      "domain": "Speech AI / ASR",
-      "description": "语音识别、流式推理与语音工具链。"
-    },
-    "verl-project/verl": {
-      "organization": "verl 开源社区",
-      "domain": "LLM Post-training / RL",
-      "description": "面向大模型的高效强化学习后训练框架。"
+      "organization": "Agentic RL 开源项目",
+      "org_badge": "assets/portfolio/ui/org-community.svg",
+      "domain": "Agentic RL · 大模型后训练",
+      "description": "面向学术论文检索与多步 ReAct 工具调用智能体的强化学习后训练开源项目。完整覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建，聚焦 Agent 工具调用与后训练核心场景。"
     },
     "bytedance/deer-flow": {
-      "organization": "字节跳动",
-      "domain": "Long-horizon Agent / Harness",
-      "description": "结合沙箱、记忆、工具和子智能体的长程任务执行框架。"
+      "organization": "字节跳动开源",
+      "org_badge": "assets/portfolio/ui/org-bytedance.svg",
+      "domain": "Long-horizon Agent · Harness",
+      "description": "由字节跳动开源的长程深度研究与多智能体任务执行框架，集成沙箱执行、持久化记忆、MCP 工具编排与子智能体协作，面向复杂研究与自动化工程任务。"
     },
     "Tencent/WeKnora": {
-      "organization": "腾讯",
-      "domain": "RAG / Knowledge Agent",
-      "description": "面向文档知识库、检索增强和自主推理的开源平台。"
+      "organization": "腾讯开源",
+      "org_badge": "assets/portfolio/ui/org-tencent.svg",
+      "domain": "RAG · 企业级知识智能体",
+      "description": "由腾讯开源的文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
+    },
+    "alibaba/open-code-review": {
+      "organization": "阿里巴巴开源",
+      "org_badge": "assets/portfolio/ui/org-alibaba.svg",
+      "domain": "Coding Agent · 自动化代码审查",
+      "description": "由阿里巴巴开源的智能代码审查工具，结合确定性静态规则与 LLM Coding Agent，实现 PR 变更理解、缺陷检测与工程规范自动校验。"
     },
     "agentscope-ai/agentscope": {
-      "organization": "AgentScope 开源社区",
-      "domain": "Multi-Agent / Runtime",
-      "description": "面向智能体开发、运行与可观测性的开源框架。"
+      "organization": "阿里通义 · AgentScope",
+      "org_badge": "assets/portfolio/ui/org-agentscope.svg",
+      "domain": "Multi-Agent · 运行时与可观测性",
+      "description": "由阿里通义实验室发起的多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。"
     },
     "modelscope/ms-swift": {
-      "organization": "ModelScope 生态",
-      "domain": "LLM Training / Post-training",
-      "description": "支持大模型微调、偏好对齐和强化学习的训练框架。"
+      "organization": "阿里 ModelScope 魔搭",
+      "org_badge": "assets/portfolio/ui/org-modelscope.svg",
+      "domain": "LLM Post-training · 微调与对齐",
+      "description": "阿里巴巴 ModelScope 魔搭社区官方大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。"
+    },
+    "modelscope/FunASR": {
+      "organization": "阿里 ModelScope 魔搭",
+      "org_badge": "assets/portfolio/ui/org-modelscope.svg",
+      "domain": "Speech AI · 语音识别基础设施",
+      "description": "阿里巴巴通义实验室与 ModelScope 开源的工业级语音识别工具链，涵盖端到端 ASR、流式推理、语音端点检测与部署方案。"
+    },
+    "verl-project/verl": {
+      "organization": "字节 Seed · verl 社区",
+      "org_badge": "assets/portfolio/ui/org-verl.svg",
+      "domain": "LLM Post-training · 大规模 RL",
+      "description": "由字节跳动 Seed 团队发起的高性能大模型强化学习训练框架（HybridFlow），支持大规模分布式 PPO、GRPO 等 RLHF / Agentic RL 后训练。"
+    },
+    "gepa-ai/gepa": {
+      "organization": "UC Berkeley · GEPA",
+      "org_badge": "assets/portfolio/ui/org-gepa.svg",
+      "domain": "Agent Evolution · 反思式优化",
+      "description": "基于自然语言反思反馈与 Pareto 多目标进化的提示词、代码及 Agent 系统自动优化框架。"
     },
     "vaexio/vaex": {
-      "organization": "Vaex 开源社区",
-      "domain": "Data Engineering",
-      "description": "面向大型表格数据的高效分析与处理框架。"
+      "organization": "开源社区项目",
+      "org_badge": "assets/portfolio/ui/org-oss.svg",
+      "domain": "Data Engineering · 大规模数据处理",
+      "description": "面向十亿级表格数据的核外（Out-of-Core）惰性计算与高性能数据分析框架。"
     },
     "YaoApp/yao": {
-      "organization": "Yao 开源社区",
-      "domain": "Agent Platform",
-      "description": "面向 Agent 与工作区管理的自托管平台。"
+      "organization": "开源社区项目",
+      "org_badge": "assets/portfolio/ui/org-oss.svg",
+      "domain": "Agent Platform · 自托管工作区",
+      "description": "面向 AI Agent 应用与工作区编排的开源自托管引擎与开发平台。"
     }
   },
   "descriptions": {
-    "opensandbox-group/OpenSandbox#3487": "跨语言 SDK 可靠性修复：统一 Python / Kotlin 重试退避倍率校验，拒绝 NaN/Infinity；补充边界回归测试与兼容性文档（PR 报告：本地 201 项相关测试通过）。",
-    "Algorineko/AgenticArXiv-RL#86": "修复多步 T5 轨迹平均奖励掩盖空答案的问题。",
-    "Algorineko/AgenticArXiv-RL#85": "修复图表分析空答案仍获得结果奖励的问题。",
-    "Algorineko/AgenticArXiv-RL#84": "为 v3 训练集增加可选的 T5 SFT 派生数据生成。",
-    "Algorineko/AgenticArXiv-RL#83": "基于 T4 快照离线补录抽取式 T5 图表分析数据。"
+    "opensandbox-group/OpenSandbox#3487": "跨语言 SDK 健壮性修复：统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入；补充边界回归测试与兼容性文档（本地 201 项相关测试通过）。",
+    "Algorineko/AgenticArXiv-RL#86": "多步轨迹奖励判定修复：修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。",
+    "Algorineko/AgenticArXiv-RL#85": "图表分析评测修复：修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。",
+    "Algorineko/AgenticArXiv-RL#84": "SFT 训练数据管线扩展：为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。",
+    "Algorineko/AgenticArXiv-RL#83": "离线数据补录：基于 T4 快照离线补录抽取式 T5 图表分析训练数据。"
   }
 }
