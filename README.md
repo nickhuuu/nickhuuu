@@ -197,7 +197,6 @@
   <img src="assets/portfolio/rag.svg" height="26" alt="RAG" />
   <img src="assets/portfolio/agentic-search.svg" height="26" alt="Agentic Search" />
   <img src="assets/portfolio/milvus.svg" height="26" alt="Milvus" />
-  <img src="assets/portfolio/reranking.svg" height="26" alt="Reranking" />
 </td>
 </tr>
 <tr>
