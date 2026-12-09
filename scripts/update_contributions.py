@@ -1,4 +1,4 @@
-"""Refresh merged upstream contributions with native GitHub-style diffstat SVGs."""
+"""Refresh merged upstream contributions as a strict symmetrical 3-line pure HTML table."""
 import html
 import json
 import os
@@ -20,6 +20,21 @@ STAR_LOGO = (
     'OTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAg'
     'MSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B'
 )
+
+EXTENSIBLE_TEMPLATE = """<!-- 新增开源项目标准模板（复制后取消注释并替换字段）：
+<tr>
+<td width="30%" valign="top">
+<a href="https://github.com/OWNER/REPO"><b>ProjectName</b></a>&nbsp;<a href="https://github.com/OWNER/REPO/stargazers"><img src="https://img.shields.io/github/stars/OWNER/REPO?style=flat-square&amp;logo=github&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="18" align="absmiddle" alt="ProjectName Stars" /></a><br/>
+极简一句话项目定位（1～2 行内）。<br/>
+<sub>Organization · Domain Tag</sub>
+</td>
+<td width="70%" valign="top">
+<b>PR 核心标题</b>&nbsp;<a href="https://github.com/OWNER/REPO/pull/123"><img src="https://img.shields.io/badge/PR-%23123-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="18" align="absmiddle" alt="PR #123" /></a>&nbsp;<a href="https://github.com/OWNER/REPO/pull/123/files"><img src="assets/portfolio/diff/owner__repo__123.svg" height="18" align="absmiddle" alt="+100 -10" /></a><br/>
+1～2 句精炼的核心改动说明与解决的问题。<br/>
+<sub>✓ 测试覆盖率或回归验证结果（可选）</sub>
+</td>
+</tr>
+-->"""
 
 
 def api_headers():
@@ -72,18 +87,16 @@ def fetch_repo_meta(repo, headers):
     data = api_get_json(f'https://api.github.com/repos/{repo}', headers)
     owner = data.get('owner', {}).get('login', repo.split('/')[0])
     topics = data.get('topics') or []
-    domain = ' · '.join(topics[:2]) if topics else (data.get('language') or 'Open Source')
+    domain = ' / '.join(topics[:2]) if topics else (data.get('language') or 'Open Source')
     return {
         'display_name': data.get('name', repo.split('/')[-1]),
         'organization': owner,
-        'org_badge': '',
         'domain': domain,
         'description': data.get('description') or '',
     }
 
 
 def compute_diff_blocks(additions, deletions):
-    """Compute classic GitHub 5-block diffstat colors: ('add' | 'del' | 'neutral')."""
     total = additions + deletions
     if total == 0:
         return ['neutral'] * 5
@@ -99,7 +112,6 @@ def compute_diff_blocks(additions, deletions):
 
 
 def build_diffstat_svg(additions, deletions):
-    """Generate a compact 20px-tall GitHub-native diffstat SVG (+add -del ■■■■■)."""
     add_str = f'+{additions:,}'
     del_str = f'-{deletions:,}'
     char_w = 7.0
@@ -108,7 +120,7 @@ def build_diffstat_svg(additions, deletions):
     x_del = x_add + add_w + 6.0
     del_w = len(del_str) * char_w
     x_blocks = x_del + del_w + 8.0
-    blocks_w = 5 * 7 + 4 * 2  # 43px
+    blocks_w = 5 * 7 + 4 * 2
     width = int(round(x_blocks + blocks_w + 8.0))
 
     palette = {'add': '#3fb950', 'del': '#f85149', 'neutral': '#3d444d'}
@@ -141,7 +153,7 @@ def safe_html(value):
 
 
 def render_pr_block(item, repo, descriptions, rel_diff, stats):
-    """Render one PR as a clean compact block: Meta row -> Bold Title + Summary -> Optional Verification."""
+    """Strict 3-line pure-HTML PR entry (no <p>, no blank lines, all badges height=18)."""
     number = item['number']
     url = html.escape(item['html_url'], quote=True)
     pr_badge_url = (
@@ -149,36 +161,35 @@ def render_pr_block(item, repo, descriptions, rel_diff, stats):
         '?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c'
     )
     diff_alt = f'+{stats["additions"]:,} -{stats["deletions"]:,}'
-    meta_line = (
-        f'<a href="{url}"><img src="{pr_badge_url}" height="20" align="absmiddle" alt="PR #{number}" /></a>&nbsp;'
-        f'<a href="{url}/files"><img src="{rel_diff}" height="20" align="absmiddle" alt="{diff_alt}" /></a>'
+    badges = (
+        f'<a href="{url}"><img src="{pr_badge_url}" height="18" align="absmiddle" alt="PR #{number}" /></a>&nbsp;'
+        f'<a href="{url}/files"><img src="{rel_diff}" height="18" align="absmiddle" alt="{diff_alt}" /></a>'
     )
 
     entry = descriptions.get(f'{repo}#{number}')
-    lines = [meta_line]
+    title = safe_html(item['title'])
+    summary = ''
+    verification = []
 
     if isinstance(entry, dict):
         title = safe_html(entry.get('title', item['title']))
         summary = safe_html(entry.get('summary', ''))
-        verification = entry.get('verification') or []
-        if summary:
-            lines.append(f'<strong>{title}</strong><br/>{summary}')
-        else:
-            lines.append(f'<strong>{title}</strong>')
-        if verification:
-            chips = ' · '.join(f'<code>{safe_html(v)}</code>' for v in verification)
-            lines.append(f'<sub>验证：{chips}</sub>')
+        verification = [safe_html(v) for v in (entry.get('verification') or []) if str(v).strip()]
     elif isinstance(entry, str) and entry.strip():
         cleaned = ' '.join(entry.split())
         if '：' in cleaned:
-            title, summary = cleaned.split('：', 1)
-            lines.append(f'<strong>{html.escape(title, quote=True)}</strong><br/>{html.escape(summary, quote=True)}')
+            raw_title, raw_summary = cleaned.split('：', 1)
+            title = safe_html(raw_title)
+            summary = safe_html(raw_summary)
         else:
-            lines.append(f'<strong>{html.escape(cleaned, quote=True)}</strong>')
-    else:
-        lines.append(f'<strong>{safe_html(item["title"])}</strong>')
+            title = safe_html(cleaned)
 
-    return '<p>\n  ' + '<br/>\n  '.join(lines) + '\n</p>'
+    lines = [f'<b>{title}</b>&nbsp;{badges}']
+    if summary:
+        lines.append(summary)
+    if verification:
+        lines.append(f'<sub>✓ {" · ".join(verification)}</sub>')
+    return '<br/>\n'.join(lines)
 
 
 def render(items, config, headers):
@@ -224,7 +235,6 @@ def render(items, config, headers):
         repo_name = safe_html(info.get('display_name') or repo.split('/')[-1])
         repo_url = f'https://github.com/{repo}'
         org = safe_html(info.get('organization', ''))
-        org_badge = info.get('org_badge', '')
         domain = safe_html(info.get('domain', ''))
         project_desc = safe_html(info.get('description', ''))
 
@@ -233,21 +243,15 @@ def render(items, config, headers):
             f'?style=flat-square&amp;logo={STAR_LOGO}'
             '&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c'
         )
-        left_blocks = [
-            f'<p><strong><a href="{repo_url}">{repo_name}</a></strong>&nbsp;&nbsp;'
-            f'<a href="{repo_url}/stargazers"><img src="{stars_url}" height="20" align="absmiddle" alt="{repo_name} Stars" /></a></p>'
+        left_lines = [
+            f'<a href="{repo_url}"><b>{repo_name}</b></a>&nbsp;'
+            f'<a href="{repo_url}/stargazers"><img src="{stars_url}" height="18" align="absmiddle" alt="{repo_name} Stars" /></a>'
         ]
-
-        if org_badge:
-            left_blocks.append(
-                f'<p><img src="{safe_html(org_badge)}" height="24" align="absmiddle" alt="{org}" /></p>'
-            )
-        elif org:
-            left_blocks.append(f'<p><strong>{org}</strong></p>')
-        if domain:
-            left_blocks.append(f'<p><code>{domain}</code></p>')
         if project_desc:
-            left_blocks.append(f'<p>{project_desc}</p>')
+            left_lines.append(project_desc)
+        meta_tags = ' · '.join(part for part in (org, domain) if part)
+        if meta_tags:
+            left_lines.append(f'<sub>{meta_tags}</sub>')
 
         pr_blocks = []
         for item in prs:
@@ -259,11 +263,12 @@ def render(items, config, headers):
             active_diff_files.add(diff_path.name)
             pr_blocks.append(render_pr_block(item, repo, descriptions, rel_diff, stats))
 
-        right_html = '\n<hr/>\n'.join(pr_blocks)
+        left_html = '<br/>\n'.join(left_lines)
+        right_html = '<br/><br/>\n'.join(pr_blocks)
         row_html = (
             '<tr>\n'
-            f'<td width="42%" valign="top">\n' + '\n'.join(left_blocks) + '\n</td>\n'
-            f'<td width="58%" valign="top">\n{right_html}\n</td>\n'
+            f'<td width="30%" valign="top">\n{left_html}\n</td>\n'
+            f'<td width="70%" valign="top">\n{right_html}\n</td>\n'
             '</tr>'
         )
         rows.append((prs[0]['pull_request']['merged_at'], row_html))
@@ -277,12 +282,13 @@ def render(items, config, headers):
         '<table>\n'
         '<thead>\n'
         '<tr>\n'
-        '<th width="42%" align="left">开源项目与背景 / Upstream Project</th>\n'
-        '<th width="58%" align="left">已合并核心贡献 / Merged Contributions</th>\n'
+        '<th width="30%" align="left">开源项目 / Project</th>\n'
+        '<th width="70%" align="left">已合并贡献 / Contributions</th>\n'
         '</tr>\n'
         '</thead>\n'
         '<tbody>\n'
         f'{body}\n'
+        f'{EXTENSIBLE_TEMPLATE}\n'
         '</tbody>\n'
         '</table>'
     )

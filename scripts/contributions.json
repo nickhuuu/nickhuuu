@@ -19,78 +19,77 @@
     "YaoApp/yao"
   ],
   "project_metadata": {
-    "opensandbox-group/OpenSandbox": {
-      "organization": "阿里巴巴 · AAIF",
-      "org_badge": "assets/portfolio/ui/org-alibaba-aaif-logo.svg",
-      "domain": "Agent Infra · 安全沙箱运行时",
-      "description": "面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。"
-    },
-    "Algorineko/AgenticArXiv-RL": {
-      "organization": "Agentic RL 开源项目",
-      "org_badge": "assets/portfolio/ui/org-community.svg",
-      "domain": "Agentic RL · 大模型后训练",
-      "description": "面向论文检索与多步 ReAct 工具调用智能体，覆盖 SFT → DPO → GRPO / OPD 多阶段训练流水线，内置确定性快照回放环境、多步轨迹奖励评估与图表分析数据构建。"
-    },
-    "bytedance/deer-flow": {
-      "organization": "字节跳动开源",
-      "org_badge": "assets/portfolio/ui/org-bytedance.svg",
-      "domain": "Long-horizon Agent · Harness",
-      "description": "长程深度研究与多智能体任务执行框架，集成沙箱执行、持久化记忆、MCP 工具编排与子智能体协作，面向复杂研究与自动化工程任务。"
-    },
-    "Tencent/WeKnora": {
-      "organization": "腾讯开源",
-      "org_badge": "assets/portfolio/ui/org-tencent.svg",
-      "domain": "RAG · 企业级知识智能体",
-      "description": "文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
-    },
     "alibaba/open-code-review": {
       "display_name": "OpenCodeReview",
-      "organization": "阿里巴巴开源",
-      "org_badge": "assets/portfolio/ui/org-alibaba-logo.svg",
-      "domain": "Coding Agent · AI 代码审查",
-      "description": "支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。"
+      "organization": "Alibaba",
+      "domain": "Coding Agent · Code Review",
+      "description": "基于工具调用的代码库级 AI 自动代码审查工具，支持 CLI 与 IDE 插件。"
+    },
+    "opensandbox-group/OpenSandbox": {
+      "display_name": "OpenSandbox",
+      "organization": "Alibaba · AAIF",
+      "domain": "Agent Infra · Sandbox",
+      "description": "面向 AI Agent 的 Docker / K8s / MicroVM 多级安全隔离沙箱运行时。"
+    },
+    "Algorineko/AgenticArXiv-RL": {
+      "display_name": "AgenticArXiv-RL",
+      "organization": "Open Source",
+      "domain": "Agentic RL · Post-training",
+      "description": "面向论文检索与 ReAct 工具智能体的 SFT / DPO / GRPO 后训练框架。"
+    },
+    "bytedance/deer-flow": {
+      "display_name": "DeerFlow",
+      "organization": "ByteDance",
+      "domain": "Long-horizon Agent · Harness",
+      "description": "集成沙箱、持久化记忆与子智能体协作的长程深度研究执行框架。"
+    },
+    "Tencent/WeKnora": {
+      "display_name": "WeKnora",
+      "organization": "Tencent",
+      "domain": "RAG · Knowledge Agent",
+      "description": "融合多模态文档解析与混合召回的企业级知识库推理平台。"
     },
     "agentscope-ai/agentscope": {
-      "organization": "阿里通义 · AgentScope",
-      "org_badge": "assets/portfolio/ui/org-agentscope.svg",
-      "domain": "Multi-Agent · 运行时与可观测性",
-      "description": "多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。"
+      "display_name": "AgentScope",
+      "organization": "Alibaba Tongyi",
+      "domain": "Multi-Agent · Runtime",
+      "description": "面向生产环境的多智能体编排、容错恢复与全链路可观测框架。"
     },
     "modelscope/ms-swift": {
-      "organization": "阿里 ModelScope 魔搭",
-      "org_badge": "assets/portfolio/ui/org-modelscope.svg",
-      "domain": "LLM Post-training · 微调与对齐",
-      "description": "大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。"
+      "display_name": "ms-swift",
+      "organization": "Alibaba ModelScope",
+      "domain": "LLM Post-training",
+      "description": "支持大模型与多模态 SFT、LoRA、DPO、GRPO 的高效后训练框架。"
     },
     "modelscope/FunASR": {
-      "organization": "阿里 ModelScope 魔搭",
-      "org_badge": "assets/portfolio/ui/org-modelscope.svg",
-      "domain": "Speech AI · 语音识别基础设施",
-      "description": "工业级语音识别工具链，涵盖端到端 ASR、流式推理、语音端点检测与部署方案。"
+      "display_name": "FunASR",
+      "organization": "Alibaba ModelScope",
+      "domain": "Speech AI · ASR",
+      "description": "覆盖端到端语音识别、流式推理与端点检测的工业级语音工具链。"
     },
     "verl-project/verl": {
-      "organization": "字节 Seed · verl 社区",
-      "org_badge": "assets/portfolio/ui/org-verl.svg",
-      "domain": "LLM Post-training · 大规模 RL",
-      "description": "高性能大模型强化学习训练框架（HybridFlow），支持大规模分布式 PPO、GRPO 等 RLHF / Agentic RL 后训练。"
+      "display_name": "verl",
+      "organization": "ByteDance Seed",
+      "domain": "LLM Post-training · RL",
+      "description": "面向大规模分布式 PPO / GRPO 后训练的高性能强化学习框架。"
     },
     "gepa-ai/gepa": {
-      "organization": "UC Berkeley · GEPA",
-      "org_badge": "assets/portfolio/ui/org-gepa.svg",
-      "domain": "Agent Evolution · 反思式优化",
-      "description": "基于自然语言反思反馈与 Pareto 多目标进化的提示词、代码及 Agent 系统自动优化框架。"
+      "display_name": "GEPA",
+      "organization": "UC Berkeley",
+      "domain": "Agent Evolution",
+      "description": "基于自然语言反思反馈与 Pareto 多目标进化的 Agent 优化框架。"
     },
     "vaexio/vaex": {
-      "organization": "开源社区项目",
-      "org_badge": "assets/portfolio/ui/org-oss.svg",
-      "domain": "Data Engineering · 大规模数据处理",
-      "description": "面向十亿级表格数据的核外（Out-of-Core）惰性计算与高性能数据分析框架。"
+      "display_name": "Vaex",
+      "organization": "Open Source",
+      "domain": "Data Engineering",
+      "description": "面向十亿级表格数据的核外惰性计算与高性能数据分析框架。"
     },
     "YaoApp/yao": {
-      "organization": "开源社区项目",
-      "org_badge": "assets/portfolio/ui/org-oss.svg",
-      "domain": "Agent Platform · 自托管工作区",
-      "description": "面向 AI Agent 应用与工作区编排的开源自托管引擎与开发平台。"
+      "display_name": "Yao",
+      "organization": "Open Source",
+      "domain": "Agent Platform",
+      "description": "面向 AI Agent 应用与工作区编排的开源自托管运行平台。"
     }
   },
   "descriptions": {
