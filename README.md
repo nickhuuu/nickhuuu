@@ -2,16 +2,11 @@
   <img src="assets/portfolio/hero.png" width="100%" alt="NICKHUUU · Coding SPACE · Agent &amp; LLM Engineering" />
 </p>
 
-<p align="center">
-  <strong>构建可执行、可验证、可演进的 Agent 系统</strong><br/>
-  围绕智能体运行时、评测反馈、模型后训练与长上下文管理，探索复杂任务的可靠执行与持续演进。
-</p>
+<h3 align="center"><strong>构建可执行、可验证、可演进的自治 Agent 系统</strong></h3>
 
 <p align="center">
-  <img src="assets/portfolio/ui/pillar-harness-v2.svg" height="26" alt="Agent Harness" />&nbsp;
-  <img src="assets/portfolio/ui/pillar-eval-v2.svg" height="26" alt="Evaluation &amp; Evals" />&nbsp;
-  <img src="assets/portfolio/ui/pillar-rl-v2.svg" height="26" alt="Agentic RL" />&nbsp;
-  <img src="assets/portfolio/ui/pillar-context-v2.svg" height="26" alt="Context Engineering" />
+  致力于探索大模型从「概率生成」迈向「可靠工程系统」的底层范式。<br/>
+  聚焦 Multi-Agent 运行时编排、Context Engineering、复杂知识检索与自动化评测闭环，让智能体在真实复杂任务中具备确定性与持续演进能力。
 </p>
 
 ---
@@ -22,15 +17,15 @@
 <tr>
 <td width="45%" valign="middle">
   <a href="https://nickhuuu.github.io/OfferBuddy/">
-    <img src="https://raw.githubusercontent.com/nickhuuu/OfferBuddy/main/assets/readme/screenshots/homepage.jpg" width="100%" alt="OfferBuddy 官网首页截图" />
+    <img src="assets/portfolio/ui/offerbuddy-preview.png" width="100%" alt="OfferBuddy 官网首页截图" />
   </a>
 </td>
 <td width="55%" valign="top">
   <h3><strong>OfferBuddy</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/OfferBuddy/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/OfferBuddy?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OfferBuddy Stars" /></a></h3>
   <p><strong>AI 技术面试与实战复盘平台</strong></p>
   <ul>
-    <li>基于知识图谱双路召回与多角色 Agent 协作，构建真实面试推演链路</li>
-    <li>支持上下文动态追问、在线判题与结构化薄弱点复盘报告</li>
+    <li><strong>多角色 Agent 编排与 GraphRAG 双路召回</strong>：解耦面试官与评估者角色，结合简历上下文与知识图谱动态规划深挖路径</li>
+    <li><strong>端到端交互与评测闭环</strong>：集成 MCP 工具链与在线判题沙箱，支持长对话上下文管理与结构化能力画像输出</li>
   </ul>
   <p>
     <img src="assets/portfolio/badges/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
@@ -46,15 +41,15 @@
 <tr>
 <td width="45%" valign="middle">
   <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/">
-    <img src="https://raw.githubusercontent.com/nickhuuu/PyHarness-Code-Studio/main/docs/screenshots/workbench-approval-diff.png" width="100%" alt="ORION Coder 实际工作台截图" />
+    <img src="assets/portfolio/ui/orion-coder-preview.png" width="100%" alt="ORION Coder 实际工作台截图" />
   </a>
 </td>
 <td width="55%" valign="top">
   <h3><strong>ORION Coder</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/PyHarness-Code-Studio/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/PyHarness-Code-Studio?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ORION Coder Stars" /></a></h3>
-  <p><strong>面向代码任务的 Agent Harness 与本地执行工作台</strong></p>
+  <p><strong>基于 Vue 3 + FastAPI + Pydantic AI Harness 的本地 Coding Agent 工作台</strong></p>
   <ul>
-    <li>支持流式事件驱动、工作区级 Skills 加载与 Subagent 任务委派</li>
-    <li>内置 HITL 工具审批门禁、Git Diff 变更审查与一键安全回滚</li>
+    <li><strong>可插拔 Agent Harness 与多工作区编排</strong>：基于 Pydantic AI 构建流式思考执行引擎，支持多工作区切换、全局/项目级多文件 Skills 技能包与可配置 Subagent 委派</li>
+    <li><strong>HITL 安全审批与无损 Git 回滚</strong>：内置文件 Diff 与 Shell 命令按需审批及全自动切换模式，任务完成后支持逐文件 Git 复查，回滚 Agent 改动时保留原有未提交修改</li>
   </ul>
   <p>
     <img src="assets/portfolio/badges/agent-harness.svg" height="24" alt="Agent Harness" />&nbsp;
@@ -83,6 +78,20 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
+<p><code>Coding Agent · AI 代码审查</code></p>
+<p>由阿里巴巴集团内部孵化并开源的官方 AI 代码审查工具，历经数万开发者与数百万缺陷检测验证。支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。</p>
+</td>
+<td width="58%" valign="top">
+<p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />&nbsp;&nbsp;<strong>1 Merged PR</strong></p>
+<ul>
+  <li><a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a> <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong>：重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IDEA / Go CLI 输出契约并补全边界回归测试（全量 Jest 11 套件 179 项测试通过，解析器行覆盖率 100%）。</li>
+</ul>
+</td>
+</tr>
 <tr>
 <td width="42%" valign="top">
 <p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
@@ -235,3 +244,9 @@
 </td>
 </tr>
 </table>
+
+---
+
+<p align="center">
+  <sub>Building in public. Feel free to reach out for AI Agent engineering &amp; open-source collaboration.</sub>
+</p>

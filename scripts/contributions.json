@@ -40,10 +40,11 @@
       "description": "由腾讯开源的文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
     },
     "alibaba/open-code-review": {
+      "display_name": "OpenCodeReview",
       "organization": "阿里巴巴开源",
-      "org_badge": "assets/portfolio/ui/org-alibaba.svg",
-      "domain": "Coding Agent · 自动化代码审查",
-      "description": "由阿里巴巴开源的智能代码审查工具，结合确定性静态规则与 LLM Coding Agent，实现 PR 变更理解、缺陷检测与工程规范自动校验。"
+      "org_badge": "assets/portfolio/ui/org-alibaba-logo.svg",
+      "domain": "Coding Agent · AI 代码审查",
+      "description": "由阿里巴巴集团内部孵化并开源的官方 AI 代码审查工具，历经数万开发者与数百万缺陷检测验证。支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。"
     },
     "agentscope-ai/agentscope": {
       "organization": "阿里通义 · AgentScope",
@@ -89,6 +90,7 @@
     }
   },
   "descriptions": {
+    "alibaba/open-code-review#2243": "VS Code 扩展 CLI 输出解析与协议校验修复：重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IDEA / Go CLI 输出契约并补全边界回归测试（全量 Jest 11 套件 179 项测试通过，解析器行覆盖率 100%）。",
     "opensandbox-group/OpenSandbox#3487": "跨语言 SDK 健壮性修复：统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入；补充边界回归测试与兼容性文档（本地 201 项相关测试通过）。",
     "Algorineko/AgenticArXiv-RL#86": "多步轨迹奖励判定修复：修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。",
     "Algorineko/AgenticArXiv-RL#85": "图表分析评测修复：修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。",

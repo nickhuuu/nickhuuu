@@ -76,9 +76,9 @@ def render(items, config):
             key=lambda item: (item['pull_request']['merged_at'], item['number']),
             reverse=True,
         )
-        repo_name = safe_html(repo.split('/')[-1])
-        repo_url = f'https://github.com/{repo}'
         info = metadata.get(repo, {})
+        repo_name = safe_html(info.get('display_name') or repo.split('/')[-1])
+        repo_url = f'https://github.com/{repo}'
         org = safe_html(info.get('organization', ''))
         org_badge = info.get('org_badge', '')
         domain = safe_html(info.get('domain', ''))
