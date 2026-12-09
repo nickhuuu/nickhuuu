@@ -123,7 +123,8 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <p><strong>01 · Agent Harness &amp; Runtime</strong><br/><sub>长程任务执行与智能体系统架构</sub></p>
+  <h3><strong>01 · Agent Harness &amp; Runtime</strong></h3>
+  <p><strong>长程任务执行与智能体系统架构</strong></p>
   <ul>
     <li>任务规划（Planning）、Tool Calling / MCP 与多 Agent 协作编排</li>
     <li>工作区 Skills、Subagent 委派与流式事件驱动执行</li>
@@ -131,7 +132,8 @@
   </ul>
 </td>
 <td width="50%" valign="top">
-  <p><strong>02 · Evaluation &amp; Agent Evolution</strong><br/><sub>评测驱动的质量优化与 LLMOps</sub></p>
+  <h3><strong>02 · Evaluation &amp; Agent Evolution</strong></h3>
+  <p><strong>评测驱动的质量优化与 LLMOps</strong></p>
   <ul>
     <li>金标数据集建设、自动化 Evals 与 Badcase 精细归因</li>
     <li>节点级全链路 Tracing、确定性回归评测与轨迹回放</li>
@@ -141,7 +143,8 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <p><strong>03 · Agentic RL &amp; LLM Post-training</strong><br/><sub>面向工具调用与任务成功率的模型优化</sub></p>
+  <h3><strong>03 · Agentic RL &amp; LLM Post-training</strong></h3>
+  <p><strong>面向工具调用与任务成功率的模型优化</strong></p>
   <ul>
     <li>具备 Qwen / LoRA SFT 微调实践及上游后训练数据与奖励逻辑贡献</li>
     <li>持续探索 Agent 交互轨迹（Rollout）、Reward Design 与可验证奖励（RLVR）</li>
@@ -149,7 +152,8 @@
   </ul>
 </td>
 <td width="50%" valign="top">
-  <p><strong>04 · Context Engineering &amp; Memory</strong><br/><sub>面向复杂任务的上下文管理与知识增强</sub></p>
+  <h3><strong>04 · Context Engineering &amp; Memory</strong></h3>
+  <p><strong>面向复杂任务的上下文管理与知识增强</strong></p>
   <ul>
     <li>Token Budget 调度、Context Compaction 与子任务上下文隔离</li>
     <li>渐进式信息披露（Progressive Disclosure）与结构化记忆体系</li>
