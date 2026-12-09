@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="56" viewBox="0 0 800 56" role="img" aria-label="Make LLMs act, verify, and endure.">
+  <style>
+    .slogan {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-style: italic;
+      font-size: 22px;
+      font-weight: 400;
+      letter-spacing: 0.6px;
+      fill: #EFECE6;
+    }
+    .accent {
+      fill: #C2F538;
+    }
+    @media (prefers-color-scheme: light) {
+      .slogan {
+        fill: #1F2328;
+      }
+      .accent {
+        fill: #4D7C0F;
+      }
+    }
+  </style>
+  <text x="400" y="35" text-anchor="middle" class="slogan">Make LLMs act, verify, and endure<tspan class="accent">.</tspan></text>
+</svg>

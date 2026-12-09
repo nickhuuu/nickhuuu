@@ -1,13 +1,18 @@
 <p align="center">
-  <img src="assets/portfolio/hero-v2.png" width="100%" alt="NICK HU. · Agent &amp; LLM Engineering" />
+  <img src="assets/portfolio/hero-hd.jpg" width="100%" alt="NICK HU. · Agent &amp; LLM Engineering" />
 </p>
 
-<h3 align="center"><strong>构建可执行、可验证、可演进的自治 Agent 系统</strong></h3>
+<br/>
 
 <p align="center">
-  致力于探索大模型从「概率生成」迈向「可靠工程系统」的底层范式。<br/>
-  聚焦 Multi-Agent 运行时编排、Context Engineering、复杂知识检索与自动化评测闭环，让智能体在真实复杂任务中具备确定性与持续演进能力。
+  <img src="assets/slogan.svg" width="800" alt="Make LLMs act, verify, and endure." />
 </p>
+
+<p align="center">
+  ZJU SE &nbsp;&middot;&nbsp; Open to Internships &nbsp;&middot;&nbsp; <a href="mailto:nickhu0617@gmail.com">Email</a> &nbsp;&middot;&nbsp; <a href="https://github.com/nickhuuu">GitHub</a>
+</p>
+
+<br/>
 
 ---
 
