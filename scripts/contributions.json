@@ -1,0 +1,10 @@
+{
+  "username": "nickhuuu",
+  "repositories": [
+    "opensandbox-group/OpenSandbox", "gepa-ai/gepa", "alibaba/open-code-review",
+    "modelscope/FunASR", "verl-project/verl", "bytedance/deer-flow", "Tencent/WeKnora",
+    "agentscope-ai/agentscope", "modelscope/ms-swift", "vaexio/vaex", "YaoApp/yao"
+  ],
+  "labels": {"opensandbox-group/OpenSandbox": "Python · Kotlin SDK"},
+  "descriptions": {"opensandbox-group/OpenSandbox#3487": "修复 SDK 重试退避倍率的非有限值校验，提升执行可靠性。"}
+}
