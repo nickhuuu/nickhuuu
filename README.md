@@ -88,7 +88,7 @@
 <td width="58%" valign="top">
 <p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />&nbsp;&nbsp;<strong>1 Merged PR</strong></p>
 <ul>
-  <li><a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a> <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong>：重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IDEA / Go CLI 输出契约并补全边界回归测试（全量 Jest 11 套件 179 项测试通过，解析器行覆盖率 100%）。</li>
+  <li><a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="20" align="absmiddle" alt="+663 -30" /></a> <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong>：重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IDEA / Go CLI 输出契约并补全边界回归测试（全量 Jest 11 套件 179 项测试通过，解析器行覆盖率 100%）。</li>
 </ul>
 </td>
 </tr>
@@ -102,7 +102,7 @@
 <td width="58%" valign="top">
 <p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />&nbsp;&nbsp;<strong>1 Merged PR</strong></p>
 <ul>
-  <li><a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a> <strong>跨语言 SDK 健壮性修复</strong>：统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入；补充边界回归测试与兼容性文档（本地 201 项相关测试通过）。</li>
+  <li><a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a> <strong>跨语言 SDK 健壮性修复</strong>：统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入；补充边界回归测试与兼容性文档（本地 201 项相关测试通过）。</li>
 </ul>
 </td>
 </tr>
@@ -116,10 +116,10 @@
 <td width="58%" valign="top">
 <p><img src="assets/portfolio/ui/badge-merged.svg" height="20" align="absmiddle" alt="Merged" />&nbsp;&nbsp;<strong>4 Merged PRs</strong></p>
 <ul>
-  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86"><img src="https://img.shields.io/badge/PR-%2386-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #86" /></a> <strong>多步轨迹奖励判定修复</strong>：修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。</li>
-  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85"><img src="https://img.shields.io/badge/PR-%2385-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #85" /></a> <strong>图表分析评测修复</strong>：修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。</li>
-  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84"><img src="https://img.shields.io/badge/PR-%2384-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #84" /></a> <strong>SFT 训练数据管线扩展</strong>：为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。</li>
-  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #83" /></a> <strong>离线数据补录</strong>：基于 T4 快照离线补录抽取式 T5 图表分析训练数据。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86"><img src="https://img.shields.io/badge/PR-%2386-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #86" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/86/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__86.svg" height="20" align="absmiddle" alt="+225 -15" /></a> <strong>多步轨迹奖励判定修复</strong>：修复 T5 多步轨迹平均奖励掩盖空答案导致误加分的问题。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85"><img src="https://img.shields.io/badge/PR-%2385-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #85" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/85/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__85.svg" height="20" align="absmiddle" alt="+131 -1" /></a> <strong>图表分析评测修复</strong>：修复图表分析任务空答案仍错误获得结果奖励的边界缺陷。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84"><img src="https://img.shields.io/badge/PR-%2384-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #84" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/84/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__84.svg" height="20" align="absmiddle" alt="+222 -18" /></a> <strong>SFT 训练数据管线扩展</strong>：为 v3 训练集新增可选的 T5 SFT 派生数据生成能力。</li>
+  <li><a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #83" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__83.svg" height="20" align="absmiddle" alt="+302 -1" /></a> <strong>离线数据补录</strong>：基于 T4 快照离线补录抽取式 T5 图表分析训练数据。</li>
 </ul>
 </td>
 </tr>

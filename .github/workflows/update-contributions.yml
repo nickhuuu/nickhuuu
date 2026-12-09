@@ -2,7 +2,7 @@ name: Update upstream contributions
 on:
   workflow_dispatch:
   schedule:
-    - cron: '23 2 * * *'
+    - cron: '17 */4 * * *'
 permissions:
   contents: write
 concurrency:
@@ -20,9 +20,9 @@ jobs:
         run: python3 scripts/update_contributions.py
       - name: Commit only if changed
         run: |
-          if git diff --quiet -- README.md; then exit 0; fi
+          if [ -z "$(git status --porcelain -- README.md assets/portfolio/diff)" ]; then exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add README.md assets/portfolio/diff
           git commit -m 'chore(profile): update merged upstream contributions'
           git push

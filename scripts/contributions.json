@@ -1,5 +1,9 @@
 {
   "username": "nickhuuu",
+  "auto_discover": true,
+  "exclude_repositories": [
+    "XiongBoT/bme-ecg-system"
+  ],
   "repositories": [
     "opensandbox-group/OpenSandbox",
     "Algorineko/AgenticArXiv-RL",
