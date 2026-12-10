@@ -87,6 +87,20 @@
 <tbody>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/modelscope/ms-swift">ms-swift</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/ms-swift/stargazers"><img src="https://img.shields.io/github/stars/modelscope/ms-swift?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ms-swift Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
+<p><code>LLM Post-training · 微调与对齐</code></p>
+<p>大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
+  <strong>docs: fix remaining distillation section anchors</strong>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
 <p><code>Coding Agent · AI 代码审查</code></p>
