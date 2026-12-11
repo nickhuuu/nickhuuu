@@ -144,6 +144,7 @@ def render_pr_block(item, repo, descriptions, rel_diff, stats):
     """Render one PR as a clean compact block: Meta row -> Bold Title + Summary -> Optional Verification."""
     number = item['number']
     url = html.escape(item['html_url'], quote=True)
+    diff_url = html.escape(item.get('diff_url') or f'{item["html_url"]}/files', quote=True)
     pr_badge_url = (
         f'https://img.shields.io/badge/PR-%23{number}-243b2c'
         '?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c'
@@ -151,10 +152,16 @@ def render_pr_block(item, repo, descriptions, rel_diff, stats):
     diff_alt = f'+{stats["additions"]:,} -{stats["deletions"]:,}'
     meta_line = (
         f'<a href="{url}"><img src="{pr_badge_url}" height="20" align="absmiddle" alt="PR #{number}" /></a>&nbsp;'
-        f'<a href="{url}/files"><img src="{rel_diff}" height="20" align="absmiddle" alt="{diff_alt}" /></a>'
+        f'<a href="{diff_url}"><img src="{rel_diff}" height="20" align="absmiddle" alt="{diff_alt}" /></a>'
     )
 
     entry = descriptions.get(f'{repo}#{number}')
+    if entry is None and ('summary' in item or 'verification' in item):
+        entry = {
+            'title': item.get('title', ''),
+            'summary': item.get('summary', ''),
+            'verification': item.get('verification') or [],
+        }
     lines = [meta_line]
 
     if isinstance(entry, dict):
@@ -188,6 +195,8 @@ def render(items, config, headers):
     excluded = {name.lower() for name in config.get('exclude_repositories', [])}
     descriptions = config.get('descriptions', {})
     metadata = config.get('project_metadata', {})
+    pinned_order = [name.lower() for name in config.get('pinned_order', [])]
+    pinned_rank = {name: idx for idx, name in enumerate(pinned_order)}
 
     grouped = {}
     for item in items:
@@ -204,7 +213,8 @@ def render(items, config, headers):
         canonical_repo = whitelist.get(repo_lower, repo)
         grouped.setdefault(canonical_repo, {})[item['number']] = item
 
-    if not grouped:
+    custom_projects = config.get('custom_contributions', [])
+    if not grouped and not custom_projects:
         raise RuntimeError('No matching merged contributions returned; existing table preserved.')
 
     DIFF_DIR.mkdir(parents=True, exist_ok=True)
@@ -266,13 +276,79 @@ def render(items, config, headers):
             f'<td width="58%" valign="top">\n{right_html}\n</td>\n'
             '</tr>'
         )
-        rows.append((prs[0]['pull_request']['merged_at'], row_html))
+        rows.append((repo.lower(), prs[0]['pull_request']['merged_at'], row_html))
+
+    for proj in custom_projects:
+        repo = proj['repo']
+        prs = proj.get('prs') or []
+        if not prs:
+            continue
+        repo_name = safe_html(proj.get('display_name') or repo.split('/')[-1])
+        repo_url = html.escape(proj['repo_url'], quote=True)
+        org = safe_html(proj.get('organization', ''))
+        org_badge = proj.get('org_badge', '')
+        domain = safe_html(proj.get('domain', ''))
+        project_desc = safe_html(proj.get('description', ''))
+
+        badge_url = html.escape(proj.get('badge_url', ''), quote=True)
+        badge_href = html.escape(proj.get('badge_href') or proj['repo_url'], quote=True)
+        badge_alt = safe_html(proj.get('badge_alt') or repo_name)
+        if badge_url:
+            title_line = (
+                f'<p><strong><a href="{repo_url}">{repo_name}</a></strong>&nbsp;&nbsp;'
+                f'<a href="{badge_href}"><img src="{badge_url}" height="20" align="absmiddle" alt="{badge_alt}" /></a></p>'
+            )
+        else:
+            title_line = f'<p><strong><a href="{repo_url}">{repo_name}</a></strong></p>'
+        left_blocks = [title_line]
+        if org_badge:
+            left_blocks.append(
+                f'<p><img src="{safe_html(org_badge)}" height="24" align="absmiddle" alt="{org}" /></p>'
+            )
+        elif org:
+            left_blocks.append(f'<p><strong>{org}</strong></p>')
+        if domain:
+            left_blocks.append(f'<p><code>{domain}</code></p>')
+        if project_desc:
+            left_blocks.append(f'<p>{project_desc}</p>')
+
+        pr_blocks = []
+        for pr in prs:
+            number = pr['number']
+            stats = {
+                'additions': int(pr.get('additions', 0)),
+                'deletions': int(pr.get('deletions', 0)),
+            }
+            rel_diff = diff_svg_relpath(repo, number)
+            diff_path = ROOT / rel_diff
+            diff_path.write_text(build_diffstat_svg(stats['additions'], stats['deletions']), encoding='utf-8')
+            active_diff_files.add(diff_path.name)
+            pr_blocks.append(render_pr_block(pr, repo, descriptions, rel_diff, stats))
+
+        right_html = '\n<hr/>\n'.join(pr_blocks)
+        row_html = (
+            '<tr>\n'
+            f'<td width="42%" valign="top">\n' + '\n'.join(left_blocks) + '\n</td>\n'
+            f'<td width="58%" valign="top">\n{right_html}\n</td>\n'
+            '</tr>'
+        )
+        rows.append((repo.lower(), prs[0].get('merged_at', ''), row_html))
 
     for stale in DIFF_DIR.glob('*.svg'):
         if stale.name not in active_diff_files:
             stale.unlink()
 
-    body = '\n'.join(row for _, row in sorted(rows, reverse=True))
+    unpinned_rows = sorted(
+        (r for r in rows if r[0] not in pinned_rank),
+        key=lambda r: r[1],
+        reverse=True,
+    )
+    pinned_rows = sorted(
+        (r for r in rows if r[0] in pinned_rank),
+        key=lambda r: pinned_rank[r[0]],
+    )
+    ordered_rows = pinned_rows + unpinned_rows
+    body = '\n'.join(row for _, _, row in ordered_rows)
     return (
         '<table>\n'
         '<thead>\n'

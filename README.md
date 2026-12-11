@@ -87,15 +87,16 @@
 <tbody>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/modelscope/ms-swift">ms-swift</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/ms-swift/stargazers"><img src="https://img.shields.io/github/stars/modelscope/ms-swift?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ms-swift Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
-<p><code>LLM Post-training · 微调与对齐</code></p>
-<p>大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。</p>
+<p><strong><a href="https://gitcode.com/cann/ops-math">CANN / ops-math</a></strong>&nbsp;&nbsp;<a href="https://gitcode.com/cann/ops-math"><img src="https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="CANN Official" /></a></p>
+<p><img src="assets/portfolio/ui/org-huawei-cann-logo.svg" height="24" align="absmiddle" alt="华为昇腾 · CANN" /></p>
+<p><code>AI Infra · NPU 算子开发</code></p>
+<p>华为昇腾 CANN 官方数学计算算子库，覆盖 Atlas A2 / A3、Ascend 950 等多代 NPU 架构的 Host Tiling、Ascend C Kernel 与 aclnn 高性能算子实现。</p>
 </td>
 <td width="58%" valign="top">
 <p>
-  <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
-  <strong>docs: fix remaining distillation section anchors</strong>
+  <a href="https://gitcode.com/cann/ops-math/pull/9162/discuss"><img src="https://img.shields.io/badge/PR-%239162-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #9162" /></a>&nbsp;<a href="https://gitcode.com/cann/ops-math/pull/9162/diffs"><img src="assets/portfolio/diff/cann__ops-math__9162.svg" height="20" align="absmiddle" alt="+223 -4" /></a><br/>
+  <strong>StridedSliceAssignV2 算子 Host Tiling 参数校验修复</strong><br/>针对 Atlas A2 / A3 与 Kirin（arch22）架构在 Host Tiling 前置拦截全维零步长与负步长（关联 #6013 / #6014），防止非法切片参数进入 Kernel 导致静默数据错写；保留 Ascend 950（arch35）负步长能力并补齐双架构 11 项 Host Tiling 回归 UT。<br/>
+  <sub>验证：<code>社区 CI 全流水线通过</code> · <code>A2 / A5 双架构 Host UT + PreSmoke</code></sub>
 </p>
 </td>
 </tr>
@@ -111,6 +112,20 @@
   <a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="20" align="absmiddle" alt="+663 -30" /></a><br/>
   <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong><br/>重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。<br/>
   <sub>验证：<code>Jest 11 套件 179 项测试通过</code> · <code>解析器行覆盖率 100%</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/modelscope/ms-swift">ms-swift</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/ms-swift/stargazers"><img src="https://img.shields.io/github/stars/modelscope/ms-swift?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ms-swift Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
+<p><code>LLM Post-training · 微调与对齐</code></p>
+<p>大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
+  <strong>docs: fix remaining distillation section anchors</strong>
 </p>
 </td>
 </tr>

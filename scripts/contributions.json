@@ -1,8 +1,44 @@
 {
   "username": "nickhuuu",
   "auto_discover": true,
+  "pinned_order": [
+    "cann/ops-math",
+    "alibaba/open-code-review",
+    "modelscope/ms-swift",
+    "opensandbox-group/OpenSandbox"
+  ],
   "exclude_repositories": [
     "XiongBoT/bme-ecg-system"
+  ],
+  "custom_contributions": [
+    {
+      "repo": "cann/ops-math",
+      "display_name": "CANN / ops-math",
+      "repo_url": "https://gitcode.com/cann/ops-math",
+      "badge_url": "https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&logo=git&logoColor=d6fc68&labelColor=17221c",
+      "badge_href": "https://gitcode.com/cann/ops-math",
+      "badge_alt": "CANN Official",
+      "organization": "华为昇腾 · CANN",
+      "org_badge": "assets/portfolio/ui/org-huawei-cann-logo.svg",
+      "domain": "AI Infra · NPU 算子开发",
+      "description": "华为昇腾 CANN 官方数学计算算子库，覆盖 Atlas A2 / A3、Ascend 950 等多代 NPU 架构的 Host Tiling、Ascend C Kernel 与 aclnn 高性能算子实现。",
+      "prs": [
+        {
+          "number": 9162,
+          "html_url": "https://gitcode.com/cann/ops-math/pull/9162/discuss",
+          "diff_url": "https://gitcode.com/cann/ops-math/pull/9162/diffs",
+          "additions": 223,
+          "deletions": 4,
+          "merged_at": "2026-12-11T16:05:00+08:00",
+          "title": "StridedSliceAssignV2 算子 Host Tiling 参数校验修复",
+          "summary": "针对 Atlas A2 / A3 与 Kirin（arch22）架构在 Host Tiling 前置拦截全维零步长与负步长（关联 #6013 / #6014），防止非法切片参数进入 Kernel 导致静默数据错写；保留 Ascend 950（arch35）负步长能力并补齐双架构 11 项 Host Tiling 回归 UT。",
+          "verification": [
+            "社区 CI 全流水线通过",
+            "A2 / A5 双架构 Host UT + PreSmoke"
+          ]
+        }
+      ]
+    }
   ],
   "repositories": [
     "opensandbox-group/OpenSandbox",
