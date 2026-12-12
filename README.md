@@ -46,6 +46,31 @@
 </tr>
 <tr>
 <td width="45%" valign="middle">
+  <a href="https://github.com/nickhuuu/tiny-agentic-rl">
+    <img src="assets/portfolio/ui/tiny-agentic-rl-preview.png" width="100%" alt="Tiny Agentic RL 实验结果与架构预览" />
+  </a>
+</td>
+<td width="55%" valign="top">
+  <h3><strong>Tiny Agentic RL</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/tiny-agentic-rl/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/tiny-agentic-rl?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="Tiny Agentic RL Stars" /></a></h3>
+  <p><strong>单卡 32 GB GPU 上的小参数模型长程 Agentic RL 框架（LoRA SFT → 在线多轮 GRPO）</strong></p>
+  <ul>
+    <li><strong>轻量单卡后训练闭环与进程内环境</strong>：基于 Transformers + PEFT LoRA + TRL <code>GRPOTrainer</code>（<code>rollout_func</code> + <code>env_mask</code>）免 vLLM / Ray 跑通 8K 上下文多轮采样，通过进程内 Flask client 托管 ShopSimulator v2.1 与确定性 Reward v3</li>
+    <li><strong>严格 2×2 配对实验与统计归因</strong>：在零重叠 Final-200 Clean 上完成 Qwen3-0.6B / 1.7B 控制变量评测，1.7B 严格成功率由 40.0% 提升至 48.5%（80 → 97，McNemar p = 0.0033），可解并集覆盖率达 82.9%</li>
+  </ul>
+  <p>
+    <img src="assets/portfolio/badges/agentic-rl.svg" height="24" alt="Agentic RL" />&nbsp;
+    <img src="assets/portfolio/badges/grpo.svg" height="24" alt="GRPO" />&nbsp;
+    <img src="assets/portfolio/badges/lora.svg" height="24" alt="LoRA" />&nbsp;
+    <img src="assets/portfolio/badges/rlvr.svg" height="24" alt="RLVR" />
+  </p>
+  <p>
+    <a href="https://github.com/nickhuuu/tiny-agentic-rl"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
+  </p>
+  <br/>
+</td>
+</tr>
+<tr>
+<td width="45%" valign="middle">
   <a href="https://nickhuuu.github.io/PyHarness-Code-Studio/">
     <img src="assets/portfolio/ui/orion-coder-preview.png" width="100%" alt="ORION Coder 实际工作台截图" />
   </a>
