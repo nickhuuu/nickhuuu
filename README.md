@@ -171,6 +171,34 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/agentclientprotocol/python-sdk">python-sdk</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentclientprotocol/python-sdk?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="python-sdk Stars" /></a></p>
+<p><strong>agentclientprotocol</strong></p>
+<p><code>acp · agent-client-protocol</code></p>
+<p>Python SDK for ACP clients and agents.</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/agentclientprotocol/python-sdk/pull/234"><img src="https://img.shields.io/badge/PR-%23234-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #234" /></a>&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/pull/234/files"><img src="assets/portfolio/diff/agentclientprotocol__python-sdk__234.svg" height="20" align="absmiddle" alt="+136 -8" /></a><br/>
+  <strong>fix: share one receive loop across manual listeners</strong>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/agentscope-ai/agentscope-go">agentscope-go</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope-go?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="agentscope-go Stars" /></a></p>
+<p><strong>agentscope-ai</strong></p>
+<p><code>agent · agentic</code></p>
+<p>AgentScope Golang: Agent-Oriented Programming for Building LLM Applications</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/agentscope-ai/agentscope-go/pull/271"><img src="https://img.shields.io/badge/PR-%23271-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #271" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/pull/271/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope-go__271.svg" height="20" align="absmiddle" alt="+97 -1" /></a><br/>
+  <strong>fix(agent): unblock queued compactions when a steering checkpoint fails</strong>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-community.svg" height="24" align="absmiddle" alt="Agentic RL 开源项目" /></p>
 <p><code>Agentic RL · 大模型后训练</code></p>
