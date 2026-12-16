@@ -5,7 +5,11 @@
     "cann/ops-math",
     "alibaba/open-code-review",
     "modelscope/ms-swift",
-    "opensandbox-group/OpenSandbox"
+    "opensandbox-group/OpenSandbox",
+    "dbos-inc/dbos-transact-py",
+    "modelscope/FunASR",
+    "agentclientprotocol/python-sdk",
+    "agentscope-ai/agentscope-go"
   ],
   "exclude_repositories": [
     "XiongBoT/bme-ecg-system"
@@ -52,7 +56,10 @@
     "agentscope-ai/agentscope",
     "modelscope/ms-swift",
     "vaexio/vaex",
-    "YaoApp/yao"
+    "YaoApp/yao",
+    "dbos-inc/dbos-transact-py",
+    "agentclientprotocol/python-sdk",
+    "agentscope-ai/agentscope-go"
   ],
   "project_metadata": {
     "opensandbox-group/OpenSandbox": {
@@ -127,6 +134,27 @@
       "org_badge": "assets/portfolio/ui/org-oss.svg",
       "domain": "Agent Platform · 自托管工作区",
       "description": "面向 AI Agent 应用与工作区编排的开源自托管引擎与开发平台。"
+    },
+    "dbos-inc/dbos-transact-py": {
+      "display_name": "DBOS",
+      "organization": "DBOS 开源社区",
+      "org_badge": "assets/portfolio/ui/org-oss.svg",
+      "domain": "Durable Execution · 持久化工作流",
+      "description": "基于数据库的 Python 持久化执行框架，提供工作流恢复、流式数据传输与任务状态管理。"
+    },
+    "agentclientprotocol/python-sdk": {
+      "display_name": "ACP Python SDK",
+      "organization": "Agent Client Protocol 开源社区",
+      "org_badge": "assets/portfolio/ui/org-oss.svg",
+      "domain": "Agent Runtime · 异步通信与协议层",
+      "description": "Agent Client Protocol 官方 Python SDK，提供 Agent 与编辑器等客户端之间的标准化通信与会话管理接口。"
+    },
+    "agentscope-ai/agentscope-go": {
+      "display_name": "AgentScope Go",
+      "organization": "AgentScope 社区 · Go 实现",
+      "org_badge": "assets/portfolio/ui/org-oss.svg",
+      "domain": "Agent Runtime · 上下文管理与并发控制",
+      "description": "AgentScope 的社区 Go 实现，支持工具调用、多智能体编排、会话状态管理与上下文压缩。"
     }
   },
   "descriptions": {
@@ -160,6 +188,38 @@
     "Algorineko/AgenticArXiv-RL#83": {
       "title": "离线数据补录",
       "summary": "基于 T4 快照离线补录抽取式 T5 图表分析训练数据。"
+    },
+    "dbos-inc/dbos-transact-py#1012": {
+      "title": "持久化工作流 Stream EOF 边界修复",
+      "summary": "修复读取偏移量超过 Stream 关闭标记时调用方持续等待或超时的问题，在同一 SQL 语句与快照内检查历史关闭状态，保持正常读取行为及数据库往返次数不变。",
+      "verification": [
+        "SQLite / PostgreSQL 回归验证（PR 记录）",
+        "人工审核通过"
+      ]
+    },
+    "modelscope/FunASR#4063": {
+      "title": "语音训练数据 SCP Manifest 解析健壮性修复",
+      "summary": "修复两个数据转换入口遇到空行或纯空白行时触发 IndexError 的问题，保留原有音频长度计算与多进程行为，新增定向回归测试与 CI 工作流。",
+      "verification": [
+        "6 项回归测试通过",
+        "维护者真实 WAV 双 Worker 验证"
+      ]
+    },
+    "agentclientprotocol/python-sdk#234": {
+      "title": "异步监听器接收循环与生命周期修复",
+      "summary": "统一手动与自动监听模式的接收任务所有权，修复并发监听、EOF 与本地关闭时的任务挂起问题，补齐取消语义及传输层回归测试。",
+      "verification": [
+        "全量 655 项测试通过（PR 记录）",
+        "Python 3.12 / 3.13 定向回归"
+      ]
+    },
+    "agentscope-ai/agentscope-go#271": {
+      "title": "上下文压缩队列异常恢复修复",
+      "summary": "修复 steering checkpoint 写入失败后已出队的 Compact 请求无法收到确认、调用方持续阻塞的问题，通过非阻塞 Channel 传播错误，补齐取消等待、并发调用及后续压缩恢复的回归测试。",
+      "verification": [
+        "主要社区 CI 通过 · 人工审核批准",
+        "Go race 回归测试 50 次通过（PR 记录）"
+      ]
     }
   }
 }
