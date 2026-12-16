@@ -127,80 +127,6 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
-<p><code>Coding Agent · AI 代码审查</code></p>
-<p>支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="20" align="absmiddle" alt="+663 -30" /></a><br/>
-  <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong><br/>重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。<br/>
-  <sub>验证：<code>Jest 11 套件 179 项测试通过</code> · <code>解析器行覆盖率 100%</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/modelscope/ms-swift">ms-swift</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/ms-swift/stargazers"><img src="https://img.shields.io/github/stars/modelscope/ms-swift?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ms-swift Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
-<p><code>LLM Post-training · 微调与对齐</code></p>
-<p>大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
-  <strong>docs: fix remaining distillation section anchors</strong>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-aaif-logo.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
-<p><code>Agent Infra · 安全沙箱运行时</code></p>
-<p>面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a><br/>
-  <strong>跨语言 SDK 健壮性修复</strong><br/>统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
-  <sub>验证：<code>本地 201 项相关测试通过</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/dbos-inc/dbos-transact-py">DBOS</a></strong>&nbsp;&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/stargazers"><img src="https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="DBOS Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="DBOS 开源社区" /></p>
-<p><code>Durable Execution · 持久化工作流</code></p>
-<p>基于数据库的 Python 持久化执行框架，提供工作流恢复、流式数据传输与任务状态管理。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/dbos-inc/dbos-transact-py/pull/1012"><img src="https://img.shields.io/badge/PR-%231012-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #1012" /></a>&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/pull/1012/files"><img src="assets/portfolio/diff/dbos-inc__dbos-transact-py__1012.svg" height="20" align="absmiddle" alt="+109 -7" /></a><br/>
-  <strong>持久化工作流 Stream EOF 边界修复</strong><br/>修复读取偏移量超过 Stream 关闭标记时调用方持续等待或超时的问题，在同一 SQL 语句与快照内检查历史关闭状态，保持正常读取行为及数据库往返次数不变。<br/>
-  <sub>验证：<code>SQLite / PostgreSQL 回归验证（PR 记录）</code> · <code>人工审核通过</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/modelscope/FunASR">FunASR</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/FunASR/stargazers"><img src="https://img.shields.io/github/stars/modelscope/FunASR?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="FunASR Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
-<p><code>Speech AI · 语音识别基础设施</code></p>
-<p>工业级语音识别工具链，涵盖端到端 ASR、流式推理、语音端点检测与部署方案。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/modelscope/FunASR/pull/4063"><img src="https://img.shields.io/badge/PR-%234063-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4063" /></a>&nbsp;<a href="https://github.com/modelscope/FunASR/pull/4063/files"><img src="assets/portfolio/diff/modelscope__funasr__4063.svg" height="20" align="absmiddle" alt="+213 -0" /></a><br/>
-  <strong>语音训练数据 SCP Manifest 解析健壮性修复</strong><br/>修复两个数据转换入口遇到空行或纯空白行时触发 IndexError 的问题，保留原有音频长度计算与多进程行为，新增定向回归测试与 CI 工作流。<br/>
-  <sub>验证：<code>6 项回归测试通过</code> · <code>维护者真实 WAV 双 Worker 验证</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
 <p><strong><a href="https://github.com/agentclientprotocol/python-sdk">ACP Python SDK</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentclientprotocol/python-sdk?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ACP Python SDK Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="Agent Client Protocol 开源社区" /></p>
 <p><code>Agent Runtime · 异步通信与协议层</code></p>
@@ -216,6 +142,21 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
+<p><code>Coding Agent · AI 代码审查</code></p>
+<p>支持基于工具调用的跨文件代码库级深度审查、结构化行级缺陷定位与低 Token 精准检出，覆盖 CLI 及 VS Code / IntelliJ IDEA 插件生态。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/alibaba/open-code-review/pull/2243"><img src="https://img.shields.io/badge/PR-%232243-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #2243" /></a>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2243/files"><img src="assets/portfolio/diff/alibaba__open-code-review__2243.svg" height="20" align="absmiddle" alt="+663 -30" /></a><br/>
+  <strong>VS Code 扩展 CLI 输出解析与协议校验修复</strong><br/>重构顶层 JSON 候选扫描与类型守卫逻辑，消除 stdout 噪声日志导致审查结果丢失或误收残缺 JSON 的缺陷，对齐 IntelliJ IDEA / Go CLI 输出契约并补全边界回归测试。<br/>
+  <sub>验证：<code>Jest 11 套件 179 项测试通过</code> · <code>解析器行覆盖率 100%</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/agentscope-ai/agentscope-go">AgentScope Go</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope-go?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgentScope Go Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="AgentScope 社区 · Go 实现" /></p>
 <p><code>Agent Runtime · 上下文管理与并发控制</code></p>
@@ -226,6 +167,21 @@
   <a href="https://github.com/agentscope-ai/agentscope-go/pull/271"><img src="https://img.shields.io/badge/PR-%23271-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #271" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/pull/271/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope-go__271.svg" height="20" align="absmiddle" alt="+97 -1" /></a><br/>
   <strong>上下文压缩队列异常恢复修复</strong><br/>修复 steering checkpoint 写入失败后已出队的 Compact 请求无法收到确认、调用方持续阻塞的问题，通过非阻塞 Channel 传播错误，补齐取消等待、并发调用及后续压缩恢复的回归测试。<br/>
   <sub>验证：<code>主要社区 CI 通过 · 人工审核批准</code> · <code>Go race 回归测试 50 次通过（PR 记录）</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/dbos-inc/dbos-transact-py">DBOS</a></strong>&nbsp;&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/stargazers"><img src="https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="DBOS Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="DBOS 开源社区" /></p>
+<p><code>Durable Execution · 持久化工作流</code></p>
+<p>基于数据库的 Python 持久化执行框架，提供工作流恢复、流式数据传输与任务状态管理。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/dbos-inc/dbos-transact-py/pull/1012"><img src="https://img.shields.io/badge/PR-%231012-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #1012" /></a>&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/pull/1012/files"><img src="assets/portfolio/diff/dbos-inc__dbos-transact-py__1012.svg" height="20" align="absmiddle" alt="+109 -7" /></a><br/>
+  <strong>持久化工作流 Stream EOF 边界修复</strong><br/>修复读取偏移量超过 Stream 关闭标记时调用方持续等待或超时的问题，在同一 SQL 语句与快照内检查历史关闭状态，保持正常读取行为及数据库往返次数不变。<br/>
+  <sub>验证：<code>SQLite / PostgreSQL 回归验证（PR 记录）</code> · <code>人工审核通过</code></sub>
 </p>
 </td>
 </tr>
@@ -255,6 +211,50 @@
 <p>
   <a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83"><img src="https://img.shields.io/badge/PR-%2383-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #83" /></a>&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/pull/83/files"><img src="assets/portfolio/diff/algorineko__agenticarxiv-rl__83.svg" height="20" align="absmiddle" alt="+302 -1" /></a><br/>
   <strong>离线数据补录</strong><br/>基于 T4 快照离线补录抽取式 T5 图表分析训练数据。
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif-logo.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
+<p><code>Agent Infra · 安全沙箱运行时</code></p>
+<p>面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a><br/>
+  <strong>跨语言 SDK 健壮性修复</strong><br/>统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
+  <sub>验证：<code>本地 201 项相关测试通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/modelscope/FunASR">FunASR</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/FunASR/stargazers"><img src="https://img.shields.io/github/stars/modelscope/FunASR?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="FunASR Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
+<p><code>Speech AI · 语音识别基础设施</code></p>
+<p>工业级语音识别工具链，涵盖端到端 ASR、流式推理、语音端点检测与部署方案。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/modelscope/FunASR/pull/4063"><img src="https://img.shields.io/badge/PR-%234063-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4063" /></a>&nbsp;<a href="https://github.com/modelscope/FunASR/pull/4063/files"><img src="assets/portfolio/diff/modelscope__funasr__4063.svg" height="20" align="absmiddle" alt="+213 -0" /></a><br/>
+  <strong>语音训练数据 SCP Manifest 解析健壮性修复</strong><br/>修复两个数据转换入口遇到空行或纯空白行时触发 IndexError 的问题，保留原有音频长度计算与多进程行为，新增定向回归测试与 CI 工作流。<br/>
+  <sub>验证：<code>6 项回归测试通过</code> · <code>维护者真实 WAV 双 Worker 验证</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/modelscope/ms-swift">ms-swift</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/ms-swift/stargazers"><img src="https://img.shields.io/github/stars/modelscope/ms-swift?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ms-swift Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
+<p><code>LLM Post-training · 微调与对齐</code></p>
+<p>大模型与多模态训练框架，支持主流模型的 SFT、LoRA、DPO、GRPO 等高效微调与强化学习后训练。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
+  <strong>docs: fix remaining distillation section anchors</strong>
 </p>
 </td>
 </tr>
