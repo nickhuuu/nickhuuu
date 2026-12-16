@@ -171,15 +171,16 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/dbos-inc/dbos-transact-py">dbos-transact-py</a></strong>&nbsp;&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/stargazers"><img src="https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="dbos-transact-py Stars" /></a></p>
-<p><strong>dbos-inc</strong></p>
-<p><code>agentic-workflow · cronjob-scheduler</code></p>
-<p>Database-Backed Durable Python Workflows</p>
+<p><strong><a href="https://github.com/dbos-inc/dbos-transact-py">DBOS</a></strong>&nbsp;&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/stargazers"><img src="https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="DBOS Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="DBOS 开源社区" /></p>
+<p><code>Durable Execution · 持久化工作流</code></p>
+<p>基于数据库的 Python 持久化执行框架，提供工作流恢复、流式数据传输与任务状态管理。</p>
 </td>
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/dbos-inc/dbos-transact-py/pull/1012"><img src="https://img.shields.io/badge/PR-%231012-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #1012" /></a>&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/pull/1012/files"><img src="assets/portfolio/diff/dbos-inc__dbos-transact-py__1012.svg" height="20" align="absmiddle" alt="+109 -7" /></a><br/>
-  <strong>Fix DBOS stream EOF when starting past the close offset</strong>
+  <strong>持久化工作流 Stream EOF 边界修复</strong><br/>修复读取偏移量超过 Stream 关闭标记时调用方持续等待或超时的问题，在同一 SQL 语句与快照内检查历史关闭状态，保持正常读取行为及数据库往返次数不变。<br/>
+  <sub>验证：<code>SQLite / PostgreSQL 回归验证（PR 记录）</code> · <code>人工审核通过</code></sub>
 </p>
 </td>
 </tr>
@@ -193,35 +194,38 @@
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/modelscope/FunASR/pull/4063"><img src="https://img.shields.io/badge/PR-%234063-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4063" /></a>&nbsp;<a href="https://github.com/modelscope/FunASR/pull/4063/files"><img src="assets/portfolio/diff/modelscope__funasr__4063.svg" height="20" align="absmiddle" alt="+213 -0" /></a><br/>
-  <strong>fix(dataset): skip blank lines when parsing SCP manifests</strong>
+  <strong>语音训练数据 SCP Manifest 解析健壮性修复</strong><br/>修复两个数据转换入口遇到空行或纯空白行时触发 IndexError 的问题，保留原有音频长度计算与多进程行为，新增定向回归测试与 CI 工作流。<br/>
+  <sub>验证：<code>6 项回归测试通过</code> · <code>维护者真实 WAV 双 Worker 验证</code></sub>
 </p>
 </td>
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/agentclientprotocol/python-sdk">python-sdk</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentclientprotocol/python-sdk?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="python-sdk Stars" /></a></p>
-<p><strong>agentclientprotocol</strong></p>
-<p><code>acp · agent-client-protocol</code></p>
-<p>Python SDK for ACP clients and agents.</p>
+<p><strong><a href="https://github.com/agentclientprotocol/python-sdk">ACP Python SDK</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentclientprotocol/python-sdk?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ACP Python SDK Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="Agent Client Protocol 开源社区" /></p>
+<p><code>Agent Runtime · 异步通信与协议层</code></p>
+<p>Agent Client Protocol 官方 Python SDK，提供 Agent 与编辑器等客户端之间的标准化通信与会话管理接口。</p>
 </td>
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/agentclientprotocol/python-sdk/pull/234"><img src="https://img.shields.io/badge/PR-%23234-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #234" /></a>&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/pull/234/files"><img src="assets/portfolio/diff/agentclientprotocol__python-sdk__234.svg" height="20" align="absmiddle" alt="+136 -8" /></a><br/>
-  <strong>fix: share one receive loop across manual listeners</strong>
+  <strong>异步监听器接收循环与生命周期修复</strong><br/>统一手动与自动监听模式的接收任务所有权，修复并发监听、EOF 与本地关闭时的任务挂起问题，补齐取消语义及传输层回归测试。<br/>
+  <sub>验证：<code>全量 655 项测试通过（PR 记录）</code> · <code>Python 3.12 / 3.13 定向回归</code></sub>
 </p>
 </td>
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/agentscope-ai/agentscope-go">agentscope-go</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope-go?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="agentscope-go Stars" /></a></p>
-<p><strong>agentscope-ai</strong></p>
-<p><code>agent · agentic</code></p>
-<p>AgentScope Golang: Agent-Oriented Programming for Building LLM Applications</p>
+<p><strong><a href="https://github.com/agentscope-ai/agentscope-go">AgentScope Go</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope-go?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgentScope Go Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="AgentScope 社区 · Go 实现" /></p>
+<p><code>Agent Runtime · 上下文管理与并发控制</code></p>
+<p>AgentScope 的社区 Go 实现，支持工具调用、多智能体编排、会话状态管理与上下文压缩。</p>
 </td>
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/agentscope-ai/agentscope-go/pull/271"><img src="https://img.shields.io/badge/PR-%23271-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #271" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/pull/271/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope-go__271.svg" height="20" align="absmiddle" alt="+97 -1" /></a><br/>
-  <strong>fix(agent): unblock queued compactions when a steering checkpoint fails</strong>
+  <strong>上下文压缩队列异常恢复修复</strong><br/>修复 steering checkpoint 写入失败后已出队的 Compact 请求无法收到确认、调用方持续阻塞的问题，通过非阻塞 Channel 传播错误，补齐取消等待、并发调用及后续压缩恢复的回归测试。<br/>
+  <sub>验证：<code>主要社区 CI 通过 · 人工审核批准</code> · <code>Go race 回归测试 50 次通过（PR 记录）</code></sub>
 </p>
 </td>
 </tr>
