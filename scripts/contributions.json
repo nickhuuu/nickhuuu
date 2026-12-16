@@ -3,13 +3,14 @@
   "auto_discover": true,
   "pinned_order": [
     "cann/ops-math",
-    "alibaba/open-code-review",
-    "modelscope/ms-swift",
-    "opensandbox-group/OpenSandbox",
-    "dbos-inc/dbos-transact-py",
-    "modelscope/FunASR",
     "agentclientprotocol/python-sdk",
-    "agentscope-ai/agentscope-go"
+    "alibaba/open-code-review",
+    "agentscope-ai/agentscope-go",
+    "dbos-inc/dbos-transact-py",
+    "Algorineko/AgenticArXiv-RL",
+    "opensandbox-group/OpenSandbox",
+    "modelscope/FunASR",
+    "modelscope/ms-swift"
   ],
   "exclude_repositories": [
     "XiongBoT/bme-ecg-system"
