@@ -3,13 +3,13 @@
   "auto_discover": true,
   "pinned_order": [
     "cann/ops-math",
-    "agentclientprotocol/python-sdk",
     "alibaba/open-code-review",
+    "opensandbox-group/OpenSandbox",
     "agentscope-ai/agentscope-go",
+    "modelscope/FunASR",
+    "agentclientprotocol/python-sdk",
     "dbos-inc/dbos-transact-py",
     "Algorineko/AgenticArXiv-RL",
-    "opensandbox-group/OpenSandbox",
-    "modelscope/FunASR",
     "modelscope/ms-swift"
   ],
   "exclude_repositories": [
