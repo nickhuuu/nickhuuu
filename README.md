@@ -283,6 +283,25 @@
 </p>
 </td>
 </tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/Valen-Team/open-skydive">open-skydive</a></strong>&nbsp;&nbsp;<a href="https://github.com/Valen-Team/open-skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/open-skydive?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="open-skydive Stars" /></a></p>
+<p><strong>Valen-Team</strong></p>
+<p><code>ai-agent · chatgpt</code></p>
+<p>Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/Valen-Team/open-skydive/pull/68"><img src="https://img.shields.io/badge/PR-%2368-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #68" /></a>&nbsp;<a href="https://github.com/Valen-Team/open-skydive/pull/68/files"><img src="assets/portfolio/diff/valen-team__open-skydive__68.svg" height="20" align="absmiddle" alt="+55 -3" /></a><br/>
+  <strong>fix(voice) let reinstall repair a damaged speech pack</strong>
+</p>
+<hr/>
+<p>
+  <a href="https://github.com/Valen-Team/open-skydive/pull/66"><img src="https://img.shields.io/badge/PR-%2366-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #66" /></a>&nbsp;<a href="https://github.com/Valen-Team/open-skydive/pull/66/files"><img src="assets/portfolio/diff/valen-team__open-skydive__66.svg" height="20" align="absmiddle" alt="+195 -19" /></a><br/>
+  <strong>fix(setup): 放行内网 http 模型端点</strong>
+</p>
+</td>
+</tr>
 </tbody>
 </table>
 <!-- contributions:end -->
