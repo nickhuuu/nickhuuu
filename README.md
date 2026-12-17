@@ -95,6 +95,31 @@
   <br/>
 </td>
 </tr>
+<tr>
+<td width="45%" valign="middle">
+  <a href="https://github.com/nickhuuu/shopping-pilot">
+    <img src="assets/portfolio/ui/shopping-pilot-preview.png" width="100%" alt="Shopping Pilot 多智能体架构与评测预览" />
+  </a>
+</td>
+<td width="55%" valign="top">
+  <h3><strong>Shopping Pilot</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/shopping-pilot/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/shopping-pilot?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="Shopping Pilot Stars" /></a></h3>
+  <p><strong>零框架手写的多 Agent 智能 3C 选购决策助手（FastAPI + React 19 + PostgreSQL + Milvus）</strong></p>
+  <ul>
+    <li><strong>多 Agent 编排与上下文工程</strong>：脱离 LangChain / LangGraph 手写 Router、并行 ReAct SubAgent 与只写 Blackboard，设计历史工具调用权限投影与事务式六段摘要压缩，搭配工具协议/契约/熔断三道闸门</li>
+    <li><strong>混合检索闭环与生产级隔离评测</strong>：基于 Dense + BM25 + RRF 实现商品/知识双库混合检索，以 PostgreSQL 为真值下推硬条件并通过卡片 hash 增量同步 Milvus；内置多租户 Cookie + CSRF + 幂等保护、Langfuse 全链路追踪与 231 条规则优先离线评测</li>
+  </ul>
+  <p>
+    <img src="assets/portfolio/badges/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
+    <img src="assets/portfolio/badges/rag.svg" height="24" alt="RAG" />&nbsp;
+    <img src="assets/portfolio/badges/milvus.svg" height="24" alt="Milvus" />&nbsp;
+    <img src="assets/portfolio/badges/langfuse.svg" height="24" alt="Langfuse" />
+  </p>
+  <p>
+    <a href="https://github.com/nickhuuu/shopping-pilot"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
+  </p>
+  <br/>
+</td>
+</tr>
 </table>
 
 ## 02 / Open Source Contributions · 开源社区贡献
