@@ -197,21 +197,6 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/agentscope-ai/agentscope">AgentScope (Python)</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgentScope (Python) Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源 · AgentScope" /></p>
-<p><code>Agent Runtime · Embedding 缓存管理</code></p>
-<p>面向 Agent 应用开发的 Python 框架，提供多智能体编排、工具调用、记忆与模型接入能力。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/agentscope-ai/agentscope/pull/4636"><img src="https://img.shields.io/badge/PR-%234636-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4636" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope/pull/4636/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope__4636.svg" height="20" align="absmiddle" alt="+57 -2" /></a><br/>
-  <strong>Embedding 文件缓存清理健壮性修复</strong><br/>修复 FileEmbeddingCache.clear() 遇到以 .npy 结尾的目录时提前中断的问题；仅清理缓存文件，保留目录与非缓存文件，并补充回归测试。<br/>
-  <sub>验证：<code>3 项官方 CI 通过 · 人工审核批准</code> · <code>13 项测试、15 个子测试通过（PR 记录）</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
 <p><strong><a href="https://github.com/modelscope/FunASR">FunASR</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/FunASR/stargazers"><img src="https://img.shields.io/github/stars/modelscope/FunASR?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="FunASR Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
 <p><code>Speech AI · 语音识别基础设施</code></p>
@@ -295,6 +280,20 @@
 <p>
   <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
   <strong>docs: fix remaining distillation section anchors</strong>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/agentscope-ai/agentscope">agentscope</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="agentscope Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-agentscope.svg" height="24" align="absmiddle" alt="阿里通义 · AgentScope" /></p>
+<p><code>Multi-Agent · 运行时与可观测性</code></p>
+<p>多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/agentscope-ai/agentscope/pull/4636"><img src="https://img.shields.io/badge/PR-%234636-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4636" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope/pull/4636/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope__4636.svg" height="20" align="absmiddle" alt="+57 -2" /></a><br/>
+  <strong>fix(embedding): skip directories when clearing file caches</strong>
 </p>
 </td>
 </tr>
