@@ -3,6 +3,7 @@
   "auto_discover": true,
   "pinned_order": [
     "cann/ops-math",
+    "cann/cannbot",
     "alibaba/open-code-review",
     "opensandbox-group/OpenSandbox",
     "agentscope-ai/agentscope-go",
@@ -40,6 +41,35 @@
           "verification": [
             "社区 CI 全流水线通过",
             "A2 / A5 双架构 Host UT + PreSmoke"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "cann/cannbot",
+      "display_name": "CANN / cannbot",
+      "repo_url": "https://gitcode.com/cann/cannbot",
+      "badge_url": "https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&logo=git&logoColor=d6fc68&labelColor=17221c",
+      "badge_href": "https://gitcode.com/cann/cannbot",
+      "badge_alt": "CANN Official",
+      "organization": "华为昇腾 · CANN",
+      "org_badge": "assets/portfolio/ui/org-huawei-cann-logo.svg",
+      "domain": "AI Infra · 昇腾开发 Agent",
+      "description": "华为昇腾 CANN 官方智能体与插件生态仓库，面向 NPU 算子生成、模型推理优化与工程工作流自动化。",
+      "prs": [
+        {
+          "number": 688,
+          "html_url": "https://gitcode.com/cann/cannbot/pull/688/discuss",
+          "diff_url": "https://gitcode.com/cann/cannbot/pull/688/diffs",
+          "additions": 1235,
+          "deletions": 46,
+          "merged_at": "2026-12-23T15:40:00+08:00",
+          "title": "model-infer-optimize 插件 hooks 边界与跨平台缺陷修复",
+          "summary": "修复 plugins-official/model-infer-optimize 下路径穿越防御、Windows 分隔符绕过角色隔离、UTF-8 编码、章节截断误判及异常时间戳/目录参数崩溃等问题，并补齐单元测试与子进程 CLI 契约测试。",
+          "verification": [
+            "已获 /lgtm · 待合入",
+            "CI 14/14 全绿（ci-pipeline-passed）",
+            "pytest 125 项通过"
           ]
         }
       ]

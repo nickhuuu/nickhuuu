@@ -152,6 +152,21 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://gitcode.com/cann/cannbot">CANN / cannbot</a></strong>&nbsp;&nbsp;<a href="https://gitcode.com/cann/cannbot"><img src="https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="CANN Official" /></a></p>
+<p><img src="assets/portfolio/ui/org-huawei-cann-logo.svg" height="24" align="absmiddle" alt="华为昇腾 · CANN" /></p>
+<p><code>AI Infra · 昇腾开发 Agent</code></p>
+<p>华为昇腾 CANN 官方智能体与插件生态仓库，面向 NPU 算子生成、模型推理优化与工程工作流自动化。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://gitcode.com/cann/cannbot/pull/688/discuss"><img src="https://img.shields.io/badge/PR-%23688-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #688" /></a>&nbsp;<a href="https://gitcode.com/cann/cannbot/pull/688/diffs"><img src="assets/portfolio/diff/cann__cannbot__688.svg" height="20" align="absmiddle" alt="+1,235 -46" /></a><br/>
+  <strong>model-infer-optimize 插件 hooks 边界与跨平台缺陷修复</strong><br/>修复 plugins-official/model-infer-optimize 下路径穿越防御、Windows 分隔符绕过角色隔离、UTF-8 编码、章节截断误判及异常时间戳/目录参数崩溃等问题，并补齐单元测试与子进程 CLI 契约测试。<br/>
+  <sub>验证：<code>已获 /lgtm · 待合入</code> · <code>CI 14/14 全绿（ci-pipeline-passed）</code> · <code>pytest 125 项通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
 <p><code>Coding Agent · AI 代码审查</code></p>
