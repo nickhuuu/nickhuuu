@@ -2,8 +2,8 @@
   "username": "nickhuuu",
   "auto_discover": true,
   "pinned_order": [
-    "cann/ops-math",
     "cann/cannbot",
+    "cann/ops-math",
     "alibaba/open-code-review",
     "opensandbox-group/OpenSandbox",
     "agentscope-ai/agentscope-go",

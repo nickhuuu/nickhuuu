@@ -137,21 +137,6 @@
 <tbody>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://gitcode.com/cann/ops-math">CANN / ops-math</a></strong>&nbsp;&nbsp;<a href="https://gitcode.com/cann/ops-math"><img src="https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="CANN Official" /></a></p>
-<p><img src="assets/portfolio/ui/org-huawei-cann-logo.svg" height="24" align="absmiddle" alt="华为昇腾 · CANN" /></p>
-<p><code>AI Infra · NPU 算子开发</code></p>
-<p>华为昇腾 CANN 官方数学计算算子库，覆盖 Atlas A2 / A3、Ascend 950 等多代 NPU 架构的 Host Tiling、Ascend C Kernel 与 aclnn 高性能算子实现。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://gitcode.com/cann/ops-math/pull/9162/discuss"><img src="https://img.shields.io/badge/PR-%239162-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #9162" /></a>&nbsp;<a href="https://gitcode.com/cann/ops-math/pull/9162/diffs"><img src="assets/portfolio/diff/cann__ops-math__9162.svg" height="20" align="absmiddle" alt="+223 -4" /></a><br/>
-  <strong>StridedSliceAssignV2 算子 Host Tiling 参数校验修复</strong><br/>针对 Atlas A2 / A3 与 Kirin（arch22）架构在 Host Tiling 前置拦截全维零步长与负步长（关联 #6013 / #6014），防止非法切片参数进入 Kernel 导致静默数据错写；保留 Ascend 950（arch35）负步长能力并补齐双架构 11 项 Host Tiling 回归 UT。<br/>
-  <sub>验证：<code>社区 CI 全流水线通过</code> · <code>A2 / A5 双架构 Host UT + PreSmoke</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
 <p><strong><a href="https://gitcode.com/cann/cannbot">CANN / cannbot</a></strong>&nbsp;&nbsp;<a href="https://gitcode.com/cann/cannbot"><img src="https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="CANN Official" /></a></p>
 <p><img src="assets/portfolio/ui/org-huawei-cann-logo.svg" height="24" align="absmiddle" alt="华为昇腾 · CANN" /></p>
 <p><code>AI Infra · 昇腾开发 Agent</code></p>
@@ -162,6 +147,21 @@
   <a href="https://gitcode.com/cann/cannbot/pull/688/discuss"><img src="https://img.shields.io/badge/PR-%23688-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #688" /></a>&nbsp;<a href="https://gitcode.com/cann/cannbot/pull/688/diffs"><img src="assets/portfolio/diff/cann__cannbot__688.svg" height="20" align="absmiddle" alt="+1,235 -46" /></a><br/>
   <strong>model-infer-optimize 插件 hooks 边界与跨平台缺陷修复</strong><br/>修复 plugins-official/model-infer-optimize 下路径穿越防御、Windows 分隔符绕过角色隔离、UTF-8 编码、章节截断误判及异常时间戳/目录参数崩溃等问题，并补齐单元测试与子进程 CLI 契约测试。<br/>
   <sub>验证：<code>已获 /lgtm · 待合入</code> · <code>CI 14/14 全绿（ci-pipeline-passed）</code> · <code>pytest 125 项通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://gitcode.com/cann/ops-math">CANN / ops-math</a></strong>&nbsp;&nbsp;<a href="https://gitcode.com/cann/ops-math"><img src="https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="CANN Official" /></a></p>
+<p><img src="assets/portfolio/ui/org-huawei-cann-logo.svg" height="24" align="absmiddle" alt="华为昇腾 · CANN" /></p>
+<p><code>AI Infra · NPU 算子开发</code></p>
+<p>华为昇腾 CANN 官方数学计算算子库，覆盖 Atlas A2 / A3、Ascend 950 等多代 NPU 架构的 Host Tiling、Ascend C Kernel 与 aclnn 高性能算子实现。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://gitcode.com/cann/ops-math/pull/9162/discuss"><img src="https://img.shields.io/badge/PR-%239162-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #9162" /></a>&nbsp;<a href="https://gitcode.com/cann/ops-math/pull/9162/diffs"><img src="assets/portfolio/diff/cann__ops-math__9162.svg" height="20" align="absmiddle" alt="+223 -4" /></a><br/>
+  <strong>StridedSliceAssignV2 算子 Host Tiling 参数校验修复</strong><br/>针对 Atlas A2 / A3 与 Kirin（arch22）架构在 Host Tiling 前置拦截全维零步长与负步长（关联 #6013 / #6014），防止非法切片参数进入 Kernel 导致静默数据错写；保留 Ascend 950（arch35）负步长能力并补齐双架构 11 项 Host Tiling 回归 UT。<br/>
+  <sub>验证：<code>社区 CI 全流水线通过</code> · <code>A2 / A5 双架构 Host UT + PreSmoke</code></sub>
 </p>
 </td>
 </tr>
