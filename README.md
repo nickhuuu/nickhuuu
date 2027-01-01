@@ -170,19 +170,19 @@
 <p><strong><a href="https://github.com/Tencent/WeKnora">WeKnora</a></strong>&nbsp;&nbsp;<a href="https://github.com/Tencent/WeKnora/stargazers"><img src="https://img.shields.io/github/stars/Tencent/WeKnora?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="WeKnora Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-tencent-wxg-logo.svg" height="24" align="absmiddle" alt="腾讯微信 · WXG" /></p>
 <p><code>RAG · 企业级知识智能体</code></p>
-<p>腾讯微信团队开源的文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。</p>
+<p>腾讯微信（WXG）开源的企业级 RAG 与文档理解智能体平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向生产级高精度企业知识问答场景。</p>
 </td>
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/Tencent/WeKnora/pull/6776"><img src="https://img.shields.io/badge/PR-%236776-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #6776" /></a>&nbsp;<a href="https://github.com/Tencent/WeKnora/pull/6776/files"><img src="assets/portfolio/diff/tencent__weknora__6776.svg" height="20" align="absmiddle" alt="+248 -3" /></a><br/>
-  <strong>设置页纯图标操作菜单无障碍标签修复</strong><br/>为 VectorStore、StorageBackend、WebSearch 与 DataSource 四处设置视图的纯图标操作菜单按钮补齐 aria-label 并复用六语言国际化文案，补全组件渲染回归测试，消除屏幕阅读器无法识别操作入口的问题。<br/>
-  <sub>验证：<code>Frontend CI 全绿（Test / Type-check / Docker）</code> · <code>284 项设置模块单测通过</code> · <code>i18n 17/17 通过</code></sub>
+  <strong>核心配置模块 WCAG 无障碍交互规范化与组件渲染回归测试</strong><br/>系统排查并修复 VectorStore / StorageBackend / WebSearch / DataSource 四大配置视图中 TDesign 图标菜单按钮缺失语义化标识的缺陷，验证双插槽到原生 button 的属性透传并复用 6 语言国际化词条；补建组件级渲染回归测试套件（settingsActionMenuA11y.test.ts）覆盖全部视图。<br/>
+  <sub>验证：<code>Frontend CI 全绿（Test / Type-check / Docker）</code> · <code>284 项配置模块单测通过</code> · <code>6 语言 i18n 17/17 校验通过</code></sub>
 </p>
 <hr/>
 <p>
   <a href="https://github.com/Tencent/WeKnora/pull/6780"><img src="https://img.shields.io/badge/PR-%236780-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #6780" /></a>&nbsp;<a href="https://github.com/Tencent/WeKnora/pull/6780/files"><img src="assets/portfolio/diff/tencent__weknora__6780.svg" height="20" align="absmiddle" alt="+144 -0" /></a><br/>
-  <strong>API 集成页 HMAC 密钥显隐按钮无障碍标签修复</strong><br/>为 API 集成设置页的 HMAC 密钥切换按钮增加随显隐状态动态切换的 aria-label，补齐 en-US / zh-CN / ja-JP / ko-KR / ru-RU / zh-TW 六语言词条与双状态模板回归测试。<br/>
-  <sub>验证：<code>Frontend CI 全绿（Test / Type-check / Docker）</code> · <code>双状态模板单测 &amp; i18n 17/17 通过</code></sub>
+  <strong>API 凭据管理状态驱动无障碍改造与多语言测试补齐</strong><br/>针对 API 集成页敏感 HMAC 密钥显隐切换控件实现状态驱动的动态 aria-label 语义绑定，同步补齐 6 套国际化词条并新增双状态模板渲染单测（ApiIntegrationSettings.test.ts），零回归通过类型检查与容器多阶段构建。<br/>
+  <sub>验证：<code>Frontend CI 全绿（Test / Type-check / Docker）</code> · <code>双状态渲染单测 &amp; 6 语言 i18n 17/17 通过</code></sub>
 </p>
 </td>
 </tr>
