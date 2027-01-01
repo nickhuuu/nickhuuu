@@ -4,6 +4,7 @@
   "pinned_order": [
     "cann/cannbot",
     "cann/ops-math",
+    "Tencent/WeKnora",
     "alibaba/open-code-review",
     "opensandbox-group/OpenSandbox",
     "agentscope-ai/agentscope-go",
@@ -112,10 +113,10 @@
       "description": "长程深度研究与多智能体任务执行框架，集成沙箱执行、持久化记忆、MCP 工具编排与子智能体协作，面向复杂研究与自动化工程任务。"
     },
     "Tencent/WeKnora": {
-      "organization": "腾讯开源",
-      "org_badge": "assets/portfolio/ui/org-tencent.svg",
+      "organization": "腾讯微信 · WXG",
+      "org_badge": "assets/portfolio/ui/org-tencent-wxg-logo.svg",
       "domain": "RAG · 企业级知识智能体",
-      "description": "文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
+      "description": "腾讯微信团队开源的文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。"
     },
     "alibaba/open-code-review": {
       "display_name": "OpenCodeReview",
@@ -250,6 +251,23 @@
       "verification": [
         "主要社区 CI 通过 · 人工审核批准",
         "Go race 回归测试 50 次通过（PR 记录）"
+      ]
+    },
+    "Tencent/WeKnora#6776": {
+      "title": "设置页纯图标操作菜单无障碍标签修复",
+      "summary": "为 VectorStore、StorageBackend、WebSearch 与 DataSource 四处设置视图的纯图标操作菜单按钮补齐 aria-label 并复用六语言国际化文案，补全组件渲染回归测试，消除屏幕阅读器无法识别操作入口的问题。",
+      "verification": [
+        "Frontend CI 全绿（Test / Type-check / Docker）",
+        "284 项设置模块单测通过",
+        "i18n 17/17 通过"
+      ]
+    },
+    "Tencent/WeKnora#6780": {
+      "title": "API 集成页 HMAC 密钥显隐按钮无障碍标签修复",
+      "summary": "为 API 集成设置页的 HMAC 密钥切换按钮增加随显隐状态动态切换的 aria-label，补齐 en-US / zh-CN / ja-JP / ko-KR / ru-RU / zh-TW 六语言词条与双状态模板回归测试。",
+      "verification": [
+        "Frontend CI 全绿（Test / Type-check / Docker）",
+        "双状态模板单测 & i18n 17/17 通过"
       ]
     }
   }

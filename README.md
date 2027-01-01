@@ -167,6 +167,27 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/Tencent/WeKnora">WeKnora</a></strong>&nbsp;&nbsp;<a href="https://github.com/Tencent/WeKnora/stargazers"><img src="https://img.shields.io/github/stars/Tencent/WeKnora?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="WeKnora Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-tencent-wxg-logo.svg" height="24" align="absmiddle" alt="腾讯微信 · WXG" /></p>
+<p><code>RAG · 企业级知识智能体</code></p>
+<p>腾讯微信团队开源的文档理解与检索增强推理平台，融合多模态文档解析、混合召回与自主 Agent 推理，面向高精度企业级知识问答场景。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/Tencent/WeKnora/pull/6776"><img src="https://img.shields.io/badge/PR-%236776-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #6776" /></a>&nbsp;<a href="https://github.com/Tencent/WeKnora/pull/6776/files"><img src="assets/portfolio/diff/tencent__weknora__6776.svg" height="20" align="absmiddle" alt="+248 -3" /></a><br/>
+  <strong>设置页纯图标操作菜单无障碍标签修复</strong><br/>为 VectorStore、StorageBackend、WebSearch 与 DataSource 四处设置视图的纯图标操作菜单按钮补齐 aria-label 并复用六语言国际化文案，补全组件渲染回归测试，消除屏幕阅读器无法识别操作入口的问题。<br/>
+  <sub>验证：<code>Frontend CI 全绿（Test / Type-check / Docker）</code> · <code>284 项设置模块单测通过</code> · <code>i18n 17/17 通过</code></sub>
+</p>
+<hr/>
+<p>
+  <a href="https://github.com/Tencent/WeKnora/pull/6780"><img src="https://img.shields.io/badge/PR-%236780-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #6780" /></a>&nbsp;<a href="https://github.com/Tencent/WeKnora/pull/6780/files"><img src="assets/portfolio/diff/tencent__weknora__6780.svg" height="20" align="absmiddle" alt="+144 -0" /></a><br/>
+  <strong>API 集成页 HMAC 密钥显隐按钮无障碍标签修复</strong><br/>为 API 集成设置页的 HMAC 密钥切换按钮增加随显隐状态动态切换的 aria-label，补齐 en-US / zh-CN / ja-JP / ko-KR / ru-RU / zh-TW 六语言词条与双状态模板回归测试。<br/>
+  <sub>验证：<code>Frontend CI 全绿（Test / Type-check / Docker）</code> · <code>双状态模板单测 &amp; i18n 17/17 通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/alibaba/open-code-review">OpenCodeReview</a></strong>&nbsp;&nbsp;<a href="https://github.com/alibaba/open-code-review/stargazers"><img src="https://img.shields.io/github/stars/alibaba/open-code-review?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenCodeReview Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-alibaba-logo.svg" height="24" align="absmiddle" alt="阿里巴巴开源" /></p>
 <p><code>Coding Agent · AI 代码审查</code></p>
