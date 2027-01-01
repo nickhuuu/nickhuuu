@@ -203,36 +203,6 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
-<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-alibaba-aaif-logo.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
-<p><code>Agent Infra · 安全沙箱运行时</code></p>
-<p>面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a><br/>
-  <strong>跨语言 SDK 健壮性修复</strong><br/>统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
-  <sub>验证：<code>本地 201 项相关测试通过</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/agentscope-ai/agentscope-go">AgentScope Go</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope-go?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgentScope Go Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="AgentScope 社区 · Go 实现" /></p>
-<p><code>Agent Runtime · 上下文管理与并发控制</code></p>
-<p>AgentScope 的社区 Go 实现，支持工具调用、多智能体编排、会话状态管理与上下文压缩。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/agentscope-ai/agentscope-go/pull/271"><img src="https://img.shields.io/badge/PR-%23271-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #271" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/pull/271/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope-go__271.svg" height="20" align="absmiddle" alt="+97 -1" /></a><br/>
-  <strong>上下文压缩队列异常恢复修复</strong><br/>修复 steering checkpoint 写入失败后已出队的 Compact 请求无法收到确认、调用方持续阻塞的问题，通过非阻塞 Channel 传播错误，补齐取消等待、并发调用及后续压缩恢复的回归测试。<br/>
-  <sub>验证：<code>主要社区 CI 通过 · 人工审核批准</code> · <code>Go race 回归测试 50 次通过（PR 记录）</code></sub>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
 <p><strong><a href="https://github.com/modelscope/FunASR">FunASR</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/FunASR/stargazers"><img src="https://img.shields.io/github/stars/modelscope/FunASR?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="FunASR Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
 <p><code>Speech AI · 语音识别基础设施</code></p>
@@ -248,10 +218,55 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/agentscope-ai/agentscope-go">AgentScope Go</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope-go?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgentScope Go Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-agentscope.svg" height="24" align="absmiddle" alt="阿里通义 · AgentScope" /></p>
+<p><code>Agent Runtime · 上下文管理与并发控制</code></p>
+<p>阿里通义实验室 AgentScope 生态的 Go 语言运行时实现，支持工具调用、多智能体编排、会话状态管理与上下文压缩。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/agentscope-ai/agentscope-go/pull/271"><img src="https://img.shields.io/badge/PR-%23271-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #271" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope-go/pull/271/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope-go__271.svg" height="20" align="absmiddle" alt="+97 -1" /></a><br/>
+  <strong>上下文压缩队列异常恢复修复</strong><br/>修复 steering checkpoint 写入失败后已出队的 Compact 请求无法收到确认、调用方持续阻塞的问题，通过非阻塞 Channel 传播错误，补齐取消等待、并发调用及后续压缩恢复的回归测试。<br/>
+  <sub>验证：<code>主要社区 CI 通过 · 人工审核批准</code> · <code>Go race 回归测试 50 次通过（PR 记录）</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/agentscope-ai/agentscope">AgentScope</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgentScope Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-agentscope.svg" height="24" align="absmiddle" alt="阿里通义 · AgentScope" /></p>
+<p><code>Multi-Agent · 运行时与可观测性</code></p>
+<p>阿里通义实验室开源的多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/agentscope-ai/agentscope/pull/4636"><img src="https://img.shields.io/badge/PR-%234636-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4636" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope/pull/4636/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope__4636.svg" height="20" align="absmiddle" alt="+57 -2" /></a><br/>
+  <strong>Embedding 文件缓存清理路径类型校验修复</strong><br/>修复 FileEmbeddingCache.clear() 清理 .npy 缓存时未校验条目类型导致遇到 .npy 后缀目录抛出 IsADirectoryError / PermissionError 并中断清理的缺陷，对齐 _get_cache_size / _maintain_cache_dir 文件守卫并补齐嵌套目录边界回归测试。<br/>
+  <sub>验证：<code>13 项单测 · 15 项子测试全部通过</code> · <code>跨平台 POSIX / Windows 边界覆盖</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
+<p><strong><a href="https://github.com/opensandbox-group/OpenSandbox">OpenSandbox</a></strong>&nbsp;&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/stargazers"><img src="https://img.shields.io/github/stars/opensandbox-group/OpenSandbox?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="OpenSandbox Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-alibaba-aaif-logo.svg" height="24" align="absmiddle" alt="阿里巴巴 · AAIF" /></p>
+<p><code>Agent Infra · 安全沙箱运行时</code></p>
+<p>面向 Coding Agent、浏览器/桌面操控与工具调用场景，提供基于 Docker / Kubernetes / Firecracker MicroVM 的多级安全隔离执行环境及 Python / Kotlin / TypeScript / Go 多语言 SDK。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487"><img src="https://img.shields.io/badge/PR-%233487-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #3487" /></a>&nbsp;<a href="https://github.com/opensandbox-group/OpenSandbox/pull/3487/files"><img src="assets/portfolio/diff/opensandbox-group__opensandbox__3487.svg" height="20" align="absmiddle" alt="+42 -3" /></a><br/>
+  <strong>跨语言 SDK 健壮性修复</strong><br/>统一 Python / Kotlin 重试退避倍率校验，拦截 NaN / Infinity 非法输入，并补充边界回归测试与兼容性文档。<br/>
+  <sub>验证：<code>本地 201 项相关测试通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/agentclientprotocol/python-sdk">ACP Python SDK</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentclientprotocol/python-sdk/stargazers"><img src="https://img.shields.io/github/stars/agentclientprotocol/python-sdk?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ACP Python SDK Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="Agent Client Protocol 开源社区" /></p>
-<p><code>Agent Runtime · 异步通信与协议层</code></p>
-<p>Agent Client Protocol 官方 Python SDK，提供 Agent 与编辑器等客户端之间的标准化通信与会话管理接口。</p>
+<p><img src="assets/portfolio/ui/org-acp-zed-jetbrains-logo.svg" height="24" align="absmiddle" alt="Zed &amp; JetBrains · ACP" /></p>
+<p><code>Agent Runtime · 行业标准协议层</code></p>
+<p>由 Zed 与 JetBrains 联合主导的 Agent Client Protocol（ACP）官方 Python SDK，提供 AI Agent 与主流 IDE/客户端之间的标准化异步通信与会话协议层。</p>
 </td>
 <td width="58%" valign="top">
 <p>
@@ -264,9 +279,9 @@
 <tr>
 <td width="42%" valign="top">
 <p><strong><a href="https://github.com/dbos-inc/dbos-transact-py">DBOS</a></strong>&nbsp;&nbsp;<a href="https://github.com/dbos-inc/dbos-transact-py/stargazers"><img src="https://img.shields.io/github/stars/dbos-inc/dbos-transact-py?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="DBOS Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="DBOS 开源社区" /></p>
+<p><img src="assets/portfolio/ui/org-dbos-mit-stanford-logo.svg" height="24" align="absmiddle" alt="MIT &amp; Stanford · DBOS" /></p>
 <p><code>Durable Execution · 持久化工作流</code></p>
-<p>基于数据库的 Python 持久化执行框架，提供工作流恢复、流式数据传输与任务状态管理。</p>
+<p>由 MIT 与 Stanford 团队（图灵奖得主 Michael Stonebraker、Databricks 联创 Matei Zaharia 等）创立的数据库原生持久化执行框架，提供工作流崩溃恢复与事务级流式状态管理。</p>
 </td>
 <td width="58%" valign="top">
 <p>
@@ -307,6 +322,27 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/Valen-Team/Valen-Skydive">Valen-Skydive</a></strong>&nbsp;&nbsp;<a href="https://github.com/Valen-Team/Valen-Skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/Valen-Skydive?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="Valen-Skydive Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-oss.svg" height="24" align="absmiddle" alt="开源社区项目" /></p>
+<p><code>Desktop Agent · 跨平台桌面操控</code></p>
+<p>跨平台（macOS / Windows / Linux）桌面操控智能体工具，集成端侧语音识别（ASR）、OCR 与人机点击审批闭环。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/Valen-Team/Valen-Skydive/pull/68"><img src="https://img.shields.io/badge/PR-%2368-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #68" /></a>&nbsp;<a href="https://github.com/Valen-Team/Valen-Skydive/pull/68/files"><img src="assets/portfolio/diff/valen-team__valen-skydive__68.svg" height="20" align="absmiddle" alt="+55 -3" /></a><br/>
+  <strong>本地语音包损坏目标自愈重装修复</strong><br/>修复语音包路径存在非空残缺目录或同名普通文件时触发 ENOTEMPTY / ENOTDIR 导致重装与自检崩溃的缺陷，在校验解压完整性后再安全替换目标路径并补齐损坏目标回归测试。<br/>
+  <sub>验证：<code>voice-install 5/5 回归单测通过</code></sub>
+</p>
+<hr/>
+<p>
+  <a href="https://github.com/Valen-Team/Valen-Skydive/pull/66"><img src="https://img.shields.io/badge/PR-%2366-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #66" /></a>&nbsp;<a href="https://github.com/Valen-Team/Valen-Skydive/pull/66/files"><img src="assets/portfolio/diff/valen-team__valen-skydive__66.svg" height="20" align="absmiddle" alt="+195 -19" /></a><br/>
+  <strong>企业内网私有 HTTP 模型端点校验与放行</strong><br/>实现 isPrivateNetworkUrl() 精确识别 RFC1918 / CGNAT / Link-Local / IPv6 ULA / IPv4-mapped 与内网后缀域名，放行私有模型端点同时严格拦截公网明文 HTTP 与伪内网后缀以防 API Key 泄露，补全全网段边界单测。<br/>
+  <sub>验证：<code>setup 安全校验 11/11 单测通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/modelscope/ms-swift">ms-swift</a></strong>&nbsp;&nbsp;<a href="https://github.com/modelscope/ms-swift/stargazers"><img src="https://img.shields.io/github/stars/modelscope/ms-swift?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ms-swift Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-modelscope.svg" height="24" align="absmiddle" alt="阿里 ModelScope 魔搭" /></p>
 <p><code>LLM Post-training · 微调与对齐</code></p>
@@ -315,40 +351,7 @@
 <td width="58%" valign="top">
 <p>
   <a href="https://github.com/modelscope/ms-swift/pull/10741"><img src="https://img.shields.io/badge/PR-%2310741-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #10741" /></a>&nbsp;<a href="https://github.com/modelscope/ms-swift/pull/10741/files"><img src="assets/portfolio/diff/modelscope__ms-swift__10741.svg" height="20" align="absmiddle" alt="+7 -7" /></a><br/>
-  <strong>docs: fix remaining distillation section anchors</strong>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/agentscope-ai/agentscope">agentscope</a></strong>&nbsp;&nbsp;<a href="https://github.com/agentscope-ai/agentscope/stargazers"><img src="https://img.shields.io/github/stars/agentscope-ai/agentscope?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="agentscope Stars" /></a></p>
-<p><img src="assets/portfolio/ui/org-agentscope.svg" height="24" align="absmiddle" alt="阿里通义 · AgentScope" /></p>
-<p><code>Multi-Agent · 运行时与可观测性</code></p>
-<p>多智能体开发与运行框架，提供面向生产环境的 Agent 编排、工具调用、容错恢复与全链路可观测能力。</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/agentscope-ai/agentscope/pull/4636"><img src="https://img.shields.io/badge/PR-%234636-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4636" /></a>&nbsp;<a href="https://github.com/agentscope-ai/agentscope/pull/4636/files"><img src="assets/portfolio/diff/agentscope-ai__agentscope__4636.svg" height="20" align="absmiddle" alt="+57 -2" /></a><br/>
-  <strong>fix(embedding): skip directories when clearing file caches</strong>
-</p>
-</td>
-</tr>
-<tr>
-<td width="42%" valign="top">
-<p><strong><a href="https://github.com/Valen-Team/Valen-Skydive">Valen-Skydive</a></strong>&nbsp;&nbsp;<a href="https://github.com/Valen-Team/Valen-Skydive/stargazers"><img src="https://img.shields.io/github/stars/Valen-Team/Valen-Skydive?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="Valen-Skydive Stars" /></a></p>
-<p><strong>Valen-Team</strong></p>
-<p><code>ai-agent · chatgpt</code></p>
-<p>Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.</p>
-</td>
-<td width="58%" valign="top">
-<p>
-  <a href="https://github.com/Valen-Team/Valen-Skydive/pull/68"><img src="https://img.shields.io/badge/PR-%2368-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #68" /></a>&nbsp;<a href="https://github.com/Valen-Team/Valen-Skydive/pull/68/files"><img src="assets/portfolio/diff/valen-team__valen-skydive__68.svg" height="20" align="absmiddle" alt="+55 -3" /></a><br/>
-  <strong>fix(voice) let reinstall repair a damaged speech pack</strong>
-</p>
-<hr/>
-<p>
-  <a href="https://github.com/Valen-Team/Valen-Skydive/pull/66"><img src="https://img.shields.io/badge/PR-%2366-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #66" /></a>&nbsp;<a href="https://github.com/Valen-Team/Valen-Skydive/pull/66/files"><img src="assets/portfolio/diff/valen-team__valen-skydive__66.svg" height="20" align="absmiddle" alt="+195 -19" /></a><br/>
-  <strong>fix(setup): 放行内网 http 模型端点</strong>
+  <strong>蒸馏训练文档交叉引用锚点修复</strong><br/>修正蒸馏（Distillation）相关章节文档中残留的失效内部跳转锚点。
 </p>
 </td>
 </tr>
