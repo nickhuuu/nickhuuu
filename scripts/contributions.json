@@ -2,6 +2,7 @@
   "username": "nickhuuu",
   "auto_discover": true,
   "pinned_order": [
+    "vllm-project/aibrix",
     "cann/cannbot",
     "cann/ops-math",
     "Tencent/WeKnora",
@@ -79,6 +80,7 @@
     }
   ],
   "repositories": [
+    "vllm-project/aibrix",
     "opensandbox-group/OpenSandbox",
     "Algorineko/AgenticArXiv-RL",
     "gepa-ai/gepa",
@@ -197,6 +199,13 @@
       "org_badge": "assets/portfolio/ui/org-oss.svg",
       "domain": "Desktop Agent · 跨平台桌面操控",
       "description": "跨平台（macOS / Windows / Linux）桌面操控智能体工具，集成端侧语音识别（ASR）、OCR 与人机点击审批闭环。"
+    },
+    "vllm-project/aibrix": {
+      "display_name": "AIBrix",
+      "organization": "vLLM · 字节跳动",
+      "org_badge": "assets/portfolio/ui/org-vllm-bytedance-logo.svg",
+      "domain": "AI Infra · 大模型推理控制面",
+      "description": "vLLM 官方生态与字节跳动联合主导的 Kubernetes 原生大模型推理控制面（KubeCon Keynote / ASPLOS 2025），提供推理感知网关路由、多引擎编排、分布式 KV Cache、LoRA 动态加载与分布式 Batch 推理调度能力。"
     }
   },
   "descriptions": {
@@ -305,6 +314,15 @@
     "modelscope/ms-swift#10741": {
       "title": "蒸馏训练文档交叉引用锚点修复",
       "summary": "修正蒸馏（Distillation）相关章节文档中残留的失效内部跳转锚点。"
+    },
+    "vllm-project/aibrix#4175": {
+      "title": "分布式 Batch 推理并发尾批收敛与状态机生命周期修复",
+      "summary": "修复 BaseJobDriver._execute_worker_concurrent() 在多 Worker 并发锁竞争下误用局部计数 local_request_counts.total 校验全局完成态（关联 #4102）、导致绕过 finalize_job() 结果聚合与计数校准的缺陷，并解决非别名快照重载丢失 COMPLETED 状态问题；抽离共享 _reconcile_completed_tail() 统一串/并发路径不变量，新增 9 组 18 项并发竞态与端到端回归测试。",
+      "verification": [
+        "社区 CI 全绿（K8s E2E / Helm / Python 3.10–3.12 / DCO）",
+        "mypy 374 文件 & batch 713 项测试通过",
+        "双 Worker 锁竞争 50/50 连续验证"
+      ]
     }
   }
 }

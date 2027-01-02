@@ -137,6 +137,21 @@
 <tbody>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/vllm-project/aibrix">AIBrix</a></strong>&nbsp;&nbsp;<a href="https://github.com/vllm-project/aibrix/stargazers"><img src="https://img.shields.io/github/stars/vllm-project/aibrix?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AIBrix Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-vllm-bytedance-logo.svg" height="24" align="absmiddle" alt="vLLM · 字节跳动" /></p>
+<p><code>AI Infra · 大模型推理控制面</code></p>
+<p>vLLM 官方生态与字节跳动联合主导的 Kubernetes 原生大模型推理控制面（KubeCon Keynote / ASPLOS 2025），提供推理感知网关路由、多引擎编排、分布式 KV Cache、LoRA 动态加载与分布式 Batch 推理调度能力。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/vllm-project/aibrix/pull/4175"><img src="https://img.shields.io/badge/PR-%234175-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #4175" /></a>&nbsp;<a href="https://github.com/vllm-project/aibrix/pull/4175/files"><img src="assets/portfolio/diff/vllm-project__aibrix__4175.svg" height="20" align="absmiddle" alt="+349 -18" /></a><br/>
+  <strong>分布式 Batch 推理并发尾批收敛与状态机生命周期修复</strong><br/>修复 BaseJobDriver._execute_worker_concurrent() 在多 Worker 并发锁竞争下误用局部计数 local_request_counts.total 校验全局完成态（关联 #4102）、导致绕过 finalize_job() 结果聚合与计数校准的缺陷，并解决非别名快照重载丢失 COMPLETED 状态问题；抽离共享 _reconcile_completed_tail() 统一串/并发路径不变量，新增 9 组 18 项并发竞态与端到端回归测试。<br/>
+  <sub>验证：<code>社区 CI 全绿（K8s E2E / Helm / Python 3.10–3.12 / DCO）</code> · <code>mypy 374 文件 &amp; batch 713 项测试通过</code> · <code>双 Worker 锁竞争 50/50 连续验证</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://gitcode.com/cann/cannbot">CANN / cannbot</a></strong>&nbsp;&nbsp;<a href="https://gitcode.com/cann/cannbot"><img src="https://img.shields.io/badge/AtomGit-CANN%20Official-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="CANN Official" /></a></p>
 <p><img src="assets/portfolio/ui/org-huawei-cann-logo.svg" height="24" align="absmiddle" alt="华为昇腾 · CANN" /></p>
 <p><code>AI Infra · 昇腾开发 Agent</code></p>
