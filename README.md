@@ -97,16 +97,16 @@
 </tr>
 <tr>
 <td width="45%" valign="middle">
-  <a href="https://github.com/nickhuuu/shopping-pilot">
-    <img src="assets/portfolio/ui/shopping-pilot-preview.png" width="100%" alt="Shopping Pilot 多智能体架构与评测预览" />
+  <a href="https://nickhuuu.github.io/shopping-pilot-demo/">
+    <img src="assets/portfolio/ui/shopping-pilot-preview.png" width="100%" alt="Shopping Pilot 全栈 Multi-Agent 3C 选购工作台与运维中台预览" />
   </a>
 </td>
 <td width="55%" valign="top">
   <h3><strong>Shopping Pilot</strong>&nbsp;&nbsp;<a href="https://github.com/nickhuuu/shopping-pilot/stargazers"><img src="https://img.shields.io/github/stars/nickhuuu/shopping-pilot?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="Shopping Pilot Stars" /></a></h3>
-  <p><strong>零框架手写的多 Agent 智能 3C 选购决策助手（FastAPI + React 19 + PostgreSQL + Milvus）</strong></p>
+  <p><strong>零框架手写的全栈 Multi-Agent 3C 选购工作台与数据运维中台（FastAPI + 双端零构建前端 + PostgreSQL + Milvus）</strong></p>
   <ul>
-    <li><strong>多 Agent 编排与上下文工程</strong>：脱离 LangChain / LangGraph 手写 Router、并行 ReAct SubAgent 与只写 Blackboard，设计历史工具调用权限投影与事务式六段摘要压缩，搭配工具协议/契约/熔断三道闸门</li>
-    <li><strong>混合检索闭环与生产级隔离评测</strong>：基于 Dense + BM25 + RRF 实现商品/知识双库混合检索，以 PostgreSQL 为真值下推硬条件并通过卡片 hash 增量同步 Milvus；内置多租户 Cookie + CSRF + 幂等保护、Langfuse 全链路追踪与 231 条规则优先离线评测</li>
+    <li><strong>多 Agent 编排与流式双源引用</strong>：脱离 LangChain / LangGraph 手写 Router、9 大家族推理档位、并行 ReAct SubAgent 与只写 Blackboard，内置历史工具调用权限投影、事务式六段摘要压缩、三道工具安全闸门与实时流式双源引用核验</li>
+    <li><strong>双库五路同步与独立 `/ops` 运维中台</strong>：实现 Dense + BM25 + RRF 混合检索与 PG 真值下推，配套独立 B 端 `/ops` 中台（双库五路同步 DAG + 链路载荷检查器、AST 白名单 SQL 工作台、12 篇知识库原子别名切换、Langfuse v3 追踪与 247 条离线评测）</li>
   </ul>
   <p>
     <img src="assets/portfolio/badges/multi-agent.svg" height="24" alt="Multi-Agent" />&nbsp;
@@ -115,6 +115,7 @@
     <img src="assets/portfolio/badges/langfuse.svg" height="24" alt="Langfuse" />
   </p>
   <p>
+    <a href="https://nickhuuu.github.io/shopping-pilot-demo/"><img src="assets/portfolio/ui/btn-demo.svg" height="32" alt="体验项目 · Live Demo" /></a>&nbsp;&nbsp;
     <a href="https://github.com/nickhuuu/shopping-pilot"><img src="assets/portfolio/ui/btn-source.svg" height="32" alt="查看源码 · GitHub" /></a>
   </p>
   <br/>
