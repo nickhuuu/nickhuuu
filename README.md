@@ -308,6 +308,21 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/agi-brain/xuance">XuanCe (玄策)</a></strong>&nbsp;&nbsp;<a href="https://github.com/agi-brain/xuance/stargazers"><img src="https://img.shields.io/github/stars/agi-brain/xuance?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="XuanCe (玄策) Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-agibrain-xuance-logo.svg" height="24" align="absmiddle" alt="AGI-Brain · XuanCe" /></p>
+<p><code>Deep RL · 强化学习算法库</code></p>
+<p>面向科研与工程的统一深度强化学习算法库（arXiv:2312.16248），原生支持 PyTorch / TensorFlow / MindSpore 多后端及单/多智能体强化学习算法与基准评测体系。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/agi-brain/xuance/pull/239"><img src="https://img.shields.io/badge/PR-%23239-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #239" /></a>&nbsp;<a href="https://github.com/agi-brain/xuance/pull/239/files"><img src="assets/portfolio/diff/agi-brain__xuance__239.svg" height="20" align="absmiddle" alt="+2,432 -0" /></a><br/>
+  <strong>PyTorch 后端 Critic-free GRPO 单智能体强化学习算法全栈实现</strong><br/>参考 DeepSeekMath / DeepSeek-R1、Dr. GRPO 与 DAPO，从零实现无 Critic 的 GRPO_Agent 与 GRPO_Learner（含分组相对优势、Episode/RTG 回报模式、不完整轨迹隔离、非负 Schulman k3 KL 估计、非对称裁剪与 eval 状态保护），配套 5 套离散/连续控制预设配置、Sphinx 文档与 173 项纯 CPU 回归测试；三随机种子评测下可训练参数较 PPO 减少约 50%，Pendulum-v1 平均得分优于 PPO 且 CPU 训练更快。<br/>
+  <sub>验证：<code>173 项 GRPO 单元测试 &amp; 集成测试通过</code> · <code>3 种子 CartPole-v1 / Pendulum-v1 对比 PPO 验证</code> · <code>Ruff &amp; NumPy 2.x 兼容性检查全通过</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/Algorineko/AgenticArXiv-RL">AgenticArXiv-RL</a></strong>&nbsp;&nbsp;<a href="https://github.com/Algorineko/AgenticArXiv-RL/stargazers"><img src="https://img.shields.io/github/stars/Algorineko/AgenticArXiv-RL?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="AgenticArXiv-RL Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-community.svg" height="24" align="absmiddle" alt="Agentic RL 开源项目" /></p>
 <p><code>Agentic RL · 大模型后训练</code></p>

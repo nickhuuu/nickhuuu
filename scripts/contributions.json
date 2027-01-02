@@ -13,6 +13,7 @@
     "opensandbox-group/OpenSandbox",
     "agentclientprotocol/python-sdk",
     "dbos-inc/dbos-transact-py",
+    "agi-brain/xuance",
     "Algorineko/AgenticArXiv-RL",
     "Valen-Team/Valen-Skydive",
     "modelscope/ms-swift"
@@ -95,7 +96,8 @@
     "YaoApp/yao",
     "dbos-inc/dbos-transact-py",
     "agentclientprotocol/python-sdk",
-    "agentscope-ai/agentscope-go"
+    "agentscope-ai/agentscope-go",
+    "agi-brain/xuance"
   ],
   "project_metadata": {
     "opensandbox-group/OpenSandbox": {
@@ -206,6 +208,13 @@
       "org_badge": "assets/portfolio/ui/org-vllm-bytedance-logo.svg",
       "domain": "AI Infra · 大模型推理控制面",
       "description": "vLLM 官方生态与字节跳动联合主导的 Kubernetes 原生大模型推理控制面（KubeCon Keynote / ASPLOS 2025），提供推理感知网关路由、多引擎编排、分布式 KV Cache、LoRA 动态加载与分布式 Batch 推理调度能力。"
+    },
+    "agi-brain/xuance": {
+      "display_name": "XuanCe (玄策)",
+      "organization": "AGI-Brain · XuanCe",
+      "org_badge": "assets/portfolio/ui/org-agibrain-xuance-logo.svg",
+      "domain": "Deep RL · 强化学习算法库",
+      "description": "面向科研与工程的统一深度强化学习算法库（arXiv:2312.16248），原生支持 PyTorch / TensorFlow / MindSpore 多后端及单/多智能体强化学习算法与基准评测体系。"
     }
   },
   "descriptions": {
@@ -322,6 +331,15 @@
         "社区 CI 全绿（K8s E2E / Helm / Python 3.10–3.12 / DCO）",
         "mypy 374 文件 & batch 713 项测试通过",
         "双 Worker 锁竞争 50/50 连续验证"
+      ]
+    },
+    "agi-brain/xuance#239": {
+      "title": "PyTorch 后端 Critic-free GRPO 单智能体强化学习算法全栈实现",
+      "summary": "参考 DeepSeekMath / DeepSeek-R1、Dr. GRPO 与 DAPO，从零实现无 Critic 的 GRPO_Agent 与 GRPO_Learner（含分组相对优势、Episode/RTG 回报模式、不完整轨迹隔离、非负 Schulman k3 KL 估计、非对称裁剪与 eval 状态保护），配套 5 套离散/连续控制预设配置、Sphinx 文档与 173 项纯 CPU 回归测试；三随机种子评测下可训练参数较 PPO 减少约 50%，Pendulum-v1 平均得分优于 PPO 且 CPU 训练更快。",
+      "verification": [
+        "173 项 GRPO 单元测试 & 集成测试通过",
+        "3 种子 CartPole-v1 / Pendulum-v1 对比 PPO 验证",
+        "Ruff & NumPy 2.x 兼容性检查全通过"
       ]
     }
   }
