@@ -13,6 +13,7 @@
     "opensandbox-group/OpenSandbox",
     "agentclientprotocol/python-sdk",
     "dbos-inc/dbos-transact-py",
+    "AI4Finance-Foundation/ElegantRL",
     "agi-brain/xuance",
     "Algorineko/AgenticArXiv-RL",
     "Valen-Team/Valen-Skydive",
@@ -97,7 +98,8 @@
     "dbos-inc/dbos-transact-py",
     "agentclientprotocol/python-sdk",
     "agentscope-ai/agentscope-go",
-    "agi-brain/xuance"
+    "agi-brain/xuance",
+    "AI4Finance-Foundation/ElegantRL"
   ],
   "project_metadata": {
     "opensandbox-group/OpenSandbox": {
@@ -215,6 +217,13 @@
       "org_badge": "assets/portfolio/ui/org-agibrain-xuance-logo.svg",
       "domain": "Deep RL · 强化学习算法库",
       "description": "面向科研与工程的统一深度强化学习算法库（arXiv:2312.16248），原生支持 PyTorch / TensorFlow / MindSpore 多后端及单/多智能体强化学习算法与基准评测体系。"
+    },
+    "AI4Finance-Foundation/ElegantRL": {
+      "display_name": "ElegantRL",
+      "organization": "AI4Finance Foundation",
+      "org_badge": "assets/portfolio/ui/org-ai4finance-logo.svg",
+      "domain": "Deep RL · 大规模并行强化学习",
+      "description": "AI4Finance Foundation 开源的云原生大规模并行深度强化学习框架（NeurIPS DRL Workshop），以轻量化、高可读性与高性能著称，支持单进程与多进程 Learner / Worker 并行训练架构。"
     }
   },
   "descriptions": {
@@ -340,6 +349,15 @@
         "173 项 GRPO 单元测试 & 集成测试通过",
         "3 种子 CartPole-v1 / Pendulum-v1 对比 PPO 验证",
         "Ruff & NumPy 2.x 兼容性检查全通过"
+      ]
+    },
+    "AI4Finance-Foundation/ElegantRL#505": {
+      "title": "Critic-free GRPO 连续/离散双智能体实现（AgentGRPO & AgentDiscreteGRPO）",
+      "summary": "基于 DeepSeekMath / DeepSeek-R1 与 Dr. GRPO 实现无 Critic 的 AgentGRPO 与 AgentDiscreteGRPO，向量化完成分组相对优势计算（Episode / RTG 双模式与未完结轨迹隔离）、float64 expm1 非负 Schulman k3 KL 惩罚、DAPO 非对称裁剪及 Dropout/BatchNorm eval 状态保护；完整兼容 Config、单/多进程 Learner/Worker 与断点续训重绑，较 PPO 减少约 50% 可训练参数且 CPU 速度提升 1.18x–1.25x。",
+      "verification": [
+        "维护者 Approve 高度评价合入",
+        "212 项新增 GRPO 单测 + 50 项回归测试全通过（262/262）",
+        "3 种子 CartPole-v1 / Pendulum-v1 基准 & Ruff 零告警"
       ]
     }
   }

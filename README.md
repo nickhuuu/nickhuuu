@@ -308,6 +308,21 @@
 </tr>
 <tr>
 <td width="42%" valign="top">
+<p><strong><a href="https://github.com/AI4Finance-Foundation/ElegantRL">ElegantRL</a></strong>&nbsp;&nbsp;<a href="https://github.com/AI4Finance-Foundation/ElegantRL/stargazers"><img src="https://img.shields.io/github/stars/AI4Finance-Foundation/ElegantRL?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="ElegantRL Stars" /></a></p>
+<p><img src="assets/portfolio/ui/org-ai4finance-logo.svg" height="24" align="absmiddle" alt="AI4Finance Foundation" /></p>
+<p><code>Deep RL · 大规模并行强化学习</code></p>
+<p>AI4Finance Foundation 开源的云原生大规模并行深度强化学习框架（NeurIPS DRL Workshop），以轻量化、高可读性与高性能著称，支持单进程与多进程 Learner / Worker 并行训练架构。</p>
+</td>
+<td width="58%" valign="top">
+<p>
+  <a href="https://github.com/AI4Finance-Foundation/ElegantRL/pull/505"><img src="https://img.shields.io/badge/PR-%23505-243b2c?style=flat-square&amp;logo=git&amp;logoColor=d6fc68&amp;labelColor=17221c" height="20" align="absmiddle" alt="PR #505" /></a>&nbsp;<a href="https://github.com/AI4Finance-Foundation/ElegantRL/pull/505/files"><img src="assets/portfolio/diff/ai4finance-foundation__elegantrl__505.svg" height="20" align="absmiddle" alt="+1,401 -3" /></a><br/>
+  <strong>Critic-free GRPO 连续/离散双智能体实现（AgentGRPO &amp; AgentDiscreteGRPO）</strong><br/>基于 DeepSeekMath / DeepSeek-R1 与 Dr. GRPO 实现无 Critic 的 AgentGRPO 与 AgentDiscreteGRPO，向量化完成分组相对优势计算（Episode / RTG 双模式与未完结轨迹隔离）、float64 expm1 非负 Schulman k3 KL 惩罚、DAPO 非对称裁剪及 Dropout/BatchNorm eval 状态保护；完整兼容 Config、单/多进程 Learner/Worker 与断点续训重绑，较 PPO 减少约 50% 可训练参数且 CPU 速度提升 1.18x–1.25x。<br/>
+  <sub>验证：<code>维护者 Approve 高度评价合入</code> · <code>212 项新增 GRPO 单测 + 50 项回归测试全通过（262/262）</code> · <code>3 种子 CartPole-v1 / Pendulum-v1 基准 &amp; Ruff 零告警</code></sub>
+</p>
+</td>
+</tr>
+<tr>
+<td width="42%" valign="top">
 <p><strong><a href="https://github.com/agi-brain/xuance">XuanCe (玄策)</a></strong>&nbsp;&nbsp;<a href="https://github.com/agi-brain/xuance/stargazers"><img src="https://img.shields.io/github/stars/agi-brain/xuance?style=flat-square&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZDY0NiI%2BPHBhdGggZD0iTTggLjI1YS43NS43NSAwIDAgMSAuNjczLjQxOGwxLjg4MiAzLjgxNSA0LjIxLjYxMmEuNzUuNzUgMCAwIDEgLjQxNiAxLjI3OWwtMy4wNDYgMi45Ny43MTkgNC4xOTJhLjc1Ljc1IDAgMCAxLTEuMDg4Ljc5MUw4IDEyLjM0N2wtMy43NjYgMS45OGEuNzUuNzUgMCAwIDEtMS4wODgtLjc5bC43Mi00LjE5NEwuODE4IDYuMzc0YS43NS43NSAwIDAgMSAuNDE2LTEuMjhsNC4yMS0uNjExTDcuMzI3LjY2OEEuNzUuNzUgMCAwIDEgOCAuMjVaIi8%2BPC9zdmc%2B&amp;label=Stars&amp;labelColor=17221c&amp;color=243b2c" height="20" align="absmiddle" alt="XuanCe (玄策) Stars" /></a></p>
 <p><img src="assets/portfolio/ui/org-agibrain-xuance-logo.svg" height="24" align="absmiddle" alt="AGI-Brain · XuanCe" /></p>
 <p><code>Deep RL · 强化学习算法库</code></p>
